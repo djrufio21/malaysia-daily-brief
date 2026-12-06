@@ -1,16 +1,90 @@
 {
- "generated": "2026-12-05T19:17:03+00:00",
+ "generated": "2026-12-06T01:01:54+00:00",
  "sections": [
   {
    "name": "Nation",
    "stories": [
+    {
+     "title": "Public Works Dept: 1.2m sinkhole opens up near school in Shah Alam, forcing lane closure",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/06/public-works-dept-12m-sinkhole-opens-up-near-school-in-shah-alam-forcing-lane-closure/246130",
+     "source": "Malay Mail",
+     "published": "2026-12-06T00:57:00+00:00",
+     "summary": "SHAH ALAM, Dec 6 — A sinkhole was detected at the Jalan U15/46 intersection in Kampung Bukit Cherakah Jaya, Section U15...",
+     "also": []
+    },
+    {
+     "title": "PJ police probe alleged AI-generated nude images of underage girls shared on Telegram",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/06/pj-police-probe-alleged-ai-generated-nude-images-of-underage-girls-shared-on-telegram/246129",
+     "source": "Malay Mail",
+     "published": "2026-12-06T00:51:00+00:00",
+     "summary": "KUALA LUMPUR, Dec 6 — Police have opened an investigation paper regarding the alleged spread of fake obscene images gene...",
+     "also": []
+    },
+    {
+     "title": "Sarawak polls: Tiong King Sing hits out at perception that Iban votes can be bought with money",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/06/sarawak-polls-tiong-king-sing-hits-out-at-perception-that-iban-votes-can-be-bought-with-money/246127",
+     "source": "Malay Mail",
+     "published": "2026-12-06T00:45:00+00:00",
+     "summary": "SIBU, Dec 6 — Progressive Democratic Party (PDP) president Datuk Seri Tiong King Sing has warned against attempts to buy...",
+     "also": []
+    },
+    {
+     "title": "Deputy minister: MCMC could help trace digital trail behind SPM exam leaks if police seek assistance",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/06/deputy-minister-mcmc-could-help-trace-digital-trail-behind-spm-exam-leaks-if-police-seek-assistance/246126",
+     "source": "Malay Mail",
+     "published": "2026-12-06T00:39:00+00:00",
+     "summary": "KULAI, Dec 6 — The Malaysian Communications and Multimedia Commission (MCMC) is ready to provide support or technical as...",
+     "also": []
+    },
+    {
+     "title": "Meta’s AI may be behind restrictions on Fadhlina’s Instagram and Threads accounts, says deputy minister",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/06/metas-ai-may-be-behind-restrictions-on-fadhlinas-instagram-and-threads-accounts-says-deputy-minister/246125",
+     "source": "Malay Mail",
+     "published": "2026-12-06T00:34:00+00:00",
+     "summary": "KULAI, Dec 6 — Education Minister Datuk Seri Fadhlina Sidek’s Instagram and Threads accounts are believed to have been r...",
+     "also": []
+    },
+    {
+     "title": "Penang CM discharged after five days in hospital after North-South Expressway crash",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/06/penang-cm-discharged-after-five-days-in-hospital-after-north-south-expressway-crash/246124",
+     "source": "Malay Mail",
+     "published": "2026-12-06T00:30:00+00:00",
+     "summary": "GEORGE TOWN, Dec 6 — Penang Chief Minister Chow Kon Yeow has been discharged from Penang Hospital following five days of...",
+     "also": []
+    },
+    {
+     "title": "Penang Hill looks beyond the funicular with heritage cafés, eco-stays and weekend markets",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/06/penang-hill-looks-beyond-the-funicular-with-heritage-cafes-eco-stays-and-weekend-markets/245950",
+     "source": "Malay Mail",
+     "published": "2026-12-05T23:00:00+00:00",
+     "summary": "GEORGE TOWN, Dec 6 — The gatehouse leading to Bel Retiro, a bungalow built in 1789 for the then Governor of Penang, will...",
+     "also": []
+    },
+    {
+     "title": "Next stop, Pasar Payang for ‘lekor’ and more: ECRL has Terengganu traders dreaming of bigger sales",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/06/next-stop-pasar-payang-for-lekor-and-more-ecrl-has-terengganu-traders-dreaming-of-bigger-sales/246057",
+     "source": "Malay Mail",
+     "published": "2026-12-05T23:00:00+00:00",
+     "summary": "KUALA TERENGGANU, Dec 6 — The scheduled opening of the East Coast Rail Link (ECRL) on Dec 12 has generated major excitem...",
+     "also": []
+    },
+    {
+     "title": "Why Sarawak’s largest ethnic group struggles to wield political power",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/06/why-sarawak-s-largest-ethnic-group-struggles-to-wield-political-power",
+     "source": "FMT",
+     "published": "2026-12-05T23:00:00+00:00",
+     "summary": "Unimas's Arnold Puyok says the battle between Dayakism and Sarawak First exposes divisions within the state’s largest ethnic group, while the Penan remain in hard-to-reach areas.",
+     "also": []
+    },
     {
      "title": "Police investigate post on ‘AI nude images of PJ schoolgirls’",
      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/06/police-investigate-post-on-ai-nude-images-of-pj-schoolgirls",
      "source": "FMT",
      "published": "2026-12-05T16:08:00+00:00",
      "summary": "A post on Threads alleged that a group of five teenage boys at a school in Petaling Jaya had used AI to create fake nude images of several underage girls before distributing them.",
-     "also": []
+     "also": [
+      "Free Malaysia Today"
+     ]
     },
     {
      "title": "Imam assaulted over recitation of Quranic verses",
@@ -93,84 +167,28 @@
      "published": "2026-12-05T13:00:00+00:00",
      "summary": "KUCHING, Dec 5 — Despite numbering just 5,100 in a state of 2.54 million people, Sarawak’s Indian community continues to...",
      "also": []
-    },
-    {
-     "title": "Zahid can withstand online attacks, says Saifuddin",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/zahid-can-withstand-online-attacks-says-saifuddin",
-     "source": "FMT",
-     "published": "2026-12-05T12:55:00+00:00",
-     "summary": "PKR vice-president responds to Umno’s claim that its president is the target of a coordinated smear campaign.",
-     "also": []
-    },
-    {
-     "title": "DAP’s Nga backs Anwar for second term to continue reforms",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/dap-s-nga-backs-anwar-for-second-term-to-continue-reforms",
-     "source": "FMT",
-     "published": "2026-12-05T12:46:00+00:00",
-     "summary": "The DAP deputy chairman said a positive outlook by the Fitch Ratings agency was a sign that Malaysia is back on the right track.",
-     "also": []
-    },
-    {
-     "title": "SPM leak suspects expected to face charges soon",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/spm-leak-suspects-expected-to-face-charges-soon",
-     "source": "FMT",
-     "published": "2026-12-05T12:28:00+00:00",
-     "summary": "Home minister Saifuddin Nasution Ismail said the investigation papers had been submitted to the Attorney-General's Chambers, which decides on prosecutions.",
-     "also": []
-    },
-    {
-     "title": "Not even Khairul Aming is spared the virtual queue as Malaysians rush for ECRL tickets",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/05/not-even-khairul-aming-is-spared-the-virtual-queue-as-malaysians-rush-for-ecrl-tickets/246123",
-     "source": "Malay Mail",
-     "published": "2026-12-05T12:27:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 5 — Excitement over the much-anticipated East Coast Rail Link (ECRL) was evident today as prospective...",
-     "also": []
-    },
-    {
-     "title": "Perak fishermen to get nearly RM12m in aid and incentives",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/05/perak-fishermen-to-get-nearly-rm12m-in-aid-and-incentives/246122",
-     "source": "Malay Mail",
-     "published": "2026-12-05T12:11:00+00:00",
-     "summary": "LUMUT, Dec 5 — The government has approved RM11.981 million in aid and incentives for fishermen in Perak to safeguard th...",
-     "also": []
-    },
-    {
-     "title": "SPM leak investigation papers sent to AGC, charges expected soon, says home minister",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/05/spm-leak-investigation-papers-sent-to-agc-charges-expected-soon-says-home-minister/246120",
-     "source": "Malay Mail",
-     "published": "2026-12-05T12:06:00+00:00",
-     "summary": "SUNGAI PETANI, Dec 5 — Investigation papers on the leak of Sijil Pelajaran Malaysia examination questions involving thre...",
-     "also": []
-    },
-    {
-     "title": "M'sian embassy denies collecting bio-medical fees from Nepali workers",
-     "link": "https://www.malaysiakini.com/news/890586-msian-embassy-denies-collecting-bio-medical-fees-from-nepali-workers",
-     "source": "Malaysiakini",
-     "published": "2026-12-05T11:59:15+00:00",
-     "summary": "This comes after Nepali authorities nabbed scores of people over suspected fraud, organised crime.",
-     "also": []
-    },
-    {
-     "title": "New SPM dates are out: Maths Paper 2 kicks off on Jan 11, 2027",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/05/new-spm-dates-are-out-maths-paper-2-kicks-off-on-jan-11-2027/246118",
-     "source": "Malay Mail",
-     "published": "2026-12-05T11:56:00+00:00",
-     "summary": "PUTRAJAYA, Dec 5 — The Examination Board (LP) has programmed the rescheduled 2026 Sijil Pelajaran Malaysia (SPM) examina...",
-     "also": []
-    },
-    {
-     "title": "Action on exam leak shows govt will expose corruption, says Anwar",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/action-on-exam-leak-shows-govt-will-expose-corruption-says-anwar",
-     "source": "FMT",
-     "published": "2026-12-05T11:54:00+00:00",
-     "summary": "The prime minister says such incidents had happened before, 'but the difference is that when someone commits an offence, we expose it; we do not sweep it under the carpet'.",
-     "also": []
     }
    ]
   },
   {
    "name": "Business",
    "stories": [
+    {
+     "title": "Mercedes, unions strike cost-cutting deal to avert plant closures",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/06/mercedes-unions-strike-cost-cutting-deal-to-avert-plant-closures",
+     "source": "FMT",
+     "published": "2026-12-05T22:49:08+00:00",
+     "summary": "Employees agreed to work an extra 2.5 hours a week without additional pay, while Mercedes committed to investing more than €7 billion in its German production sites.",
+     "also": []
+    },
+    {
+     "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+     "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/06/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks",
+     "source": "FMT",
+     "published": "2026-12-05T21:50:38+00:00",
+     "summary": "The move comes after the companies in testing discovered weaknesses in the cryptography, the encoding that keeps data secure.",
+     "also": []
+    },
     {
      "title": "World Bank aims to match record US$100bil funding round for poorest nations",
      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/05/world-bank-aims-to-match-record-us-100bil-funding-round-for-poorest-nations",
@@ -252,28 +270,84 @@
      "published": "2026-12-05T04:14:31+00:00",
      "summary": "The struggling airline cited soaring fuel prices linked to the Middle East war as the reason for the pause, amid reports of potential insolvency.",
      "also": []
-    },
-    {
-     "title": "US stocks slide as AI sell-off deepens on OpenAI revenue concerns",
-     "link": "https://www.malaymail.com/news/money/2026/12/05/us-stocks-slide-as-ai-sell-off-deepens-on-openai-revenue-concerns/246021",
-     "source": "Malay Mail",
-     "published": "2026-12-05T03:02:00+00:00",
-     "summary": "NEW YORK, Dec 5 — US stocks closed lower on Friday as a sell-off in artificial intelligence shares deepened, reported Xi...",
-     "also": []
-    },
-    {
-     "title": "US Congress releases transcript of Jensen Huang’s closed-door testimony",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/05/us-congress-releases-transcript-of-jensen-huang-s-closed-door-testimony",
-     "source": "FMT",
-     "published": "2026-12-05T02:58:15+00:00",
-     "summary": "The transcript reveals that the Nvidia CEO remained in contact with alleged Chinese spy Alice Huang until mid-2026, despite claiming their relationship had ended earlier.",
-     "also": []
     }
    ]
   },
   {
    "name": "Cyber & Tech",
    "stories": [
+    {
+     "title": "SPM paper leak: MCMC ready to assist police in probe",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1c5elN3ek9lZEduVy1vLWduX2xkN2NJYjZZSXl1aEE0ZWpIZTRTVmQ4U2ZXdUtIRUlNX19vWTdEakFqT2Z2bzYwWXRUdGZIM2hZT0Q3V3hmczBBbm9sRzhlR1NyR3YwUmgydnhyTkxvSFBMZExOb2F2RnlQTWJBOV9sSklUY3JxWjFwMXR5UHVQOWdleEdkRkRwcWphQQ?oc=5",
+     "source": "The Vibes",
+     "published": "2026-12-06T00:24:00+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Investigation paper opened over alleged spread of fake AI generated obscene images of teenage girls",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMnQ2VTZfeGUzeGRUUjRobjBaUEh0S2JKX3V4LVVHeU5ISGZlaFViaHpEUkJ4QmZsVHFhLWFiYWVkNUtnUGVlVWQ2eDBXeFE5ZmdQcDRNTkpsNmNrTEFtT2FpcUctemNUdnpVS1ZWTkhXcUdFS2lYek16eWlwM3FpRm9iZTVuTDNuZUt3ZmpXOXZtY19zR3FWS2EtN2dZRGN1T0J4NzJXZVZSMXByVjUyUkR0YlNVZUd4YXJlTTFzWXlDdnNWTjVzOUxIV1lSd3VFdXZUNkxTU3VUemNzakZpdHRyU1d4UQ?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2026-12-05T23:58:00+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Malaysia, Singapore share notes on US trade policies",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR0tzN2YtY29KSGVvbHR1VjFBY2hCSkN6UlNzUFR0TFhlNk5zZ3dJd3A4Z3BCOTJaYmhseXplT1VyVENaV0RfNExGdzdGUG5lWW5WOFJfT19RWng3Y3g1eVNLcjRVNHJ1U295ZGRUSVItYnE0X2tyd3BNczZpbWxqNkp1RjlEcVlJVHBwQkptZkJYaWhaSUxRbzNhRHRwTzZaVHlN?oc=5",
+     "source": "The Star",
+     "published": "2026-12-05T23:32:05+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Gobind: Vital to establish AI ecosystem",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcm9TcTd1VllpLTZDcENjNEtYU3lEOWg0cERteEtjOWlPSHpTaVlyWDladW1kSXVWaUtlNW1ZWDdHWmlseUpHY0F3a3Rmc0NiU3ZLbjZJTVVyNWVseFFFVE5yZU1lR05YUXcwMUF3VUp2M3ZYTXk5dlNWbmVGN0d4cDNaa3dGcGZMOGtObUZrb2hGQQ?oc=5",
+     "source": "The Star",
+     "published": "2026-12-05T23:29:16+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "AI raises new digital security risks",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV3RQaW0wXzZtYlBKcXdhSXQ3VjJrelliVWZPekFjMTFWZ2V1eVJKN29RdGdzX3JTdllnNnR2TElXZVpuWW5zYS1zMEl3Q1duMXdOTDdDN09Lc2ljSkt3M3hnaFhqS1FydmFXU1dsbXNjdmozNjVzQkxMZ09nbmxBX05UdTVkRjFmMnFFVDJ4Zw?oc=5",
+     "source": "The Star",
+     "published": "2026-12-05T23:24:16+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Malaysia seeks high-value digital nomads, but tighter rules raise bar to live and work there",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVGxNaFRJNmxZVS1fdFFCT2lCWVlSMmtuaks1VTByZlNxRk9PanlFQkdhUzNaM2JYeUowWUI0cEwyWHIwWFdQcUN2Qll1OEFncl9oaG1FRnNQMjk5LW12ZHV1OEdLcDJHZWFWYTJEVFc5SmxoNzFvNmFlVEoybWdkQngzVjdUS3l6d1dBbFViNWFiMWt1NEpfckFfLXZHX3ZQdldYU3QxU1VsM1pkQmJ5bVJSRFVvZjc2ejJuZ1AydFRqVkd0OTRFejBBc1ZjX2xGRTJhUQ?oc=5",
+     "source": "The Straits Times",
+     "published": "2026-12-05T21:00:00+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "AI companies ‘aggressively’ update systems over security threats",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVE54cTJCTUdEY01xR21rcl9yZ1NFTmdDbUFaeV9ZNTE5M0lPZ2RUUHBEcWZsdGhzWTBqbXl0RjhYcGtvWk1MUlVrMGo1ZkQ0OFprZU80STdfQ0ZTTjJ1NXZ6YUszZnRrTHRQazd6cThtdE9vUWdlN0tKa29mTU93Z1EwQldubjUtRm1lbVNB?oc=5",
+     "source": "Yahoo",
+     "published": "2026-12-05T20:03:04+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Abdul El-Sayed takes aim at AI billionaires after Big Tech's warning",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10eGp5U3hoWE1oeDhWeHlkUzhlaVVQLVhGM2R1RXdMLUQ2dXdJMUNNc0VFNTB4b1R2dUFJbnpXVlZrMDRHU0lwa1VRei1PVEVhbWUybTYwUlg2VW84YkMwbWhEbnBZaG9JN0tvcGlfNlhKX25NVWhTNTR0UQ?oc=5",
+     "source": "Yahoo",
+     "published": "2026-12-05T19:06:00+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "CTTECH+ Workshop in Malaysia Strengthens Public-Private Cooperation on Counter-Terrorism and New Technologies",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMTRmYmZkaFE3SVhLQkJaamJOdDRkV0pUaVJBUEhLTlFUMkJ6ZUNEOUxlYmxIVi1SakNIRWNRN3BfclJkN2FlaTdtbXhMQkRJUHJxWFRJZWVrS1QzcEIxdDh3MXVRSEcyRm9uWXc0eTVjVTRrUmVqYmp5NzMzSkUwWGp2bmZ3Q2V5RnhJUjN4UmNyMjZxcjM3dHNXX205YUEtbEp0bENWRFE0bEdrVUNvVkhpUWEyWENDMDE2UDFmWUJENnhkODJDWHN4ZFNZeTBOOGJBZGd0b0xicDRs?oc=5",
+     "source": "Welcome to the United Nations",
+     "published": "2026-12-05T19:03:03+00:00",
+     "summary": "",
+     "also": []
+    },
     {
      "title": "Malaysia agency maps 6 sectors to support QNV 2030 | Gulf Times",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN1huNGkxLS1hWTdYVkQyRml2SEMzeGxtczBPTkJUS1dzUmt4NWZSbUM1QkxkeWtMTUt4dVYzZWJEVWJnaTR1SERUUmp0N29UWUdCd1RZRzB0VGJWZk8ybWtrT085dC11LUw1bEZMQWt5elRQOGlzQ25oX0UtUzlFWExDYzhLOG5idGpCY2JvRDk1a3FkYTBaZFJ6VFB6cmxLVnZz0gGoAUFVX3lxTE42amVkamF6Qi1RWE1uSlNvMWtLQlVUX2tuelFaZGd1WHpiWWhFNmdFcFJzWkpBSU9qMF8zMG1QWVZ5aXFIOVpDWkpIa1NzbXBxbUxjWDZQTXYtbTJETkc3d3NNdkdmaERZanRySUJXNXZQSDZsOXlHdzc3SDZlX3ZUZnNycWI0ZmxrY3hiempfQjBhRmtOUW9TRXkyNEFMV0ZHYVQwMGtFdQ?oc=5",
@@ -283,90 +357,18 @@
      "also": []
     },
     {
-     "title": "SPM candidate among two killed in Kuala Jengai collision",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EeDdrVXgtbGRvaGtUY0lIY2NUQmt6YVg5S0I4TUdNMlhuRThPdGRxWl9NemxYWkNmN1V6bGFXeFVxNlBoVWpuZkNGdzE3a0lpd0NHYWMwYU1EX3dhU3V5VGFkd3Z6c01ibGY2Q1Q1RjF1WGF3UVIyNTNB?oc=5",
-     "source": "The Sun Malaysia",
-     "published": "2026-12-05T14:42:26+00:00",
+     "title": "Banks question Asian AI data center loans as U.S. chip rules stall deals for Zankore, PaleBlueDot",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONk5uTnpLc1lMb2NWM0JtMW0xUXExQWh3eDlNYlA5V2h5cW9HMjVNUzgxVEVJNnAtV1BnZEZVV0lDTG1oSUhjbmZXTnBLT3pzRkhjbkpnMExvWVQxMTE0M1dNaUgtbVZRSmVHNlZ4YldSNjJSRjJubTJwZWs4SF9RUi1aRWZuSkRxdWplMFpmLTEzdzZt?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T17:30:00+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "Teo: MCMC ready to give technical aid in SPM leak probe",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2lrdjI0NE1MSXZsZm1kY0xSTkNOT1NtWmdFZ2FhNTQ1WXJzZGJMWmVHU0JMNU01ZUFrekltZkJjaGtsQ0syeGRHRURVRFluV0ZHOVVVeGV6M2padXdmM3htS3lNMC1CTFlockcwMEZaLUFuWkdVR2wzaW9jdkNGMA?oc=5",
-     "source": "The Sun Malaysia",
-     "published": "2026-12-05T14:37:59+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Teo: Fadhlina’s Instagram, Threads restriction likely technical error",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wZ3hXcUNJVkxkUUtpcGpZWDhuQy1LejlGU3JSS2NFajJyNlBuM0x6TjhJVkxRd2VxYzNQZ2NVamRvSk45X2VsZzJFN0VhNldvNzRXMHc3MVBZZXVWSHZhcUZqdHQxeGg3RUFsOTRPbFdnTUJTU1RnWm5zLTk?oc=5",
-     "source": "The Sun Malaysia",
-     "published": "2026-12-05T14:15:50+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "MCMC ready to help police trace SPM paper leak on social media",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNTJiWVl1elhnZjVNQVVwQTFINE1xbTdfeWpCZW9HOGRWWS16N2tiNTg3emRpbmowSkhxc3llQVlRN1pqS01aVWRkM0F5VFRKbGxaaTVQcGxqUnlMWEs5VXE2MzZyUDg1WndkaFJFMzVTRVFvbmJUQzV0TFRpMnNZZHhjWFZNQkhaaUdIYWIybFNMSjdVbFR0RG02ZElSbFBlcTV0TWhMNmhlSnBDZE5OR9IBsAFBVV95cUxNNTJiWVl1elhnZjVNQVVwQTFINE1xbTdfeWpCZW9HOGRWWS16N2tiNTg3emRpbmowSkhxc3llQVlRN1pqS01aVWRkM0F5VFRKbGxaaTVQcGxqUnlMWEs5VXE2MzZyUDg1WndkaFJFMzVTRVFvbmJUQzV0TFRpMnNZZHhjWFZNQkhaaUdIYWIybFNMSjdVbFR0RG02ZElSbFBlcTV0TWhMNmhlSnBDZE5ORw?oc=5",
-     "source": "NST Online",
-     "published": "2026-12-05T14:02:41+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Malaysia, Qatar can help promote stability in Asia and globally – Zahid",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcFdLMGdLQkJrZDVpb054akUtS25VQ2VVRGVXMG56WkoxWmVEYlJWRnZWYmZMZjhTYXN3djk5bnNpa1E2b3NfcHZzSXVDYUZHU2s3Um9vSW1GaXA4UGdvVUt6U2JLckM2Y21qeVVhdllub0dTTDBLaEVBMDFfdU81d05hSUQzLV9mVXhtYmxEOU9mcXVrSTdjdGtYbnRWcXFZSllpVkhVUktPcUJ2VmNmbGQ2TkF6QmZmREVRemhxdEZKRDV20gHKAUFVX3lxTE56cU52MkNmazUzTUg1dmtTdDB2Q2tFU0M2YVhPMVV6R3l1WVowNklVWF9sY1F0ZlZkWVZYdTlQUTZ0TTlxVnJDbXZ3bFJKV2xkWi1CbWprZTVjMU5mUUczYVluYWttbjZ3enFPeW5MbXlVdXlXX1otSExWUHd6cGljWFJjMG91ZTdqeTlBci1NY1hwbGk0bVpWYURSV3FwTENJRHJzakVqN1NpSUdlbV9Zd1RablF0UFRZSDM4NkJ1Zlk0QVVBMlFtWmc?oc=5",
-     "source": "NST Online",
-     "published": "2026-12-05T13:59:31+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Job scarcity fuelling drug abuse in weaker economies – Saifuddin",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeFNNa0k3djU4Q0JCVlluTEZHSGlTYnU2dTFkNW1yc19ieWM5SmhXSUJtQ19FLUFidURqRWFJQjhUUVRKMWFuVDlOYl9xUTg0RWFLVjM0QUV1LWhJUnJJQU9DTk5jRWJIb1Nva0Fnb0xmVzIwS0tGZ3R3NVZkQVBqUkdBX01RZVBaSmhYT2QzRHpTckM5dHJ3ZnRpQ2pNeVZEMGhwTnVMdUlCZHUtcWFYeDlxRklyeXdnTVduWjZCVdIBxAFBVV95cUxOUlo3NjE1NWdtVE9nWWFNU3RmZkpYVnZwSlRlM2NsclA0T2tpVmVPODdNdFJmWF94bEs5WnBWTk44R0hYSUJqeVA5TmNvRnJ3UTJNSWtTcE5oTzdpeVMxci1iUWw4TmhDN194UVFmbjNJRUlyYnZ6Wi0wRVRwQkhid1czTGFjamhsV1dGT0lLcG5rTjYwdF9jRGNjVTYwMGxWbHJtZEVYdTY4MzhFbGtSQnN6U3VjTnJLMGZEdjVaell2bXRY?oc=5",
-     "source": "NST Online",
-     "published": "2026-12-05T13:54:07+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Malaysian Indian Doctor Faces Backlash Over SPM Exam Leak Post",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQck9sUXFSV1FUVnBpbTdUcm1uaUlvSXpEYkFzbFRjY3pZWTVMVVlDaEpsNlBUdTRnWkNxMGowNlllMXR5M1NHdExMaE5GaFZJcFpFdFB2UDF2MHFYdFp4b0xaVnhBbS1kcGhSSlpKUUp2WHNkX0pidno3ejZkRE0ySndvYzYzTHJUYnlrRzFueUtOdWpMemJWbGVaSGk0M2VINjdrN0wzU0Rma01UMzVmWmQzV1Q5TTRadXc?oc=5",
-     "source": "TRP | The Rakyat Post",
-     "published": "2026-12-05T13:39:52+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "27 University Students Build AI-Powered Prototypes For Islamic Digital Banking Through MDEC And KAF LaunchPad",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pNjhyc3MwbThUamdYQ3F1ZGU0Wk5wZU92LVNpelY0YjRwcmFkYjUyNzh0ek8zODd5ajdOR09UNUF5Y1dFY29NNFBQN0N5Y1RQWnZlZ2RYT2I4VUdwZk9ZOGpydkduSlVmVnBSNUNPanl5VElCU0ZoTDJpeDhlV2M?oc=5",
-     "source": "Pokde.Net",
-     "published": "2026-12-05T13:13:15+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "UK spy chief urges collective action over AI 'peril'",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN19KYzFtdlNMNWVROEZCUXV1NkdPWGhmMEhxUVNCb2RxR3llNWRDcGNIMkFudGYtQ0hnNDJGdmplSlNoWXc5ZjFQVE1xM0pRZU5Yak1VZzZ3UWZpN0FwaUpNNEJLUi1mT1FsZjlad2tLbkxMNVMzcVY4VEZHV3NoZGFB?oc=5",
-     "source": "Yahoo",
-     "published": "2026-12-05T12:14:07+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Nga: Anwar deserves 2nd term to drive economic reforms",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMDJldmg1RWxscWNlZFNXclhkcVlMWDhNWTJaYzBNamVTeDRGcEwtUHZUa2ZYMURLX1BzcDB3UTFQV1N1Qmo2TE9lLTNaQlRWM2ZOX21wUFZTUk1uUktxTURTQ1lnUEZJTEZIX0lFZHJUQTFQRHhXTk5wb2dyVGJXNk9hZVotak1kNi02TjV6blhLdVVUQ3pCSjhsVUJWTmJoa0ZRN2Y0cW1tVnVhdjRNVzRRQ2g0Z9IBqAFBVV95cUxOSG5wVC1iZUYzcHd6NlhGWUF1NEp2XzdxaV9HMDJEUUZHREdXaURMSXZvNGhKeHRyd0psQjltX3FvbWticVp1eTM2MmhHYWpEb0NRUTNFcVRXWG56R0JiaHA1dkRqSjItR1c4ZFF1b1pnek9JaXpiOHQwdWJaWnpkMFFjLU5NQloxRDZIb1cycjNCX0o3Wm5RTENxY1dqRldsQm1rZXNyVGw?oc=5",
-     "source": "NST Online",
-     "published": "2026-12-05T12:12:31+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Telekom Malaysia Stock And The Data Centre Buildout Investors Are Watching",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR2Y5b09IQ1dqVjhuaHVTbEhSS01iYlBWb05PeXB2amwyajhHNkU1SmFFWUhyYkRYekVPa1h2Vzd5U3JJT2ZlVnZsSHBWbUVlSGtEOWpZTGN0MXU3MVU0MzJmMU9MVjZySmxDX3EwcXUySjVzSUpTZkhva0trdkdnNnA3TFkwRTFKQkNqdk1fRU5GSGpLbnl4Sk9IOGdSRlR2dm03TXoyMjIyWUdFU0paNzVUYXBVMlFpT3RNTEdLeVgxLU1lempfc056QXc5eExCSGJXM05LZldEcW9t0gHiAUFVX3lxTE9LX2V6ZTA4VDlLMGVWRjRsRm84QjNhVGJJSk4tV2ZPT2IybjRwbDd2NDlqcmlMZlFXZjhXS0pYSUV0Y016QnZ1UEdqYVF4M2UwWElZV3RmTHdCbldKTzdSeXo1N1B0azN6WnhWR2UzVldkcnd5THBaQzhYUWJCdVhKSUNTaXdDWE4zakpsbnk1VDZrWnZnSm4yWFN5QWlRYkY0MnE0RHNnN1RMd1VyTDNWY0MxdE5FNEsxcndIN1dkWHltZ2taYjhKMVYwTnRnZHR3UzJ2VUc2MTd0N01DVXJqU3c?oc=5",
-     "source": "Simply Wall St",
-     "published": "2026-12-05T12:11:35+00:00",
+     "title": "Banks grill Asia's AI data centers over U.S. chip export rules — yet borrowing hits $36.9 billion, up 45% this year",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVcGw5THMyY3hmalZORld1UmZHMWUtNGZrTmUtN082NzVSYkE4c1JiajVUYmE3eUVqT0dhdnpJTEtpLUVlMFNRUk1XWG9CLUZ5ZUtvUTkzUVJtZFd2bkYtLV9rYXNYWWpQcTVUUUxlaEd4VEtITHE4V3VsWXRwS1E?oc=5",
+     "source": "MoneyWise.com",
+     "published": "2026-12-05T17:02:33+00:00",
      "summary": "",
      "also": []
     }
