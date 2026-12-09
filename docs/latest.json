@@ -1,169 +1,167 @@
 {
- "generated": "2026-12-09T07:42:09+00:00",
+ "generated": "2026-12-09T23:28:54+00:00",
  "sections": [
   {
    "name": "Nation",
    "stories": [
     {
-     "title": "US licensing rules for Nvidia chips unlikely to affect Malaysia in short term – Zafrul",
-     "link": "https://www.malaysiakini.com/news/916145-us-licensing-rules-for-nvidia-chips-unlikely-to-affect-malaysia-in-short-term-zafrul",
+     "title": "Umno, PAS veterans seek to bridge divide between parties",
+     "link": "https://www.malaysiakini.com/news/916194-umno-pas-veterans-seek-to-bridge-divide-between-parties",
      "source": "Malaysiakini",
-     "published": "2026-12-09T07:30:56+00:00",
-     "summary": "'We also need more clarity to understand the impact on our industry.'",
+     "published": "2026-12-09T23:00:00+00:00",
+     "summary": "They propose strengthening dialogue, joint mechanism to help manage party differences.",
      "also": []
     },
     {
-     "title": "Sabah collected RM24.5b in palm oil sales tax since 1999, says assistant finance minister",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/09/sabah-collected-rm245b-in-palm-oil-sales-tax-since-1999-says-assistant-finance-minister/246569",
+     "title": "Malaysia set to become an aged nation by 2048: What the White Paper means for you",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/10/malaysia-set-to-become-an-aged-nation-by-2048-what-the-white-paper-means-for-you/246498",
      "source": "Malay Mail",
-     "published": "2026-12-09T07:15:00+00:00",
-     "summary": "KOTA KINABALU, Dec 9 — Sabah has collected RM24.53 billion in state sales tax on crude palm oil (CPO) since 1999, with a...",
+     "published": "2026-12-09T23:00:00+00:00",
+     "summary": "KUALA LUMPUR, Dec 10 — Malaysia is getting older, and its healthcare system, social protection and economy must be ready...",
      "also": []
     },
     {
-     "title": "Court grants Mukhriz interim stay on RM5m tax notice",
-     "link": "https://www.malaysiakini.com/news/916139-court-grants-mukhriz-interim-stay-on-rm5m-tax-notice",
+     "title": "Do Sarawak’s 5,100 Indians need an Indian YB?",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/10/do-sarawak-s-5-100-indians-need-an-indian-yb",
+     "source": "FMT",
+     "published": "2026-12-09T22:30:00+00:00",
+     "summary": "While some feel the community needs a voice of its own in government, others say what matters is having elected representatives who serve all races.",
+     "also": []
+    },
+    {
+     "title": "Woman dies in Pagoh house robbery, husband found bound",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/woman-dies-in-robbery-husband-found-bound-in-pagoh-house",
+     "source": "FMT",
+     "published": "2026-12-09T15:56:00+00:00",
+     "summary": "Muar police chief Raiz Mukhliz Azman Aziz says a foreign domestic helper who arrived at the house later was also robbed of her jewellery and cash.",
+     "also": []
+    },
+    {
+     "title": "Woman found dead in drain in George Town",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/woman-found-dead-in-drain-in-george-town",
+     "source": "FMT",
+     "published": "2026-12-09T15:48:00+00:00",
+     "summary": "Police say there were no signs of injuries on the body.",
+     "also": []
+    },
+    {
+     "title": "Semiconductor investments reach RM98.9bil as of June",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/semiconductor-investment-reaches-rm98-9bil-as-of-june-this-year",
+     "source": "FMT",
+     "published": "2026-12-09T15:41:00+00:00",
+     "summary": "The investment, trade and industry ministry says the investment figure comprises RM89.5 billion in foreign direct investments and RM9.4 billion in domestic direct investments.",
+     "also": []
+    },
+    {
+     "title": "Pearly-Thinaah stumble in World Tour Finals opener",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/pearly-thinaah-stumble-in-world-tour-finals-opener",
+     "source": "FMT",
+     "published": "2026-12-09T15:19:00+00:00",
+     "summary": "The top-seeded Malaysians will have to win their remaining two group matches to make it to the semi-finals of the season-ending tournament.",
+     "also": []
+    },
+    {
+     "title": "Crematorium machine catches fire during elderly woman’s cremation",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/crematorium-machine-catches-fire-during-elderly-woman-s-cremation",
+     "source": "FMT",
+     "published": "2026-12-09T15:05:00+00:00",
+     "summary": "Penang fire and rescue department says the fire did not involve the building structure and no other casualties were reported.",
+     "also": []
+    },
+    {
+     "title": "Health ministry says it rejected firm’s request to extend ambulance contract",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/health-ministry-says-it-rejected-firm-s-request-to-extend-ambulance-contract",
+     "source": "FMT",
+     "published": "2026-12-09T14:56:00+00:00",
+     "summary": "The ministry says liquidated and ascertained damages against AVP Engineering (M) Sdn Bhd are being finalised.",
+     "also": []
+    },
+    {
+     "title": "Sarawak DAP chief proposes bipartisan panel after RM8.5bil hydrogen project axed",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/sarawak-dap-chief-seeks-bipartisan-panel-after-rm8-5bil-hydrogen-project-axed",
+     "source": "FMT",
+     "published": "2026-12-09T14:51:00+00:00",
+     "summary": "Chong Chieng Jen calls for greater transparency over the state’s hydrogen investments, while SEDC Energy Sdn Bhd says foreign partners bore all initial costs.",
+     "also": []
+    },
+    {
+     "title": "Court of Appeal upholds finding woman’s will was forged",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/court-of-appeal-upholds-finding-woman-s-will-was-forged",
+     "source": "FMT",
+     "published": "2026-12-09T14:00:00+00:00",
+     "summary": "The court also affirms the existence of a customary marriage, ruling that the woman's late husband was her sole beneficiary.",
+     "also": []
+    },
+    {
+     "title": "Indonesian cops bust cross-border drug ring, arrest 5 including M’sian",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/indonesian-cops-bust-cross-border-drug-ring-arrest-5-including-m-sian",
+     "source": "FMT",
+     "published": "2026-12-09T13:47:00+00:00",
+     "summary": "Police say the Malaysian arrested in Batam allegedly received instructions from someone in Malaysia to deliver drugs.",
+     "also": []
+    },
+    {
+     "title": "Umno warns Malaysiakini after social media hiccup",
+     "link": "https://www.malaysiakini.com/news/916192-umno-warns-malaysiakini-after-social-media-hiccup",
      "source": "Malaysiakini",
-     "published": "2026-12-09T07:10:00+00:00",
-     "summary": "Application allowed conditionally, no order on costs.",
-     "also": [
-      "FMT"
-     ]
-    },
-    {
-     "title": "Extra hands for primary schools as MoE to hire 400 teaching assistants",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/09/extra-hands-for-primary-schools-as-moe-to-hire-400-teaching-assistants/246565",
-     "source": "Malay Mail",
-     "published": "2026-12-09T07:02:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 9 — The Ministry of Education (MoE) will hire 400 teaching assistants (MyPG) for placement in primary...",
+     "published": "2026-12-09T13:31:51+00:00",
+     "summary": "Umno supreme council member says although portal has apologised, it mustn't repeat the mistake.",
      "also": []
     },
     {
-     "title": "Loke returns to transport ministry but stands by resignation",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/loke-returns-to-transport-ministry-but-stands-by-resignation",
+     "title": "486 rounded up under Op Vulture against Ah Longs",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/486-rounded-up-under-op-vulture-against-ah-longs",
      "source": "FMT",
-     "published": "2026-12-09T07:02:00+00:00",
-     "summary": "DAP secretary-general says he would have faced criticism regardless of whether he stayed on or quit.",
+     "published": "2026-12-09T13:25:00+00:00",
+     "summary": "Bukit Aman CCID director Rusdi Isa says 381 raids were conducted during the 10-day operation, targeting 53 illegal moneylending syndicates.",
      "also": []
     },
     {
-     "title": "Malaysia shouldn’t try to produce everything domestically, says economist",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/malaysia-shouldn-t-try-to-produce-everything-domestically-says-economist",
+     "title": "Suspects in Noorizwan’s death to be charged with culpable homicide",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/suspects-in-noorizwan-s-death-to-be-charged-with-culpable-homicide",
      "source": "FMT",
-     "published": "2026-12-09T06:57:00+00:00",
-     "summary": "Firdaos Rosli says Malaysia should build on its manufacturing strengths and align domestic production with global supply chains to attract investment.",
+     "published": "2026-12-09T13:14:00+00:00",
+     "summary": "The Attorney-General’s Chambers says that the charges will be brought against the suspects on Friday.",
      "also": []
     },
     {
-     "title": "Sarawak polls: GPS’ Kevin Lau gets Wong Soon Koh’s backing in Bawang Assan bid",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/09/sarawak-polls-gps-kevin-lau-gets-wong-soon-kohs-backing-in-bawang-assan-bid/246563",
-     "source": "Malay Mail",
-     "published": "2026-12-09T06:50:00+00:00",
-     "summary": "SIBU, Dec 9 — Retiring from politics after 35 years in the ring is far from the end of the road for Datuk Seri Wong Soon...",
-     "also": []
-    },
-    {
-     "title": "Dzul reveals ambulance deal under 2022 caretaker govt, admits delayed action",
-     "link": "https://www.malaysiakini.com/news/916138-dzul-reveals-ambulance-deal-under-2022-caretaker-govt-admits-delayed-action",
+     "title": "Shah Alam councillors rock the boat over flood woes, MB says give mayor space",
+     "link": "https://www.malaysiakini.com/news/916182-shah-alam-councillors-rock-the-boat-over-flood-woes-mb-says-give-mayor-space",
      "source": "Malaysiakini",
-     "published": "2026-12-09T06:49:15+00:00",
-     "summary": "Minister says the contractor was also given a second chance amid assurances from 'intermediaries'.",
+     "published": "2026-12-09T13:04:16+00:00",
+     "summary": "There have been calls for mayor to be replaced over flood management issues.",
      "also": []
     },
     {
-     "title": "AG-PP separation bill pushed to 2027, says Azalina",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/ag-pp-separation-bill-pushed-to-2027-says-azalina",
+     "title": "KL foodies can soon hop on ECRL for ‘nasi kerabu’ and ‘akok’ in Kelantan",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/09/kl-foodies-can-soon-hop-on-ecrl-for-nasi-kerabu-and-akok-in-kelantan/246535",
+     "source": "Malay Mail",
+     "published": "2026-12-09T13:00:00+00:00",
+     "summary": "KOTA BHARU, Dec 9 — Kelantan’s rich variety of traditional food, passed down through generations, could become a major t...",
+     "also": []
+    },
+    {
+     "title": "Strengthen existing base before targeting Kota Marudu, Sabah PKR told",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/strengthen-existing-base-before-targeting-kota-marudu-sabah-pkr-told",
      "source": "FMT",
-     "published": "2026-12-09T06:36:00+00:00",
-     "summary": "Law and institutional reform minister says the proposed constitutional amendments will be presented to the Conference of Rulers again before being tabled in Parliament.",
+     "published": "2026-12-09T12:58:00+00:00",
+     "summary": "Romzi Ationg of Universiti Malaysia Sabah says the party should focus on areas where it has strong support, including Sepanggar, before seeking to expand its influence.",
      "also": []
     },
     {
-     "title": "Fugitive in RMAF drug smuggling case applied to join PHRS but was never accepted, says party president",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/09/fugitive-in-rmaf-drug-smuggling-case-applied-to-join-phrs-but-was-never-accepted-says-party-president/246564",
-     "source": "Malay Mail",
-     "published": "2026-12-09T06:30:00+00:00",
-     "summary": "KOTA KINABALU, Dec 9 — Parti Harapan Rakyat Sabah (PHRS) has denied allegations that fugitive businessman Devid Udin is...",
-     "also": []
-    },
-    {
-     "title": "Govt mulls age limits, age verification for online gaming platforms to protect children and teens",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/09/govt-mulls-age-limits-age-verification-for-online-gaming-platforms-to-protect-children-and-teens/246560",
-     "source": "Malay Mail",
-     "published": "2026-12-09T06:07:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 9 — The government, through the Malaysian Communications and Multimedia Commission (MCMC), is still re...",
-     "also": []
-    },
-    {
-     "title": "Chief: Armed Forces on high alert, probes intention after seven Filipinos detained with firearms in Lahad Datu",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/09/chief-armed-forces-on-high-alert-probes-intention-after-seven-filipinos-detained-with-firearms-in-lahad-datu/246559",
-     "source": "Malay Mail",
-     "published": "2026-12-09T06:06:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 9 — The Malaysian Armed Forces are working to determine why seven Filipinos were travelling in a boat...",
-     "also": []
-    },
-    {
-     "title": "Digital platforms have 12 hours to block financial scams, child sexual abuse content, says Comms Ministry",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/09/digital-platforms-have-12-hours-to-block-financial-scams-child-sexual-abuse-content-says-comms-ministry/246558",
-     "source": "Malay Mail",
-     "published": "2026-12-09T06:02:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 9 — Digital platforms must remove or block access to harmful online content within 12 to 16 hours, dep...",
-     "also": []
-    },
-    {
-     "title": "Bersama flags five problematic sections in UUCA 'cosmetic' amendments",
-     "link": "https://www.malaysiakini.com/news/916135-bersama-flags-five-problematic-sections-in-uuca-cosmetic-amendments",
-     "source": "Malaysiakini",
-     "published": "2026-12-09T05:55:09+00:00",
-     "summary": "Human Rights Working Group says many of university board's absolute powers remain.",
-     "also": []
-    },
-    {
-     "title": "DAP candidate questions Lee’s road projects ahead of polling day",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/dap-candidate-questions-lee-s-road-projects-ahead-of-polling-day",
+     "title": "Progressive wage policy review nears completion, expansion under study",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/progressive-wage-policy-review-nears-completion-expansion-under-study",
      "source": "FMT",
-     "published": "2026-12-09T05:48:00+00:00",
-     "summary": "Alan Ling questions the timing of a RM10 million road allocation and upgrading works in Miri that began five days before polling day.",
+     "published": "2026-12-09T12:25:00+00:00",
+     "summary": "Deputy economy minister Shahar Abdullah says the study, conducted by the Social Security Organisation, is to assess the policy's overall effectiveness.",
      "also": []
     },
     {
-     "title": "Maid interrupts robbery in progress in Pagoh; couple found tied up with woman dead, husband injured",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/09/maid-interrupts-robbery-in-progress-in-pagoh-couple-found-tied-up-with-woman-dead-husband-injured/246554",
-     "source": "Malay Mail",
-     "published": "2026-12-09T05:37:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 9 — A woman was found dead and her husband injured following a robbery at a house on Jalan Sekolah in...",
-     "also": []
-    },
-    {
-     "title": "Labourer jailed 10 months for punching imam",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/labourer-jailed-10-months-for-punching-imam",
+     "title": "Diesel subsidy for Kudat-Pulau Banggi ferry service from Jan 1",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/diesel-subsidy-for-kudat-pulau-banggi-ferry-service-from-jan-1",
      "source": "FMT",
-     "published": "2026-12-09T05:36:00+00:00",
-     "summary": "He has also been ordered to pay the imam RM1,500 in compensation or face an additional three months in jail.",
-     "also": []
-    },
-    {
-     "title": "Devid Udin not a PHRS member, says Liew",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/devid-udin-not-a-phrs-member-says-liew",
-     "source": "FMT",
-     "published": "2026-12-09T05:24:00+00:00",
-     "summary": "PHRS president says wearing a shirt with a party's logo does not necessarily make a person a registered member of the party.",
-     "also": []
-    },
-    {
-     "title": "Sze Fei-Izzuddin make winning start at World Tour Finals",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/sze-fei-izzuddin-make-winning-start-at-world-tour-finals",
-     "source": "FMT",
-     "published": "2026-12-09T05:16:00+00:00",
-     "summary": "The top-seeded Malaysians beat Denmark’s Daniel Lundgaard-Mads Vestergaard 21-14, 21-13 in their men’s doubles Group A opener at the RM14 million season finale.",
-     "also": []
-    },
-    {
-     "title": "Man jailed 10 months, fined RM1,500 for punching imam in Marang, faces separate drug charges on Feb 9",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/09/man-jailed-10-months-fined-rm1500-for-punching-imam-in-marang-faces-separate-drug-charges-on-feb-9/246550",
-     "source": "Malay Mail",
-     "published": "2026-12-09T05:15:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 9 — A labourer was sentenced to 10 months in prison and ordered to pay RM1,500 in compensation by the...",
+     "published": "2026-12-09T12:16:00+00:00",
+     "summary": "Minister says the approval is in response to complaints from residents after the two ferry operators cut their trip frequency by 50% because of rising fuel costs.",
      "also": []
     }
    ]
@@ -172,99 +170,99 @@
    "name": "Business",
    "stories": [
     {
-     "title": "Palm oil shipment papers at odds: Certificates of Origin say refined, bill of lading says crude",
-     "link": "https://www.malaymail.com/news/money/2026/12/09/palm-oil-shipment-papers-at-odds-certificates-of-origin-say-refined-bill-of-lading-says-crude/246566",
+     "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/10/s-p-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes",
+     "source": "FMT",
+     "published": "2026-12-09T21:48:03+00:00",
+     "summary": "US equity indexes extended earlier losses after the policy statement before paring declines as Federal Reserve chair Kevin Warsh took questions at a press conference.",
+     "also": []
+    },
+    {
+     "title": "China’s Tencent invests €448mil in struggling Ubisoft",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/10/china-s-tencent-invests-448mil-in-struggling-ubisoft",
+     "source": "FMT",
+     "published": "2026-12-09T21:41:00+00:00",
+     "summary": "The French video game giant has faced difficulties for several years and is currently undergoing a major internal restructuring.",
+     "also": []
+    },
+    {
+     "title": "US Fed raises interest rates despite extraordinary Trump pressure",
+     "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/10/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure",
+     "source": "FMT",
+     "published": "2026-12-09T20:56:16+00:00",
+     "summary": "The 12-member Federal Open Market Committee cited 'elevated' inflation, saying the rate hike will support a 'timely return' to its long-term 2% target.",
+     "also": []
+    },
+    {
+     "title": "EU unveils tools to fight back in case of trade war with China",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/10/eu-unveils-tools-to-fight-back-in-case-of-trade-war-with-china",
+     "source": "FMT",
+     "published": "2026-12-09T16:04:28+00:00",
+     "summary": "Brussels proposed a new mechanism to allow imports from third countries to be banned more quickly than under the EU's current trade defence measures in the event of a trade conflict.",
+     "also": []
+    },
+    {
+     "title": "Australia fines TikTok for breaching document requests under teen social media ban",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/09/australia-fines-tiktok-over-document-request-breach-under-teen-social-media-ban",
+     "source": "FMT",
+     "published": "2026-12-09T14:29:00+00:00",
+     "summary": "TikTok was fined for failing to comply with document-gathering notices as the eSafety Commissioner investigates its efforts to stop under-16s from holding accounts.",
+     "also": []
+    },
+    {
+     "title": "System outage disrupts flights in Japan, Hong Kong",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/09/system-outage-disrupts-flights-in-japan-hong-kong",
+     "source": "FMT",
+     "published": "2026-12-09T13:45:19+00:00",
+     "summary": "The outage affected Japan's two biggest carriers, All Nippon Airways and Japan Airlines, with JAL cancelling 116 domestic flights, affecting around 14,000 passengers.",
+     "also": []
+    },
+    {
+     "title": "Iraq bans Grand Theft Auto VI over ‘harmful’ content",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/09/iraq-bans-grand-theft-auto-vi-over-harmful-content",
+     "source": "FMT",
+     "published": "2026-12-09T13:32:59+00:00",
+     "summary": "Iraq's Communications and Media Commission said the ban was part of its responsibility to protect society, particularly children and minors, from harmful digital content.",
+     "also": []
+    },
+    {
+     "title": "British manufacturer JCB’s boss summoned over alleged Russia sanctions breaches",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/09/uk-manufacturing-boss-summoned-to-face-lawmakers-over-russia-allegations",
+     "source": "FMT",
+     "published": "2026-12-09T11:35:00+00:00",
+     "summary": "More than 2,000 JCB construction vehicles have been supplied to Russia, according to a leak of customs records cited in the investigation by Channel 4 News.",
+     "also": []
+    },
+    {
+     "title": "Eco World posts record RM535mil profit in FY2026",
+     "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/09/eco-world-posts-record-rm535mil-profit-in-fy2026",
+     "source": "FMT",
+     "published": "2026-12-09T11:19:00+00:00",
+     "summary": "Property developer’s pivot to the industrial segment bears fruit with record profit and revenue.",
+     "also": []
+    },
+    {
+     "title": "Australian govt meets with supermarkets after cyberattack",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/09/australian-govt-meets-with-supermarkets-after-cyberattack",
+     "source": "FMT",
+     "published": "2026-12-09T10:52:00+00:00",
+     "summary": "Woolworths said hackers accessed a database containing 14 million customer records, potentially one of the largest breaches in the nation's history.",
+     "also": []
+    },
+    {
+     "title": "Ringgit closes higher against US dollar ahead of Fed decision",
+     "link": "https://www.malaymail.com/news/money/2026/12/09/ringgit-closes-higher-against-us-dollar-ahead-of-fed-decision/246614",
      "source": "Malay Mail",
-     "published": "2026-12-09T07:06:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 9 — Four Certificates of Origin (COOs) for a palm oil shipment describe the cargo as refined palm olei...",
+     "published": "2026-12-09T10:50:00+00:00",
+     "summary": "KUALA LUMPUR, Dec 9 — The ringgit ended higher against the US dollar on Wednesday as market participants awaited the out...",
      "also": []
     },
     {
-     "title": "Airlines fly extra 73.3 million kilometres due to Iran war airspace curbs",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/09/airlines-fly-extra-73-3-million-kilometres-due-to-iran-war-airspace-curbs",
+     "title": "Ringgit ends higher ahead of FOMC decision",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/09/ringgit-ends-higher-ahead-of-fomc-decision-2",
      "source": "FMT",
-     "published": "2026-12-09T06:15:03+00:00",
-     "summary": "Middle East airspace closures forced airlines to take longer routes, increasing fuel costs and emissions, according to an IATA study.",
-     "also": []
-    },
-    {
-     "title": "Asian shares dip on tech losses as Nvidia, Fed uncertainty weigh",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-uncertainty-weigh",
-     "source": "FMT",
-     "published": "2026-12-09T02:44:18+00:00",
-     "summary": "A US Justice Department indictment alleging Megaspeed facilitated the diversion of sensitive AI technology to China also weighed on sentiment.",
-     "also": []
-    },
-    {
-     "title": "Dollar holds near 21-month high as kiwi jumps on RBNZ hike",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/09/dollar-holds-near-21-month-high-as-kiwi-jumps-on-rbnz-hike",
-     "source": "FMT",
-     "published": "2026-12-09T02:17:35+00:00",
-     "summary": "The greenback has gained in recent months on higher rate expectations and safe-haven demand amid equity market weakness.",
-     "also": []
-    },
-    {
-     "title": "Megaspeed spy scandal: US charges ‘CFO’ over illegal Nvidia shipments to Chinese military",
-     "link": "https://www.malaymail.com/news/money/2026/12/09/megaspeed-spy-scandal-us-charges-cfo-over-illegal-nvidia-shipments-to-chinese-military/246520",
-     "source": "Malay Mail",
-     "published": "2026-12-09T02:07:00+00:00",
-     "summary": "NEW YORK, Dec 9 — The US Justice Department on Tuesday announced charges against a Chinese national who allegedly coordi...",
-     "also": []
-    },
-    {
-     "title": "Samsung to buy Modexus Solutions for US$14.5bil in AI data centre push",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/09/samsung-to-buy-modexus-solutions-for-us-14-5bil-in-ai-data-centre-push",
-     "source": "FMT",
-     "published": "2026-12-09T01:36:59+00:00",
-     "summary": "Bloomberg described the acquisition of the US cooling systems maker as the largest-ever overseas acquisition by a South Korean company.",
-     "also": []
-    },
-    {
-     "title": "Ringgit ticks up to 4.1385 versus US dollar as markets price in expected Fed rate cut",
-     "link": "https://www.malaymail.com/news/money/2026/12/09/ringgit-ticks-up-to-41385-versus-us-dollar-as-markets-price-in-expected-fed-rate-cut/246514",
-     "source": "Malay Mail",
-     "published": "2026-12-09T01:36:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 9 — The ringgit opened slightly higher against the US dollar on Wednesday, as sentiment remained cauti...",
-     "also": []
-    },
-    {
-     "title": "Bursa opens lower as cautious sentiment lingers",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/09/bursa-opens-lower-as-cautious-sentiment-lingers",
-     "source": "FMT",
-     "published": "2026-12-09T01:29:00+00:00",
-     "summary": "The main index fell 6.35 points to 1,540.95 ahead of the US interest rate decision and key domestic economic data.",
-     "also": []
-    },
-    {
-     "title": "Claude AI code breaking: Anthropic prohibits cryptographic attacks amid NSA warnings",
-     "link": "https://www.malaymail.com/news/money/2026/12/09/claude-ai-code-breaking-anthropic-prohibits-cryptographic-attacks-amid-nsa-warnings/246506",
-     "source": "Malay Mail",
-     "published": "2026-12-09T01:07:00+00:00",
-     "summary": "SAN FRANCISCO, Dec 9 — Leading artificial intelligence (AI) lab Anthropic on Tuesday updated its policies to prohibit th...",
-     "also": []
-    },
-    {
-     "title": "Anthropic CEO welcomes California’s plans to regulate AI",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/09/anthropic-ceo-welcomes-california-s-plans-to-regulate-ai",
-     "source": "FMT",
-     "published": "2026-12-09T00:43:45+00:00",
-     "summary": "Dario Amodei, who favours slowing the AI race, expects serious efforts in Congress when Democrats regain control of both chambers next month.",
-     "also": []
-    },
-    {
-     "title": "Ringgit opens slightly higher ahead of Fed rate decision",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/09/ringgit-opens-slightly-higher-ahead-of-fed-rate-decision",
-     "source": "FMT",
-     "published": "2026-12-09T00:32:00+00:00",
-     "summary": "The local currency climbed to 4.1385/4.1435, trading within a narrow range as sentiment remained cautious.",
-     "also": []
-    },
-    {
-     "title": "BeIN Sports acquires French Ligue 1 TV rights for €300mil per year",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/09/bein-sports-acquires-french-ligue-1-tv-rights-for-300mil-per-year",
-     "source": "FMT",
-     "published": "2026-12-08T22:11:00+00:00",
-     "summary": "The new deal leaves Ligue 1's broadcast revenue dwarfed by other major European leagues, with the English Premier League's domestic rights deal worth £6.7 billion.",
+     "published": "2026-12-09T10:31:00+00:00",
+     "summary": "Market participants await the outcome of the Federal Open Market Committee meeting amid uncertainty over the US interest rate outlook for 2027.",
      "also": []
     }
    ]
@@ -273,101 +271,103 @@
    "name": "Cyber & Tech",
    "stories": [
     {
-     "title": "Human errors behind most successful cyberattacks: Kaspersky",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRTA5d1JQZmxlZERMLUt3S1J3RnNxWml1YXdMTndFaE1QT3lCaXE5NzBfMDIxUU9IR1Qwb1BYTHYwSVBEYVpJTldQejNCNXJSbURHNmkySkZleWliN2FGdHVzYjJ2SS1ZbGxweTZERUpIVWRkTVpGTEk4WGV1Vm1EVWlKVUZCS3ppMzFuYUM1dm5yYXpWaGtXMG43XzZpWTRST05xZEk3djFjYVFI?oc=5",
-     "source": "KLSE Screener",
-     "published": "2026-12-09T07:26:34+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Over 410,000 online scam content taken down since 2022, says Communications Ministry",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcWlDbVd6ZWdyekdVY09xMmFjRlZVQ1lzSzVHRFZLYjY1SXoyN1RhTV9RbmNtVnJ4eVU4dThRUDVWR0FtNWJxWm12VlVNT2Nkei0xYk1LVFdqLUdIdXVSd0lsYmFReVQ4Yng3MkE4eWw5MWtxWEpYMGFCVUxpT1VGY19pd1RWWl9qbUtkTzZ6UTVIWkZHOUtNRkh4LVNIdXU5RTRZeF9hS0hjS2tQNk5uZGFyRVNjRUE2VW1MTEJzU2E0aE83MkRsS0Zwbk4?oc=5",
+     "title": "Bangkok braces for rising cyber threats, data breach",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaGZJMFZLVjNrQlItMlFwVzUzaFh4cjZQTTc5bFFKZ2hpQ1phNGNVX3htY2xCY3dMMTV0MEMxMUpBWGdhNllLVUVVSGZXeDNQbERPdXYyekVMSDhJVnI5SDVjOFdUdnFfNk1hSXdkYnY4X0NKdG4tQlNHNFRfUndEa3NrVWhpV0tyQUhBV2w4T0NZN2RPaGhvMUVzT0ZHQU12a2I4T1NoZkhJZUJockg5bUt3?oc=5",
      "source": "The Star",
-     "published": "2026-12-09T07:08:00+00:00",
+     "published": "2026-12-09T23:04:19+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "Why Touch 'n Go eWallet Accounts Are Getting Suspended and How the ABC Scam Works",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY2NMOW1rampsVTRDVEFGTHpkQ1hhTEFfRlRZZDNhamJzbUtNX3BlV1lycE0xSmxRRldad1dNaENUMEIyOTVWSldSVUV0anRqdHQyb2VpQ01LdlBvYmUtOUhkNWRkQnpnRGVlOXlZU3Y0MElOckttdVYtQWlpcWh1THctU0Q3N1NKMmNaVE14dlpnRE9pOXdPVjhGLTZnSFRoN3A5eE5NNWRFLXh0eGwyRU1xdVhqZw?oc=5",
-     "source": "Newswav",
-     "published": "2026-12-09T07:00:19+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Three men who allegedly changed crypto for casino chips to hide scam proceeds charged (update)",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaFhPQnFDOHJ2VVpKaUxkVlc0aXF4eEJVdHZtUnZUZnA2MHRZWkZ3M3dOVnQxOFppX0cyQWFXWkVvcU5pejhoT2JqeUlHS21KRnE5TU44ME1BbVRjaVlyRDhuTkhvMjhBUDFlR3Z1QzFNZDhrdkdKdkk2RFlwcGZEb2VsdlBwUU5PM3p5aF9fZ2lSSURHbjVDaktKVnpvU29CUUsyWFh2VHBveEhFcFVYbTREQkxoSUtsQTNmZTJycVZaaUVaLXVXcWJoQlNLd3dIaDBVMEhoOVNhRnV5ZF9waXJ6THAxem9ERUNR?oc=5",
+     "title": "Over 400,000 scam posts removed since Jan 1, 2022",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb2RWdWphUThEMTBraVJuaHVJSTRUZzUxTmFJUHdONHc1VlRyOWRhaENqMjlrNXh1QkFiaGVKc09DNFhDZFpoWnFIZ0VBUFBTUW1mcFNvOU5Db0pCaGVrejVYYnh2YzF4a3NaZExJWHZwQlhYQ1ZpYjg2amh2b0FpMnFsQXExcHlpN01LODZxZmNGUzJmRzVvUGtwcHpkdw?oc=5",
      "source": "The Star",
-     "published": "2026-12-09T07:00:00+00:00",
+     "published": "2026-12-09T23:03:45+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "Malaysia said to grant US request on AI project to counter China — Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qX1BUQWdNWlRTcUtSeHZVb3FQZmFWaWl2c191Q0VJcW12eVc5V2phdHVpVG9FZ0F4V0VQNmVYVl9La3BCTUxOdzFMaGhESVlC?oc=5",
-     "source": "The Edge Malaysia",
-     "published": "2026-12-09T06:42:31+00:00",
+     "title": "Mida pushes M’sia up in AI supply chain",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR1lrLWJ2YjlBeFZ4Q0tYdUU1Q2F1NmJPUG9jUVhYRE9fbEdBRVMyWjV3WWUyNmVIMWdzUU1fMGN4VGx4N3NfdmlFOGZwSC1NX2tBWkpzY0gzX19ieUVqS1ZKaTFNWWpDVk56d051X200TVdDNUZqS3diaWhTeDFVZ2tyWVUydnZYcVhDQzI2LVlvUjAtVUtMc3huY3VJNXY4?oc=5",
+     "source": "The Star",
+     "published": "2026-12-09T23:03:45+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "UK launches cybersecurity plan as AI risks grow",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1Y5X1pCX3RpN2QtQlJGYkd1UGhQWGV2UHBld3hHdmpjZGQ0ZmM4ZWpkaFB5WVFGUGZsa2UtM1ZUTzg4NHdtRGFfTHVqaTNzV3dvN3dxMGpOMkI2RTYtYm82RlQzNERlbEZyaTBrOVN0amRRcW1IcVlQNG5MVUo0NExLWGJoSC1EdWRyNmM5VVlLRHdsZ3FkMmY0c05FZVNsaHZwODNrczRZQ28?oc=5",
-     "source": "Free Malaysia Today",
-     "published": "2026-12-09T06:38:00+00:00",
+     "title": "Malaysia plans two sovereign AI systems amid U.S. pressure over national project",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0FrNEJ5dHVtUFBSNGtqMHY3OFZ1a2FEdERXc1R1ZlZxSGt4OXhBakYzY3FteVpfcE5EZm1SQ2RTSi1KY2NMRGdXZG0xTEZreVlZTU9xUF8yTG1rdGpPQ3dzR0VSbWl0ZWloeDRYdTFmRzJjNzcxMXdockN4RThpaXltTE5PVzVMczFqNzZfYXdRSFktYVM0Nk9icWdTeFR2cUE?oc=5",
+     "source": "Traders Union",
+     "published": "2026-12-09T15:56:44+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "UK warns firms they face moment of ‘reckoning’ on cybersecurity",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Yak05YTBIbDhfM1QybVM4Mm9KSWR6UlZZRGdRRGZtbXl6c1lqc3VrRkdZNHlCSHM3WDBzZkhFYWw5MVduOU1Bdm1peHJ5a0JF?oc=5",
-     "source": "The Edge Malaysia",
-     "published": "2026-12-09T06:28:23+00:00",
+     "title": "CelcomDigi teams up with AWS to bring the Quick AI assistant to Malaysian subscribers first outside the US",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YdkUwOS1pVWlSV2YxQjB5cGtGRTU2OFZPcUE0MjlGdWNmeFdyVXRpMzJHVk41eDIzamVQN0Mtc1dsamFOVkg3RWV5bTdBV0hFbk1kMkpxVFRwQmVDNXJpOTN4ck9NMktzODVpdDMyc0lZWDY5VUNjRw?oc=5",
+     "source": "Nasi Lemak Tech",
+     "published": "2026-12-09T15:46:29+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "CelcomDigi launches AWS Quick AI Assistant in Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUW9BcF9jVVZRZExxN1d1SjFoSnJZc2RIY3ZLQ284bzA4YkItYWwyZW40RlhxWlBzUVZEVXJ5VmxqbmtqenEwQnIwdDFuUnl0QVh1X3JONnZUTFhYTWxvZVMxbXU1SWJWTGFFMlFtOUxZaXNCVVR4bmNodE9EbEh3cmhhNmMwOXhUdVNya0Y2Q2hNVVlTVGUxQmxobVYyZw?oc=5",
-     "source": "Telecompaper",
-     "published": "2026-12-09T06:24:13+00:00",
+     "title": "Somalia Joins IGAD Digital Integration Push, Offers to Host Next Technical Meeting",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcUtjVDY4TXl3OHVSQlBlcjlWSVhsYWtMQVRnNk9KeFlqaGZURzBaU213UGszdnZ4S2RRVEJsN0s3ZUNlRXFwWGZwUGtzMDVrSGFCZzI4ZV9aN01lOVVIR20wYWtwd3RYQngzZjBZTmN1aTJhNWlkaGkwR0tmTTVTVEtDU3lEalFFOTdwdUM1MlItMnRzNktTN0NYb1lFZ3Faa0hIQ1Q2ZTA?oc=5",
+     "source": "FTL Somalia",
+     "published": "2026-12-09T15:33:02+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "Malaysia's US-backed AI cloud raises tech sovereignty concerns",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdU0wZWNTUmZRMnNsSERibGtoTklOYkZKY3lxTlV3WTNsMlNVMm0wWXpWZWRyMk5CNm40ZmZKb0Z0ZVVRUzJUc0FYYXZvR3VnTjFUMWtFbncwNGdoOVR3aWNLcXpzdTcyTGhocXZkYktKU2UtNjBHZjM0cTQzSlY5NHN1cWNtbElsQmIyM28zVW5FUXNXZnQ0RXhpSzVMb1N4NktIR044ejFnY3IxZVNBZThEelI0OEsyVkEzWUxwMFdWMFdBQ3ExQWpjdw?oc=5",
-     "source": "Nikkei Asia",
-     "published": "2026-12-09T06:08:00+00:00",
+     "title": "Britain probes Meta over access for rival AI agents on WhatsApp",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWlBNRU9yemFKVE5tRmhVRlZMeUx6bHB2X2NFOUllbmpNb0hvTEhMWlRpRVZsMWsxN0VwaS1mZFhwYkFaOWs2cHZINjI1MmlUR2t2Yk9vczEzVlI2V0NHWVYxamtzcUtockpuSTFUbEZNSjJ2WF9GMmx4X2hMSFFmVGI1d3dZcmtTeTRYSDFMWjdHcHVuczItQTJWTzRBZW1mMHBiQ3VUelZ0Z0tBbUpwVXdJWE5LcklUMXlrM1V0RjB2VHFzWEE?oc=5",
+     "source": "The Star",
+     "published": "2026-12-09T15:29:00+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "MCMC still reviewing safeguards for online gaming platforms – Teo",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVTJvakpVTF8zbWU4MGx6RWF1bXlUa3hfVjdtOVRQUDc5QkJPLUtkazZpWmJZcWZ2ZDFiWVZoOF80eUlzQTE3el84RTFzX2Vsalg0dDA3ZTlnU21GTUVaeWZIUENyWEdzdjRmcFRpZHI4NC1sNmFCc1h5VkFDUFpVbEFKTC1MRFIzRnVQam1CSGdWNEtuTXJIblkyTEFnUjA2aHBwRmZTblBOcGlQUVAzX2lybUlKQQ?oc=5",
-     "source": "The Sun Malaysia",
-     "published": "2026-12-09T06:05:19+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Malaysia’s Investment Chief Says Chip Assembly Isn’t Enough",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOXg4LV9rMmNDWVB5b1FocTUtTS1hREhhdXY1VEh4QTFxQ3pEU2FveXJOUUtsbHctS2ttdjNHSF9wMHE0N2ZnaEFHcnlpbGxIbE51VlNxRXVwb0ozWFJUYm5yWFN4YWdNWFRTOXhjWEI4LW9xMDJ4Yk1WLS1lX1NibHBXV3RxaG1oREx2ajdGX1NyVWpSQzJkSk5GbTdFaWxZZmlpenZB?oc=5",
-     "source": "JournalArta",
-     "published": "2026-12-09T05:49:39+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Malaysia eyes greater digital, AI value through MIDA priorities - chairman",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZUF4ZUw5N0N4R1Q4dGdhcTZtS19OUXVkR1oxSHNwR0dzcUFQeWhVcnFPMVFJa1JVTVVXR1RCNFdpVFR4MXEtNlhBTFN5UDRXRlFvSnF5ZS1HMmppRmFqYTc4R3NydW1nV1htM3NzWC0wc1hLQVhZQnU0bXZndjFRa2ktOVowOGJBSUFtZVBjSFVUc2xwNDY0SXFmRHdXSHQ5U0NEOXZPdURvYmMzTVp6MjZzY2gtS241aHFGVWpR?oc=5",
-     "source": "KLSE Screener",
-     "published": "2026-12-09T04:54:20+00:00",
+     "title": "Bursa Malaysia Ends Lower Amid Banking Drag, Fed Caution and AI Sector Jitters",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DcnBvcTZLVzBUajBqRHpOS0owYnkxejFycXdrMGRBMFU1ZmUtbFNUd1hSRWlxN0Zxczh2Si1DUnEzYm5tVmZlU2FqLTZHc3RYOWh3eg?oc=5",
+     "source": "BernamaBiz",
+     "published": "2026-12-09T14:24:33+00:00",
      "summary": "",
      "also": [
-      "The Star"
+      "NST Online"
+     ]
+    },
+    {
+     "title": "Cybercrimes Bill expected to be gazetted in first quarter of 2027 – Zahid",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQUZzYjJrY3ZoMnlGYUdtZDNrMXg1QmdNaDRvSnFpaEs4V0czZlE3S3BxNFVVNTU5SEhScHo1RmxYTU9ZR0cwdnpNcEJSRGExZktkOFY0a2RfRWVzMk14R0NHWkpTZmFqNFlXaThBc0k1cVJwWkpHaENYUVNsSjJGQnJXWUs5WEt4ejZNWk9WTVJxQjhUbk1JMHlsWWJhd3dqTzJXUVU0cGxQcEsyV2FkTzdOaUVXQm9hbXRXN1pDUmJkbTc5clHSAcYBQVVfeXFMT0FGc2Iya2N2aDJ5RmFHbWQzazF4NUJnTWg0b0pxaWhLOFdHM2ZRN0twcTRVVTU1OUhIUnB6NUZsWE1PWUdHMHZ6TXBCUkRhMWZLZDhWNGtkX0VlczJNeEdDR1pKU2ZhajRZV2k4QXNJNXFScFpKR2hDWFFTbEoyRkJyV1lLOVhLeHo2TVpPVk1ScUI4VG5NSTB5bFliYXd3ak8yV1FVNHBsUHBLMldhZE83TmlFV0JvYW10VzdaQ1JiZG03OXJR?oc=5",
+     "source": "NST Online",
+     "published": "2026-12-09T13:54:14+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Cybercrimes Bill 2026 Expected To Be Gazetted In Q1 Next Year - Zahid",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFlvMjNkMnpTRF9pdVNneHZ6ODFjcWdOcWtpNENxLVppYkJ3VmNLMTJtamhGNHZHeW1nNWw2V2V3a3hYalZxQXB1eFF6OTdja0lKMXYyaklMeUVEUXMyeHhDc0dYUElkTmZPQTc2NUF6UHh6aW84dzZFVmFLcTlNdHk3WWRhRC00cG50T1QyWUo2NmtWUHFpVDlzeDRndlpB?oc=5",
+     "source": "Sarawak Tribune",
+     "published": "2026-12-09T13:52:41+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Malaysia mandates AI readiness assessment for MSMEs under national programme",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0k4YzUwcnVjbTJqblpwckVJSUxEMkpJUWtkMFRuZHloRTJrbFhFNmtzdTRYMU9naU1zVmxhWmhzN2RMbmhLNGFkYW1ZYkJjMjliR2lMbFlmVEpWSTNSVW5DcHBtTmNwaG1HazR1ZWd4SS1oSTRYSWMxUnBuUTV2Z3VyaTh6ZVItV3NPQThaN1p2WGUwZGU2Zm0tajFGOGVEaV80Tm13Q2hMOEJmMlJ3VHhsSWhCT0NiU0VJSS1LMUd1d0QyemlzazBhVHhlYkJJZzA5MjRHOXRtQQ?oc=5",
+     "source": "ET CIO SEA",
+     "published": "2026-12-09T13:29:27+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "CDOC, MAF foil over 200,000 cyberattack attempts since January",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1lEV2h5YndaNWdnVzdobm5BdnJra1NzVWlPVzJBd0FSc2lVYVNtZmZPRy1jdld3dzE5d1V2ek5RUVVMclY1YVdKU3g2ZURaaDU5bkdsVkh2eHRFcWZSS2d2djIwMjM4WFdJelRaWXBBalgxeHNrdTBGN1BYcjRQcS1kRlpYYkV5cWhJWU5EWFJ6SXhXaGMwWkIyZ1FJdXFGdFhlWQ?oc=5",
+     "source": "Newswav",
+     "published": "2026-12-09T13:03:23+00:00",
+     "summary": "",
+     "also": [
+      "KLSE Screener"
      ]
     }
    ]
