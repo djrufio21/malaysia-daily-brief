@@ -1,14 +1,30 @@
 {
- "generated": "2026-12-16T16:00:05+00:00",
+ "generated": "2026-12-16T23:04:56+00:00",
  "sections": [
   {
    "name": "Nation",
    "stories": [
     {
+     "title": "Unclaimed money in Malaysia: How to check, who can claim and how to get your money back",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/17/unclaimed-money-in-malaysia-how-to-check-who-can-claim-and-how-to-get-your-money-back/247394",
+     "source": "Malay Mail",
+     "published": "2026-12-16T23:00:00+00:00",
+     "summary": "KUALA LUMPUR, Dec 17 — Malaysians checking their finances before the New Year may want to look beyond their bank balance...",
+     "also": []
+    },
+    {
+     "title": "61 drug smuggling cases linked to Malaysia detected overseas",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/17/61-drug-smuggling-cases-linked-to-malaysia-detected-overseas",
+     "source": "FMT",
+     "published": "2026-12-16T16:00:00+00:00",
+     "summary": "The home ministry says foreign authorities seized 1.9 tonnes of drugs worth RM87.55 million and arrested 85 people this year.",
+     "also": []
+    },
+    {
      "title": "5.23mil students to receive RM200 early schooling aid from Jan 10",
      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/5-23mil-students-to-receive-rm200-early-schooling-aid-from-jan-10",
      "source": "FMT",
-     "published": "2026-12-16T15:56:25+00:00",
+     "published": "2026-12-16T15:56:00+00:00",
      "summary": "The one-off cash aid has been increased from RM150, with RM1.045 billion allocated for the payout.",
      "also": []
     },
@@ -147,28 +163,20 @@
      "published": "2026-12-16T10:50:00+00:00",
      "summary": "KUALA LUMPUR, Dec 16 — Prasarana Malaysia Berhad (Prasarana) acknowledged that ongoing rail service disruptions had affe...",
      "also": []
-    },
-    {
-     "title": "2 Filipino cops among 7 charged over firearms, immigration offences in Lahad Datu",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/2-filipino-cops-among-7-charged-over-firearms-immigration-offences-in-lahad-datu",
-     "source": "FMT",
-     "published": "2026-12-16T10:45:00+00:00",
-     "summary": "No pleas were recorded as the accused did not understand the charges.",
-     "also": []
-    },
-    {
-     "title": "Indonesian police probe locals who helped Malaysian fugitive Devid Udin evade arrest",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/16/indonesian-police-probe-locals-who-helped-malaysian-fugitive-devid-udin-evade-arrest/247448",
-     "source": "Malay Mail",
-     "published": "2026-12-16T10:43:00+00:00",
-     "summary": "JAKARTA, Dec 16 — Indonesian police are investigating the local connections of Malaysian fugitive Devid Udin, including...",
-     "also": []
     }
    ]
   },
   {
    "name": "Business",
    "stories": [
+    {
+     "title": "US stocks rally, powered by tech shares",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/17/us-stocks-rally-powered-by-tech-shares",
+     "source": "FMT",
+     "published": "2026-12-16T22:00:20+00:00",
+     "summary": "Technology shares got a lift from media reports that US president Donald Trump told Chinese president Xi Jinping that the US was willing to export more chips to China.",
+     "also": []
+    },
     {
      "title": "AliExpress vows to tackle spread of illegal items, says EU",
      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/16/aliexpress-vows-to-tackle-spread-of-illegal-items-says-eu",
@@ -260,14 +268,6 @@
      "published": "2026-12-16T08:33:00+00:00",
      "summary": "KUALA LUMPUR, Dec 16 — If you’re having issues accessing your Boost eWallet, you’re not alone. Boost has temporarily sus...",
      "also": []
-    },
-    {
-     "title": "EcoWorld looks beyond national grid to power its industrial and data centre ambitions",
-     "link": "https://www.malaymail.com/news/money/2026/12/16/ecoworld-looks-beyond-national-grid-to-power-its-industrial-and-data-centre-ambitions/247420",
-     "source": "Malay Mail",
-     "published": "2026-12-16T08:09:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 16 — Eco World Development Group Bhd has entered into a memorandum of understanding (MoU) with TNB Pow...",
-     "also": []
     }
    ]
   },
@@ -275,98 +275,98 @@
    "name": "Cyber & Tech",
    "stories": [
     {
-     "title": "Singapore blocks 22 million cyber threats in 30 days, manufacturing sector vulnerable: cybersecurity firm",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTkR4dE4za1pJNWtyT3pRel9Kb19oajN3cUtKTEY0SldGY25udS1Rd2lWMXoyQjZGSWo1cF96UVFQYUdzR1hOODVGUGY5eVhRMFVHWDhDbllEWWJMQS1XZnhkNjY4SEd1azNZd3RwTEFIM3pWcTZzZksxa1hVcEt2dkNQRUFZcDdCa3BwYVlQdUZQaTZLd0daX2FNWmk3S0xqMlFQLUZHUVYwWk5WekRhMnpwWjBSbWVsYjNramdrR3lvOHZNZ000X09VWFlDNjRVcERKMlNYZWxYUWww?oc=5",
-     "source": "联合早报",
-     "published": "2026-12-16T15:28:54+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Meta removes over 245,000 Facebook, Instagram accounts linked to scam centres",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTnY1Vi1UbDZuTmMyS1FTSkxka1ZHMF9sYzlPQmN6NFhnZU5hckpFYncwYlR5UjllSVFRNVlLdHFQS25zWE5nSjR0TlMzdE5VTmVRRU9WM1k4TFE3bDlYZlBQMXNMTG9jc1dqc1cwRDVkVXZxMFVyTkdobmNpdVI4WFdEQWpZWEtNbE5abnE3TmkyWDAxRDZmZXQ3TVJGYWRxR0NGaDZ6WHFEYngzYXRBQURrOHVCQVRkcmVZTTBuVmZKLVRzUk1EQtIBuwFBVV95cUxOR1BJZmExNExzeVdHMjZmZU5xZVotZVRqcm5qX0JJYUMwcDJLdm5lMlkzSkVQbEEwVzhwdlRKcUd3TV9ydTBmWkFid3JGYXR6Q1Q2TTIta3BFMWF3N1J0WXpXMi1ObnFDX3lDaTdYNmRPZ1QyeGR1VEUzVzZwNVo5MXRwNmRaMXhOdk9wQ2VnaUgxUjhNcFYwVG1mU21QenFmN2NfUDFmLUN4MFYtbUhfM2Judm9fR0Y4Ujlr?oc=5",
+     "title": "Australia probes criminal links to cyberattacks as PM urges AI safeguards",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVUZaTmtIUzctdnBHa1ZOR24tN3VkMGIwMnFldGsyaEd6Y3c0MWh1NWZPOVgxTzgtOTBtWWczX2szX3l2akxKMDZoWjZQVTlONkhNYTFxY0dpc3Z5ODJiTW5keDJMb0JZQnVQT1lSU0s4TnhGbmlWd1ZJeVhwc0V3aXdjc2F5Z2dzcHdZeS1kS1hzbm9pWmw1R2lYSEx4RlJ1UVBiQWR3TllCSENiT091OUVWMm1zNG9Qc1HSAb8BQVVfeXFMT2NyQ1lybm11anlDejMtU0JKSlRqU3EyUGh5M1hxLXdHVC1hbkxRdWdhTzVNcnNGa3NvNTh3YUdZZ3daV1E4anBfZGdzZmdPWjM5YlZLZVBqR2t0TEZGQ1FxQXprMUt1V0xwbzBtcEY0MHBKMkdadW50MkFEM1FSNmFhY3VkX3pMSFpHakpXNk5GSnBtMDRnSkFqd056c0k5eWt6NnBadXdDRWt5ek1NMWZ2dVQ2S2czMU5zY1RDVWc?oc=5",
      "source": "NST Online",
-     "published": "2026-12-16T14:57:54+00:00",
+     "published": "2026-12-16T22:20:09+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "Meta removes 245,000 social media accounts linked to scam centres",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMWdCQWVPc2FpVTJWbXpqelNLbmNERERWaUs3dmNmRkFqa1hLeDcxLU5hLXJIeXFfMUhaeHFpLVB0OFg4WTRqLTBOaW80Z25pR3g5NmkxclpjcF9OcE8weTVjYk5Qbm0zVnBCMktkMWxzZUxRdkJGUUVQQWkxeTE5aFRnak5sTmJkOEo0M2JVdWpKNGRRakVEblJvQUtXbGJIWW13eEgyRm1mdw?oc=5",
-     "source": "Newswav",
-     "published": "2026-12-16T14:51:15+00:00",
+     "title": "Trump tells Reuters that he and Xi discussed AI guardrails",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNnhBUllLOEhsWEc3WnJtQTlBLS1GaThkbGF4ZjRwc1k5VlF4VmM5dy1SZVplbmFETjFOZm14RVpYWDBpd0VGczR5X2RfQXQyU3RINjRlM3FMQzNqYXQwT0EwYlBHSVEtdGo2MloxMHhrYm4zZUdCdzZvNXpUWnlUMDhhdXduUXR4cEswaVdNTHFHMDRWUnYxV1VxX0RyS0lIZW15MlNRZm9MZkwxbWFQS3FMZzY0Wkk2QWZOcVI4RQ?oc=5",
+     "source": "Free Malaysia Today",
+     "published": "2026-12-16T22:16:18+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "Radzi questions delay in action after suspicious activity detected at SPM examination vault",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcXpJSlY4SlV1RGVuY3Y3U3NlSzZNVzIwY2VRTlhKdEUwWVA5VHB3dXpNUEFiUTl5U3h4Q244OXZDbWxZakl5eG9VR0U2WjAtbmUxZGt4SXIwNmE3YWRfcUJlMHI0MTdPS0pfa01HamEyRmhlbGphQ1JXdTJldlJHZXR0TE41VGJDLWtSY2k4YjNxOWxfSUN2V0hLdl83ZFlUN3h1SWZILXBYU1djRW9YU19SNkhNcWc4akZIS1BpVmlJR3FWOXdpUw?oc=5",
+     "title": "Malaysia's EPF tipped to pay up to 6pc dividend for 2026",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjcwRjNPYVUzWkdGZnlITVJNakVlTndhdVpoUm4tU0VHRW1mSzhRQkVIVGV1MjZFQmNhaXlZb2FKMC12UzVHd1dqS1RBbVo4Tm5LOWtSRGxlSGdSRUVpNlR2MzBZem9oQ2k5MHk2VmdLT1ZyWHBCOV92b3U4M3pyR05vTEhIbTVuSmg1Q1VVVThGSFU?oc=5",
+     "source": "Daily Voice Of Asia",
+     "published": "2026-12-16T22:16:16+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Latest Trending News",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpcHNHUy0tODY2c25nV1VaNzRoWGEzYnRWb2NmMnFaQ1pGdV9SdnVpZ3FYY0lWVWFOM19CMWRnTHdBdkVyRDVlN19oT3VtRzRYSS1YTk0ycl9pQnpJTVJOR3J3eF9PaVlESzVEYkFLWG0?oc=5",
      "source": "The Sun Malaysia",
-     "published": "2026-12-16T14:20:34+00:00",
+     "published": "2026-12-16T18:58:14+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "Miti: Data centres must meet power usage effectiveness requirement, 30% renewable energy targets",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYktzVEJPcHBpaGNNOXc3N0NLdmUySEZCTHlNTWJVQXZlWVV5eThTdktpMTBRbWlLMTZ4YXRoZFVrWnZpZG9JREduSFFyZHBBZlpGemxGb0FVQmxIbDBUR2kxdWw1RTNmcTJSNFp0SXNHWElUNnJJbTdGYlhhTzdsSl9OM1Z2cjVFaV90b0pJbk1uREIyWDV2VjRmZmViTmMyV3ZMSnBqeTRnQmd3clBtbjRiMENyS01DUjNkandnVGdMOVg5dVpnb0xpTEJWNGdGV2dmX2VfNFZxRVE?oc=5",
-     "source": "KLSE Screener",
-     "published": "2026-12-16T13:57:09+00:00",
+     "title": "Google: Introducing Gemini Titanium, Our Fron",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd1FGUUFtaUxHc25VdkxWRjZLa3RtOEhIaUJxQ1Z5dVBoSzhLeE10aWpqa1phNnVpejVjTzdkUElUZ2I0am51c1dzcU9tRXhYSnZKS3phX2czZ2dhVW1JbER1VmpES1VhSFlXVWxHNk9pc3gzZ1FMRkkyM3dpaHA5RFpsZXRLVGRZRE1fNGluN205cmlBMUtSdW9FcEI3T0R2X2hkUkVHRVNNcng1SjNsRkpoQ09xZzVtcWhGa0NBYmo?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-16T17:55:21+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "Phnom Penh court detains 17, freezes nearly US$500,000 after Pailin scam busts",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY3dCTlpvT2REa0FjbFZUTTRYcTBELTlPWF9MS2hFNnJxRHA2ejNwZlBlV0VWNnUxUUVkaTd5TkVxakxWYTg5b3p0QzFUTnZReVA2c2M2TzU5UUpMaFJJZ3p3bHdyMFdoOHg2ZW5JcVZwS1ExdlgzcE5odUgyWnNKMU0zZ085bTF4QzdDeVk3LW5HQjlMX2luWk9nVE5XNzczdmhDRU1uVmFRODJwN3N6S3B0T3pkeTdYUkNiRThuSk03aFZwNm12b0ZPMFpYMlMtaFc3Yg?oc=5",
-     "source": "The Star",
-     "published": "2026-12-16T13:37:00+00:00",
+     "title": "Sabah reinforces coastal security and promotes diving tourism",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV01RU2ZZaFNtVmtoX3RHWXdFSURxVXJoWk9BcjB1UTc1Zkh2ZDlFcFptWHNXTWRWVUIyc1g1NTZ6VmQzWkQ0bzlvWGJlenFDOUMyWlctM3h2OGRkZ0tvS09ES0QxY0hjYXRiVzBwaVNGTVA5Q1VpTDJGbXNnd0xkYXRtU2MtMV9hdUZVaA?oc=5",
+     "source": "Travel Daily News Asia-Pacific",
+     "published": "2026-12-16T17:09:21+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "[UPDATED] Devid Udin's arrival in Malaysia postponed to Thursday",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0piWXRmai16VWVaUEpLUVhZNGRKdUlfZWxJWXQwbi1fcDFBeVFMRk9lS3hPMTJwSUtWWTEtQXN5Zy16VmhBa09nbzZ4aHBpNV85YjRsZDJMbzFDLVdyeWMyV1lMMmpDSGV2Y05MeFdqWEFoYUFpcU5XbVVUZTlPNlpJUVFEODNJQ2o5VTlyWWZONk5mSTdTeVJWblY5cXp5S2p4XzFwLXZHUdIBrwFBVV95cUxNbVczaXkycDVlZ1EtRGRXT0YxUDRiS0NpcVptRVBxNzN5d2o0ODg2OW9QdzkxSHRyYVJGS1RGeGtfaWdUdkUtQ05sNEE0UnE1bGo5ZVRScGYxMWVwMmw0MHNUZW9lTEFLUTZrZ2c0VWs2Qnl5SmNtMFRZd1ZSY1JWVVhtSVZxSDFqTHpFTEV4UXVmdnlkQ0J0dmVDM1c1dXRacnBWZ05fYjZMT0lUQm9B?oc=5",
-     "source": "NST Online",
-     "published": "2026-12-16T13:34:08+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Goal-crazy Malaysian U-15 girls crush Bahrain 8-0 in Tri-Nations clash",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNXZHTGNFaEdoMVlmOXJQMlM2bTdJLXJsNkRJNHh4eG1Jb3FhUE1hc1ZiSjFiVmh6ai1oN18xVE1TNHllbXB1aWdpRi1rMHByclEwUVc0azJWSldRbVM5NzBUZldES0dEVVo0Qll0ZURTbUpDQ190LWRGQnEzS0J3TkFkX0N4YUIzWW5wUGE0cjRSdE82aEljbll6SmZuTkRqMzZIYUM1VW5vSXg2Qng3dGZQaFB2RkJkaWIyb1FzWdIBxAFBVV95cUxPVlR5WTNsb3F3dzd6M3FhUmxRaVVzQktrTW5KdTJHalFGTmk0OF9pSnc1cU1ibktyWm1xNVZ2SjRRLXJzLWkyeS1laHd6QUV0U1ZZbjQ3QWVaUDA3QjVaQXFiOEZjMnduN1pnbTZOOVNFNU1IQXRUc0xrUHJNREVJaFAyUTRSOGFMUlF2M3B3b3paUkt5YkV4cnVjT2xkUzlFWXFSYVcxbklLSE9tNUFrdU1UMVUtQ3RvVm1RenIzOUNRVXZJ?oc=5",
-     "source": "NST Online",
-     "published": "2026-12-16T13:18:35+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Bursa Malaysia Opens Lower as Nvidia Leadership Crisis Rattles YTL Stocks",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUVxTG5vZzhNN3lWTjlTOFB3Z1ltX1VpSk9Xa1hYUkhoRHZhTVhDb0ZWOHFickJoU3BVSE8yOHZsZGFXSlNJcVA3THZZc3RBU0NVZ1RwUi11SnNWS2pGaEE3RFRQdHpnWllBSVdDLUVqT3p6cHRKNWxvWUZNRjlpay1CMWhYYkV6ek9RMGViLXc2RXNreGROUE5nYndidTBGdTkw?oc=5",
-     "source": "Vocal",
-     "published": "2026-12-16T13:12:52+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "The next competitive advantage in tourism may be digital trust",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMW55WmJZd2o0bUZNMHBRZW04T2lNaDJxaHZORk42ckc0UkRWREhUU3BkWEU3SUc1NXlYSVlQbi1MOFpiSzgxNjlYY05vdDVaT09yczZHY1AtNHhLTWlJMDRoa08tSEtYOENuZWhjNUcyZFNIRjZSb3A2YXNvOGtha3JxYnV0TWdRYVZqdG45RjlhRmNCNXpvTVBJeXA0TjdROTRIYVdzbjI5NmdXOUE?oc=5",
-     "source": "Hospitality Net",
-     "published": "2026-12-16T13:10:25+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Meta removes 245,000 suspected scam accounts in global operation, with help from Singapore police",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15Y2hpUGpjMTN1anRSVGJfRWk0ank3WldrS1phS1NNRVV1ZVByek9PajVBa1VqbmZUQ2RtVVVsMTJkaExIY3hocFZ0Mm1YVE5GN1FMelB0WUhXczFDbVZtRFJFcnR6Z0tUOFdlWlFuU0tJeTdtN1M0REdGMA?oc=5",
-     "source": "Yahoo News Singapore",
-     "published": "2026-12-16T13:08:55+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Malaysia’s economy seen growing 5% next year",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcWlUMVMtem5kdF8xWkhmMUlhM3lBTUplMTc2cWNrS3hmV3pRaVk0VmIyRy1LSllBSGVuNnlqaExqdF9Ic2xLLXR2dzBScFQzZm1TTldxU2tfbWgxMkc1bjczUmNHTXNzSTI3N2VJLWNsNS1yVm1wcnJnTU1FaHpfc0dZU3huTUF1ZXl1RUF3?oc=5",
+     "title": "Meta launches Muse AI in India after ousting rivals",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeEVYaVoxTDZBX2NNQnpXOXJSdzN0b3ZkYzNFSnN1c0J6VzFnSWtfcGViR2szandaTlBmd0xrajBKc3FUcDFSbW9HN2xKUnRtMmQtOUhpSjlOLThjaFNieExKTGlwMDVsREsySF81OXhFQ09EeWZpWFpuc2hBWURiVjNLVzFOUQ?oc=5",
      "source": "The Sun Malaysia",
-     "published": "2026-12-16T13:04:02+00:00",
+     "published": "2026-12-16T17:07:38+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Centara to debut COSI lifestyle brand in Bangkok",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFhmc3Y4ZGdoWFR2a2VER3VfVDNtRzk3NEo4ZHp6MmFndDZ6RGpNOEFZaWtsaWFmT2J1T2x6VjU5VDVMMC1uWlpGd0kxOGk4ZlczRVlEMmdfa19FejNTLU1SUTBkcmRvTGpoMTBHNV9PeS1CTFdhSjV6dVpWQ05rMHVPNFh5Z0daT3RuT2NnT0Y?oc=5",
+     "source": "Travel Daily News Asia-Pacific",
+     "published": "2026-12-16T17:04:21+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Google Unveils New AI Cybersecurity Model That It Says Is so Powerful You Aren't Allowed to Use It",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX3NHcmZ6OGxDMWJiZFppd2pBUTVIU0twSjhWTlNZUHBuSng0QS11LXRNQjVrYlVocTN5SVRMZS1XX0k5X2pvNHR6M05ZekU0QXU4eGxjMUxrZXBmeHVQSEw2TU1Pdzg1YmdWUzBsTmwxNjh4Q2YwWkc5NF9PVjZsRDY1Z3k0Q0Y3OGVmakVDT0ZUS3FfQlU2M3I1Qzl5TnFPRHI4?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-16T16:40:10+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Cyber safety needs squeeze world's strained public purse",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdVEwVEVMRHFmeGxOUGV3MzVHb01KOEl6RzZZTTAzNFF2NjFrTTVrUUZCYlVDVW1sT1Z1WkgxZXZ3eTRJMGpQQ0tNTTJsV0xTLS1MYzdoUUpETXlmVi1yWDJUNzlYRmRZY1NoejktTmZxWFVQVkxaTkJwSzBITHgwWi1ZU09YOFYwV3V2VVh1ZFFfaDF6QVVyS2tfMjJtUjQzZTRIdm94QUZCb2N0UWJySThMUdIBuAFBVV95cUxOTzMtYXViMUN4TzhzQlZJR3NhbGlwYzdZZDBhYldrdXRyakpNZENPcHE0X00ycmNKV2t3NW5ReHY2T1FrbVJaWDRDcFZ6LWtzV3k4Y1ZBQ2M0blFrVnlpMUpHcGtqNzk1RHBieXZLRV80bzhrWDlqSG5DRlNsczJHRDN0NzBvTmFUUXhkZzRjb3N4VjBEczJRd0w0Ujl5c0RJRUpDTUIyelVWZVg1THBaUmN3Q0dTNkZu?oc=5",
+     "source": "NST Online",
+     "published": "2026-12-16T16:18:16+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Bursa Malaysia Ends Morning Session Lower Amid Regional AI-Related Selling Pressure",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDT2pHS3hLQkVxckRKUUVFUlhSYkxBclA3RUZqMHNtUkNrZ0ViVkxZSjZqWmI3V0hUc19ZenlDZHJZMTNpNGV5M21zbWtkSXFhX3JSSkZpMEJud3FIZ2RIQ0NhMA?oc=5",
+     "source": "Bernama",
+     "published": "2026-12-16T15:51:35+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "147 Developers Build AI Prototypes At Sea x OpenAI Codex Hackathon Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qMHE0UkdlVmtkYng1SzBnNlRkbV9iX21QM0FpRWZnU3Y2Y2VHVm9BWTQ2ajVJVVlPR2RzcktHdUNDZXljUkJ4cVpob25nenJLRHBuTDlndG82a09XdGdfYnBLQ3F0QUlXTl9VSko5QW1mbnJLLTd0QTFvY0VQN3M?oc=5",
+     "source": "Pokde.Net",
+     "published": "2026-12-16T15:42:09+00:00",
      "summary": "",
      "also": []
     }
