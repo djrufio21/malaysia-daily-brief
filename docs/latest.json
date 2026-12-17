@@ -1,9 +1,33 @@
 {
- "generated": "2026-12-17T16:38:30+00:00",
+ "generated": "2026-12-17T21:15:48+00:00",
  "sections": [
   {
    "name": "Nation",
    "stories": [
+    {
+     "title": "Mosque visits not linked to GE16 seat choice, says Anwar",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/mosque-visits-not-linked-to-ge16-seat-choice-says-anwar",
+     "source": "FMT",
+     "published": "2026-12-17T16:11:00+00:00",
+     "summary": "The prime minister says he has not decided where to contest in the next general election, adding that Tambun remains an option.",
+     "also": []
+    },
+    {
+     "title": "Umno challenges Kamil to prove party led plot to topple govt",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/umno-challenges-kamil-to-prove-party-led-plot-to-topple-govt",
+     "source": "FMT",
+     "published": "2026-12-17T16:00:00+00:00",
+     "summary": "Kedah Umno information chief Shaiful Hazizy Zainol Abidin says the party’s supreme council did not raise or consider any proposal to withdraw from the unity government.",
+     "also": []
+    },
+    {
+     "title": "Cops arrest man over attempted kidnapping of 13-year-old girl in Ipoh",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/cops-arrest-man-over-attempted-kidnapping-of-13-year-old-girl-in-ipoh",
+     "source": "FMT",
+     "published": "2026-12-17T16:00:00+00:00",
+     "summary": "Police say the 20-year-old suspect's phone contained suspected child sexual abuse material when he was arrested.",
+     "also": []
+    },
     {
      "title": "Muslims who join non-Islamic rituals at concerts may face shariah action",
      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/17/muslims-who-join-non-islamic-rituals-at-concerts-may-face-syariah-action",
@@ -139,30 +163,6 @@
      "published": "2026-12-17T11:34:00+00:00",
      "summary": "DAP’s legal bureau chairman said Anwar Ibrahim’s aide, Kamil Munim, had pointed to certain quarters within Umno as being particularly keen to see the alleged plot succeed.",
      "also": []
-    },
-    {
-     "title": "Home minister: Slight change of plans for Kelantan’s RM400m police HQ as ECRL extension cuts through site",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/17/home-minister-slight-change-of-plans-for-kelantans-rm400m-police-hq-as-ecrl-extension-cuts-through-site/247581",
-     "source": "Malay Mail",
-     "published": "2026-12-17T11:11:00+00:00",
-     "summary": "KOTA BHARU, Dec 17 — Construction plans for the new Kelantan police contingent headquarters complex in Tunjong here need...",
-     "also": []
-    },
-    {
-     "title": "Umno man files police report over 2 Facebook posts",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/17/umno-man-files-police-report-over-two-facebook-posts",
-     "source": "FMT",
-     "published": "2026-12-17T11:05:00+00:00",
-     "summary": "The posts allegedly link the party to Devid Udin, the main suspect in a syndicate allegedly smuggling drugs using RMAF assets.",
-     "also": []
-    },
-    {
-     "title": "Expose, sack and charge plotters - even if one is DPM, says DAP MP",
-     "link": "https://www.malaysiakini.com/news/916727-expose-sack-and-charge-plotters-even-if-one-is-dpm-says-dap-mp",
-     "source": "Malaysiakini",
-     "published": "2026-12-17T10:27:54+00:00",
-     "summary": "Rayer calls for disclosure of identities, probe under Section 124B of Penal Code.",
-     "also": []
     }
    ]
   },
@@ -175,7 +175,9 @@
      "source": "FMT",
      "published": "2026-12-17T14:54:34+00:00",
      "summary": "Potentially compromised information includes identity-document details, images submitted for verification and the resulting assessments.",
-     "also": []
+     "also": [
+      "Free Malaysia Today"
+     ]
     },
     {
      "title": "ECB lifts interest rates again amid ‘persistent’ energy shock",
@@ -271,19 +273,102 @@
    "name": "Cyber & Tech",
    "stories": [
     {
-     "title": "EU hits TikTok with €1.91b fine over ‘addictive’ app design",
-     "link": "https://www.malaymail.com/news/tech-gadgets/2026/12/17/eu-hits-tiktok-with-191b-fine-over-addictive-app-design/247584",
-     "source": "Malay Mail",
-     "published": "2026-12-17T11:41:00+00:00",
-     "summary": "BRUSSELS, Dec 17 — The European Union (EU) has imposed a record fine of €1.91 billion (RM8.55 billion) on TikTok over it...",
+     "title": "Software Companies Face Tough Start to 2027 as AI, Cybersecurity Spending Squeeze Budgets, Morgan Stanley Says",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcjh1cEVkcFV4aURleTlOaTZ4d05LMERoNEY2T0dNVUs3NjBvOFJodDVEZnJfS0pycUo1dm10RDF3RHJ5NG9pWG1qRmFvQzM1cG14YkZoTFdTWVBSaG1zVTFENlhzZU5ZRXN1a0NNWElyeExWX0k2bzU0Y2Fna3hKa3FiR1pPTVY4ZVB1Z0o2UVNrMTB0ME5oOVVrVldLQ0Z0REx5c0laOFFieW8?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-17T19:12:23+00:00",
+     "summary": "",
      "also": []
     },
     {
-     "title": "Acer closes 2026 with Predator handheld, Nitro desktop and portable monitor",
-     "link": "https://www.malaymail.com/news/tech-gadgets/2026/12/17/acer-closes-2026-with-predator-handheld-nitro-desktop-and-portable-monitor/247500",
-     "source": "Malay Mail",
-     "published": "2026-12-17T03:06:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 17 — Acer Malaysia is closing the year with three new gaming products: the Predator Atlas 8 handheld,...",
+     "title": "Latest Trending News",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORnB4d2FKX3F6UFBaZFQxU1hKeFpjYlRoOUVMMWtVMi1oTnBZTkVFQVVuSFBVMjJ0Z3pTSGxDMG1zd3JjeXdzLUx5OHF4WEo1RXAyMWRaU1Y0dUNNR3o5RHhacjkyYlp5TWdSdkZNQmx2clYtbG1FSGVVcTZpVElCa2xGTXV3LVdrRmZtNTFpZHNwODdTTjBwWS16akVmZEdRNGc?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2026-12-17T17:39:28+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Nestlé Shares Lag a Rebounding Swiss Market as Turkish Watchdog Sizes Up Data Breach",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWUs3dnowZjZ3ZEpscFdGZHZURmUtZzZVS0J2OVZOZVlENl9DaVJBMXk4UFQwaEJxeFdiUVhpcXY4eUdESk1kb1pqa3ktRzM0Z3BPNnBvQ1hUbFg2N3RrSm1EbXUtcTlsNHE3WTRtTFZIWmpiejZVNnB3UnRfMnJmQ2xfcEZpX3Zyam5oZnViTkJqQ0VPY21DQ05vV2QxRi1UVFNzTDhWRjdwcGFMb2lMZjFMYmRDdnlBNkhuaVFnODJUWnV5TWJrRE1SdXNBQ2lkRWhVeEoxeUFSQmFEVVlIX0ZIbnRLVzdyNEhr?oc=5",
+     "source": "AD HOC NEWS",
+     "published": "2026-12-17T17:24:00+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "In defending police force, PM Anwar Ibrahim says give credit where due",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSmRybnVQbVlpQ2JzaXNiNDdLRzZBek9NMFVpVkNjUTM1a2lteEJwNEY3SWh0T1lBc0l6T1hHMC1PQk1icWNlbTBsbm5VRnM0TUNvX2htSmJMSmVVNlBzVFRKM3NXaWloMkxQTmU2WGdlOVJDNi1xUVZkMUU4dDdJbnRWSmltSjNKLV9MREQyQjhFU21ZOGxGeEdZQ3JDajlRaDNLbUQ4RS1GbUhGNnNN?oc=5",
+     "source": "Newswav",
+     "published": "2026-12-17T15:42:48+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "U.S. Stock Market Update | Google (GOOGL.US) Surges Over 3% with Launch of Cybersecurity AI Model Gemini Titanium",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdUNFOXVYWFMxa1R3OVZqY2otMFBmc0tOY3RNRnJMU0dVWHg0WHlQY0lkLW5lUVlHdGhYUTNRemtQMXFoOW5DcWpYUFpld0l0UURhVEhfRWdsMk1EV3lWNnVtQkFSTFlWVDA3REl0a3VxaDl2UnVpSkkxeFhsNDdZc1dCVkJBQUJYcEFmVTBtSF9icEdWUG5KbnZ4b1VNbl81YXc?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-17T15:40:57+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Nestle Malaysia, Yinson, UWC, Binastra, MyNews, Takaful Malaysia, Atlan, Zelan, Asdion, Revenue IF, WTS Capital, S P Setia, Metronic",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DVjJVdHZYYzdWMmUzTmdrVjRFbUlPTUZza3VyQXJIZWdRUEVEVTI0R0YyUjdfUVl3MjhsLVVoT0x1TEtjVWhKYUU2WWVkMHRQ?oc=5",
+     "source": "The Edge Malaysia",
+     "published": "2026-12-17T15:29:48+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Aurora Mobile Brings AI in Action to Malaysia, Signs Tripartite AI MOU with IP Core and 1CloudStar",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOEo3dTBZeDNhTlNka05rWlN4WmdReF9xZm52SnNzSkNHSWFBNkZLaEdzY0tSUWlQZUNBSnNHXzhZRk5BdTdpTlp4Z0VaOEdZUHZzU1lKUUpKSE9zX1E4allDVmhNelF4bTlIMGdMcFcxaUVDZjFtSUxzS3o5anUxUlJRV3drel9KV3hJblVDV2dqU05Rb1o4bTNXUVA1aEl1eXk4bEpPVjlsaWNjcHE0dFNqVQ?oc=5",
+     "source": "TMCnet",
+     "published": "2026-12-17T15:26:04+00:00",
+     "summary": "",
+     "also": [
+      "www.marketscreener.com",
+      "StockTitan"
+     ]
+    },
+    {
+     "title": "Australia's hacking crisis offers a glimpse of AI-powered threats ahead",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdFc4aXB1akFEMkpGd2xiQklOZnJxNEdnYUE3Q0oyN292bmJULWlPd2JocDJUVER0aEltTGhHNmxtbmVyelROb1VPY2xFN2F0VllvdEJmRHBwckJLSFYxc195SkNLNkZpbVc4V094VGV2VjI0VVJuMU9IX3UzNUJjTGw3dTNqMWVpZEw0eF83LUtmUTUxc3FhRm44NGdxb09pb0pVOUU0MHZGNWZVX01iZDZ1ZF9jWkht0gG-AUFVX3lxTE5WTE42YVJqT3Z1b3M5WUdTQXR2Rjl3bWFfT1BrTEpSMUdKelY1RmlvVFpOdWxfQ3lTNmRHbzZnWXBfVkpvRnRMTHgyc3pXNUlZRm9KaGJYNHc5Z2xzanRkajFWNlFBRWx4Z245TzAwbGczSjRLMmVLT2w0QmFNdkQ2YzM3MVh5cjhESno2WmpJMjVmTU5JdHBoNE9hamFPUVNudl9vUVBxeE5oZkNoVThmRERhVGJpN2NyaWxuTlE?oc=5",
+     "source": "NST Online",
+     "published": "2026-12-17T15:15:10+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "WTS TO LAUNCH AI TOKEN FACTORY IN MALAYSIA POWERED BY RAFAY",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHNfTTdDdjhwaEFaQldEM0p2MFJoYloyNTUzUk9tandSN2lJcjRFaE8tby03NEk3OG1Lb2N6X1VsMXgyT0cyanF6MUtrQXkwZWgwQ2dRMmRTaEV3OGR0WFQ0WGlXaXB6VjdxTlkxVmtkWnRIcVFOdzFFZnQzM2JCdFlfOWYxRVV0bXhDeDQ0UlNqeTZtd3ZwN25rVHV0LURTTUhLOElOODI1U01KSTJtT0plSUNSUQ?oc=5",
+     "source": "PR Newswire",
+     "published": "2026-12-17T15:15:00+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Anwar: Cyberattacks on national institutions remain a daily threat",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFFqYzRtVktvTnBHRGNXNGJhYTNWeWVvQTJpdkNrSGNIZVV3UnV2RmEzQTdrcEU0RTIzQ1hwY05wVnBCN2ZmWlNiRkI5YU1jSFlQR2U2dG9yTGg5dlhBeVVoQ0RCTGl5R3FTZ25SMDJ0WFNic1Q5Njl6TUg1TmdzYVlhQ2xHLXp3bXptQmR4alVpaW1naURERnVDZXBoRVNhT000SmNWV21obDZFbVRVOG42RHhuV3Z2ZVh3OGw4eXhvTDTSAbYBQVVfeXFMUF85ZWVKV0gwdFhRTFRVVWdrdl9YRWZSYWoxVHlaRHg5Qk5JV2RURkFSU2p3SjZNb2tQSVphdEh5RUhDdmlSRTFTVDhhSFNOT2ZhUGE4S2VuT3JzaENRNjJzZ1gxMURTc0YwdEhTYUl4TWNiZlU5cWJaQzVoVVp4ZWNIYWdvcENlbndhdy05TWFVWjhtUmw2dDFGeGNsSDZTQkdJZmxEVWdTUDFlM1d3MDlHMWpwZUE?oc=5",
+     "source": "NST Online",
+     "published": "2026-12-17T15:02:46+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Dialog blocks 5m malicious messages in six months",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc0Vpdno5MkJiTkI1ZzNVZTVIQmx0X2U2bEhKak1kTnNyekJKVGM0dGpRV3dyQjRHanZPWmgzUlFmQzZ4ZTNpTE9IaU44N0VNWnZhNzFzV2pNT3o5SUFOcENjcXZ4ZVhjbUF0SjVERzl2a0M5M3pWWEJPTV9uNm9uMlVRWElyUl9tV0JwZUFuN0E4WVRtX2lSMWZvQTRXUEt5TVBMczZYdko4NEpjV0tnOVpSa1dhRHpnYzFFZnpoQUFPZw?oc=5",
+     "source": "Developing Telecoms",
+     "published": "2026-12-17T14:45:17+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Alibaba.com And MATRADE Launch Malaysia Halal Pavilion To Boost Halal Exports",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOTNJQjVLRGpPQWViZlVHRzNLUmpieVBKTUxnajdKc0RJVUxJQWRITlBraFBRMkdXaWE1VnBVcFpBd0VpRjQzSVk1alVDc0RYc2Q4SGNRcFVrOTE1S0NRUXdTaDJkWXVJSTFEb3Y5ZkQ3Zm9NQVRkNmtUMG5yNlMyZA?oc=5",
+     "source": "Pokde.Net",
+     "published": "2026-12-17T14:40:44+00:00",
+     "summary": "",
      "also": []
     }
    ]
