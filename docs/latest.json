@@ -1,172 +1,169 @@
 {
- "generated": "2026-12-20T06:24:22+00:00",
+ "generated": "2026-12-20T13:23:06+00:00",
  "sections": [
   {
    "name": "Nation",
    "stories": [
     {
-     "title": "Fresh out of jail and back in a white coat? Woman allegedly poses as doctor again at Serdang clinic",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/fresh-out-of-jail-and-back-in-a-white-coat-woman-allegedly-poses-as-doctor-again-at-serdang-clinic/247896",
-     "source": "Malay Mail",
-     "published": "2026-12-20T06:14:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 20 — A 30-year-old woman recently released from prison allegedly passed herself off as a doctor again,...",
+     "title": "Cable theft suspects crash while trying to flee police",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/cable-theft-suspects-crash-while-trying-to-flee-police",
+     "source": "FMT",
+     "published": "2026-12-20T13:03:01+00:00",
+     "summary": "The two men, aged 26 and 34, were arrested after their car skidded off the road while being chased by a patrol car, police said.",
      "also": []
     },
     {
-     "title": "'Four hours and you're inside': Hamzah's remark amounts to political intimidation, says Mahfuz",
-     "link": "https://www.malaysiakini.com/news/916869-four-hours-and-youre-inside-hamzahs-remark-amounts-to-political-intimidation-says-mahfuz",
+     "title": "Mere rumour, CSA with PAS or PN will not happen – Samsuri",
+     "link": "https://www.malaysiakini.com/news/916884-mere-rumour-csa-with-pas-or-pn-will-not-happen-samsuri",
      "source": "Malaysiakini",
-     "published": "2026-12-20T05:42:01+00:00",
-     "summary": "Punishment can only be handed down after guilt is proven in court - Amanah leader.",
+     "published": "2026-12-20T12:58:17+00:00",
+     "summary": "PN chairperson says there is no such discussion among top party leaders.",
      "also": []
     },
     {
-     "title": "Motorcyclist killed, pillion injured in Tapah TNB pole crash",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/motorcyclist-killed-pillion-injured-in-tapah-tnb-pole-crash/247892",
-     "source": "Malay Mail",
-     "published": "2026-12-20T05:41:00+00:00",
-     "summary": "IPOH, Dec 20 — An Indonesian man died and a female compatriot was injured after the motorcycle they were riding reported...",
+     "title": "Accounts clerk duped of RM300,000 by fake boss",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/accounts-clerk-duped-of-rm300-000-by-fake-boss",
+     "source": "FMT",
+     "published": "2026-12-20T12:44:00+00:00",
+     "summary": "The woman made two bank transfers after receiving a chat message supposedly from her boss, police said.",
      "also": []
     },
     {
-     "title": "Malaysians’ money is safe in banks, Fahmi says after RM10,000 transfer cap takes effect",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/malaysians-money-is-safe-in-banks-fahmi-says-after-rm10000-transfer-cap-takes-effect/247887",
+     "title": "Up to premier whether to form energy ministry, says Ibrahim Baki",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/up-to-premier-whether-to-form-energy-ministry-says-ibrahim-baki",
+     "source": "FMT",
+     "published": "2026-12-20T12:40:00+00:00",
+     "summary": "The Satok assemblyman, who was a deputy minister in the previous state Cabinet, is at the centre of speculation about being made energy minister.",
+     "also": []
+    },
+    {
+     "title": "Malaysia’s military on 24/7 cyber watch as national threat level set to rise",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/malaysias-military-on-247-cyber-watch-as-national-threat-level-set-to-rise/247931",
      "source": "Malay Mail",
-     "published": "2026-12-20T05:02:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 20 — No cyberattack on Malaysian banks has so far resulted in customers’ savings being stolen, Communi...",
+     "published": "2026-12-20T12:17:00+00:00",
+     "summary": "PUTRAJAYA, Dec 20 — The Malaysian Armed Forces (ATM) is maintaining its highest state of readiness against cyber threats...",
+     "also": []
+    },
+    {
+     "title": "Armed forces monitors cyber threats 24/7, says military chief",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/armed-forces-monitors-cyber-threats-24-7-says-military-chief",
+     "source": "FMT",
+     "published": "2026-12-20T12:12:00+00:00",
+     "summary": "The chief of defence force says the military is always 'at its highest state of readiness' in facing all forms of cyber threats.",
+     "also": []
+    },
+    {
+     "title": "Sabah landfill fire under scrutiny as DOE warns of RM1m fine for open burning",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/sabah-landfill-fire-under-scrutiny-as-doe-warns-of-rm1m-fine-for-open-burning/247930",
+     "source": "Malay Mail",
+     "published": "2026-12-20T12:06:00+00:00",
+     "summary": "KOTA KINABALU, Dec 20 — The Department of Environment (DOE) will take stern action if investigations into the fire at th...",
+     "also": []
+    },
+    {
+     "title": "Shipping firm threatens court action over ‘ghost cargo’ blending of Indonesian palm oil at Port Klang",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/shipping-firm-threatens-court-action-over-ghost-cargo-blending-of-indonesian-palm-oil-at-port-klang/247929",
+     "source": "Malay Mail",
+     "published": "2026-12-20T11:58:00+00:00",
+     "summary": "PETALING JAYA, Dec 20 — A shipping company has urged the government to tighten inspections of palm oil cargo, and says i...",
+     "also": []
+    },
+    {
+     "title": "New backdoor into Malaysia? Kelantan maritime authorities uncover suspected migrant-smuggling route via Thailand",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/new-backdoor-into-malaysia-kelantan-maritime-authorities-uncover-suspected-migrant-smuggling-route-via-thailand/247928",
+     "source": "Malay Mail",
+     "published": "2026-12-20T11:55:00+00:00",
+     "summary": "PASIR PUTEH, Dec 20 — Swift action by the Malaysian Maritime Enforcement Agency (MMEA) led to the arrest of seven undocu...",
+     "also": []
+    },
+    {
+     "title": "PN not out to oust federal govt before elections, says Samsuri",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/pn-not-out-to-oust-federal-govt-before-elections-says-samsuri",
+     "source": "FMT",
+     "published": "2026-12-20T11:54:00+00:00",
+     "summary": "The opposition coalition's chairman Ahmad Samsuri Mokhtar also sought to distance the coalition from rumours of a plot to topple the BN-led unity government in Perak.",
+     "also": []
+    },
+    {
+     "title": "‘Boss’ said transfer, she obeyed: Kemaman clerk loses RM300,000 to WhatsApp scam",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/boss-said-transfer-she-obeyed-kemaman-clerk-loses-rm300000-to-whatsapp-scam/247927",
+     "source": "Malay Mail",
+     "published": "2026-12-20T11:36:00+00:00",
+     "summary": "CHUKAI, Dec 20 — A company in Kemaman suffered losses amounting to RM300,000 after a female account clerk fell victim to...",
+     "also": []
+    },
+    {
+     "title": "MMEA foils migrant smuggling bid in Kelantan",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/mmea-foils-migrant-smuggling-bid-in-kelantan",
+     "source": "FMT",
+     "published": "2026-12-20T10:44:00+00:00",
+     "summary": "The maritime enforcement agency detains seven undocumented migrants and one local man who provided ground transport after they were dropped off a boat.",
+     "also": []
+    },
+    {
+     "title": "Floodwaters recede in Penang, but Perak rivers remain at danger levels",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/floodwaters-recede-in-penang-but-perak-rivers-remain-at-danger-levels/247926",
+     "source": "Malay Mail",
+     "published": "2026-12-20T10:30:00+00:00",
+     "summary": "KUALA LUMPUR, Dec 20 — The flood situation in Perak remains largely unchanged, with the number of evacuees rising slight...",
+     "also": []
+    },
+    {
+     "title": "Audit dept denies recommending LTAT sale of BPlant stake",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/audit-dept-denies-recommending-ltat-to-sell-bplant-stake",
+     "source": "FMT",
+     "published": "2026-12-20T09:58:00+00:00",
+     "summary": "The department says the proposed disposal is part of LTAT’s own strategic planning, and not a specific recommendation in the Auditor-General's Report 2024.",
+     "also": []
+    },
+    {
+     "title": "Pahang BN, PAS brush off Harapan 'kingmaker' warning",
+     "link": "https://www.malaysiakini.com/news/916881-pahang-bn-pas-brush-off-harapan-kingmaker-warning",
+     "source": "Malaysiakini",
+     "published": "2026-12-20T09:30:00+00:00",
+     "summary": "MB dares Harapan to try, PAS says it has no plans to discuss cooperation.",
+     "also": []
+    },
+    {
+     "title": "Flies in drink and claims of spoiled tofu in fried noodles land two Negeri Sembilan eateries in hot water",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/flies-in-drink-and-claims-of-spoiled-tofu-in-fried-noodles-land-two-negeri-sembilan-eateries-in-hot-water/247924",
+     "source": "Malay Mail",
+     "published": "2026-12-20T09:27:00+00:00",
+     "summary": "SEREMBAN, Dec 20 — Two food premises, in Kuala Pilah and Sendayan, have been issued with enforcement notices following c...",
+     "also": []
+    },
+    {
+     "title": "Cops summon Sri Semantan gold shop founder, top management",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/cops-summon-sri-semantan-gold-shop-founder-top-management",
+     "source": "FMT",
+     "published": "2026-12-20T09:11:00+00:00",
+     "summary": "Another round of arrests is expected as investigations into the alleged investment scam continue, with 30 people detained so far.",
      "also": [
-      "AsiaOne.com"
+      "Free Malaysia Today"
      ]
     },
     {
-     "title": "Act fast on complaints about migrants to stop vigilantism, Ayob Khan tells cops",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/act-fast-on-complaints-about-migrants-to-stop-vigilantism-ayob-khan-tells-cops",
+     "title": "Search concert in Kelantan? State govt cries foul over viral poster with ‘ticket’ QR code that leads to holiday deals",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/search-concert-in-kelantan-state-govt-cries-foul-over-viral-poster-with-ticket-qr-code-that-leads-to-holiday-deals/247921",
+     "source": "Malay Mail",
+     "published": "2026-12-20T09:05:00+00:00",
+     "summary": "KUALA LUMPUR, Dec 20 — Fans hoping to catch Malaysian rock legends Search in Kelantan this Christmas weekend could find...",
+     "also": []
+    },
+    {
+     "title": "National Audit Dept rejects claims it recommended Boustead Plantations stake sale, says decision rests with LTAT",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/national-audit-dept-rejects-claims-it-recommended-boustead-plantations-stake-sale-says-decision-rests-with-ltat/247920",
+     "source": "Malay Mail",
+     "published": "2026-12-20T08:56:00+00:00",
+     "summary": "KUALA LUMPUR, Dec 20 — The proposed disposal of about 75 per cent of the Armed Forces Fund Board’s (LTAT) stake in Boust...",
+     "also": []
+    },
+    {
+     "title": "Verify bankruptcy status for director, audit committee nominees, cooperatives told",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/verify-bankruptcy-status-for-director-audit-committee-nominees-cooperatives-told",
      "source": "FMT",
-     "published": "2026-12-20T05:01:11+00:00",
-     "summary": "The former deputy inspector-general of police says the perception that reports are being ignored may push the public to confront foreigners themselves.",
-     "also": []
-    },
-    {
-     "title": "Johor MB calls for flood readiness as continuous rain warning covers five districts until tomorrow",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/johor-mb-calls-for-flood-readiness-as-continuous-rain-warning-covers-five-districts-until-tomorrow/247886",
-     "source": "Malay Mail",
-     "published": "2026-12-20T04:52:00+00:00",
-     "summary": "JOHOR BARU, Dec 20 — Johor Menteri Besar Datuk Onn Hafiz Ghazi has urged authorities in five districts to prepare for po...",
-     "also": []
-    },
-    {
-     "title": "MP urges investigation after floods hit parts of Nibong Tebal for the first time",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/mp-urges-investigation-after-floods-hit-parts-of-nibong-tebal-for-the-first-time/247885",
-     "source": "Malay Mail",
-     "published": "2026-12-20T04:39:00+00:00",
-     "summary": "NIBONG TEBAL, Dec 20 — The cause of the flooding that struck several areas in Nibong Tebal following heavy rain yesterda...",
-     "also": []
-    },
-    {
-     "title": "After filthy toilets and broken escalators, Johor MB returns to Larkin Sentral to check on repairs",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/after-filthy-toilets-and-broken-escalators-johor-mb-returns-to-larkin-sentral-to-check-on-repairs/247884",
-     "source": "Malay Mail",
-     "published": "2026-12-20T04:31:00+00:00",
-     "summary": "JOHOR BARU, Dec 20 — Nearly a month after publicly reprimanding the management of Larkin Sentral over filthy toilets, br...",
-     "also": []
-    },
-    {
-     "title": "Terengganu man fined RM6,000 for porn in his phone",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/terengganu-man-fined-rm6-000-for-porn-in-his-phone",
-     "source": "FMT",
-     "published": "2026-12-20T04:30:31+00:00",
-     "summary": "Court orders Ahmad Ambia Mat Rasuli to serve an eight-month jail term if he fails to pay the fine.",
-     "also": []
-    },
-    {
-     "title": "Higher cyber threat level demands more comprehensive preparedness - expert",
-     "link": "https://www.malaysiakini.com/news/916860-higher-cyber-threat-level-demands-more-comprehensive-preparedness-expert",
-     "source": "Malaysiakini",
-     "published": "2026-12-20T04:30:00+00:00",
-     "summary": "It follows a series of 'Black October' incidents which saw more critical vulnerabilities exploited via AI abuse.",
-     "also": [
-      "Sarawak Tribune",
-      "The Star"
-     ]
-    },
-    {
-     "title": "Terengganu court fines man RM6,000 over porn stash on phone",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/terengganu-court-fines-man-rm6000-over-porn-stash-on-phone/247883",
-     "source": "Malay Mail",
-     "published": "2026-12-20T04:17:00+00:00",
-     "summary": "KUALA BERANG, Dec 20 — A jobless man was fined RM6,000 by the Magistrate’s Court here today after pleading guilty to pos...",
-     "also": []
-    },
-    {
-     "title": "Perak PAS reps not involved in bid to topple state govt, says Idris",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/perak-pas-reps-not-involved-in-bid-to-topple-state-govt-says-idris",
-     "source": "FMT",
-     "published": "2026-12-20T04:14:33+00:00",
-     "summary": "The PAS vice-president’s assurance comes amid reports that three opposition assemblymen were approached to help form a new state government.",
-     "also": []
-    },
-    {
-     "title": "Johor police track down man in viral ‘gun’ video, find two toy pistols",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/johor-police-track-down-man-in-viral-gun-video-find-two-toy-pistols/247881",
-     "source": "Malay Mail",
-     "published": "2026-12-20T04:03:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 20 — A man filmed walking along a road in Seri Alam, Johor Bahru, with what appeared to be a firearm w...",
-     "also": []
-    },
-    {
-     "title": "Hadi takes swipe at Pakatan’s ‘powder, lipstick and mascara’ to mask fading appeal, calls for early GE16",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/hadi-takes-swipe-at-pakatans-powder-lipstick-and-mascara-to-mask-fading-appeal-calls-for-early-ge16/247880",
-     "source": "Malay Mail",
-     "published": "2026-12-20T03:50:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 20 — PAS president Tan Sri Abdul Hadi Awang has likened Pakatan Harapan’s (PH) efforts to promote its...",
-     "also": []
-    },
-    {
-     "title": "Glamping on sacred ground? Indigenous groups push for permanent ban on development at Mount Kinabalu’s Sayat-Sayat",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/glamping-on-sacred-ground-indigenous-groups-push-for-permanent-ban-on-development-at-mount-kinabalus-sayat-sayat/247878",
-     "source": "Malay Mail",
-     "published": "2026-12-20T03:37:00+00:00",
-     "summary": "KOTA KINABALU, Dec 20 — Work at sites on Mount Kinabalu have been temporarily suspended following objections, with Chief...",
-     "also": []
-    },
-    {
-     "title": "Kuching South mayor defends BYD purchase, says electric MPV belongs to council",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/kuching-south-mayor-defends-byd-purchase-says-electric-mpv-belongs-to-council/247877",
-     "source": "Malay Mail",
-     "published": "2026-12-20T03:29:00+00:00",
-     "summary": "KUCHING, Dec 20 — Kuching South Mayor Datuk Wee Hong Seng has clarified that the new vehicle in question is meant for of...",
-     "also": []
-    },
-    {
-     "title": "PAS man eyes Sepanggar seat, ready to take on minister",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/pas-man-eyes-sepanggar-seat-ready-to-take-on-minister",
-     "source": "FMT",
-     "published": "2026-12-20T03:28:27+00:00",
-     "summary": "Aliakbar Gulasan, who won the party’s first elected seat in Sabah last year, says he is prepared to challenge Sabah and Sarawak affairs minister Mustapha Sakmud.",
-     "also": []
-    },
-    {
-     "title": "Malaysia steps up cyber defences after Changi Airport incident, UK warning that banks could be targeted, Chief Secretary says",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/malaysia-steps-up-cyber-defences-after-changi-airport-incident-uk-warning-that-banks-could-be-targeted-chief-secretary-says/247876",
-     "source": "Malay Mail",
-     "published": "2026-12-20T03:23:00+00:00",
-     "summary": "KUCHING, Dec 20 — The country is stepping up its preparedness against cyber threats following several reported incidents...",
-     "also": []
-    },
-    {
-     "title": "Ex-deputy IGP Ayob Khan says cop used his name to get RM80,000 from retired teacher over child’s return from Syria",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/20/ex-deputy-igp-ayob-khan-says-cop-used-his-name-to-get-rm80000-from-retired-teacher-over-childs-return-from-syria/247874",
-     "source": "Malay Mail",
-     "published": "2026-12-20T03:15:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 20 — A police officer once used Tan Sri Ayob Khan Mydin Pitchay’s name to obtain RM80,000 from a retir...",
-     "also": []
-    },
-    {
-     "title": "Floods force more Penang, Perak residents to relief centres",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/floods-force-more-penang-perak-residents-to-relief-centres",
-     "source": "FMT",
-     "published": "2026-12-20T03:08:00+00:00",
-     "summary": "As of 8am, the number of victims exceeded 100 in both states following continuous rain that caused flooding in several areas.",
+     "published": "2026-12-20T08:56:00+00:00",
+     "summary": "The Cooperative Societies Commission says individuals seeking positions must also submit written declarations confirming their eligibility.",
      "also": []
     }
    ]
@@ -207,72 +204,6 @@
      "also": [
       "Daily Express Malaysia"
      ]
-    },
-    {
-     "title": "Grocery chain Aldi suffers cybersecurity incident in Australia",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/19/grocery-chain-aldi-suffers-cybersecurity-incident-in-australia",
-     "source": "FMT",
-     "published": "2026-12-19T13:00:52+00:00",
-     "summary": "The grocery chain said the incident disrupted some internal systems but did not affect its supply chains or customer data.",
-     "also": [
-      "Free Malaysia Today"
-     ]
-    },
-    {
-     "title": "US Treasury lifts sanctions on 6 companies, 9 tankers",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/19/us-treasury-lifts-sanctions-on-6-companies-9-tankers",
-     "source": "FMT",
-     "published": "2026-12-19T11:51:00+00:00",
-     "summary": "The US Treasury removed Dubai-based Babylon Navigation DMCC, Marshall Islands-based companies and vessels linked to a network accused of smuggling Iranian oil disguised as Iraqi oil.",
-     "also": []
-    },
-    {
-     "title": "US mulls AI role in air traffic control",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/19/us-mulls-ai-role-in-air-traffic-control",
-     "source": "FMT",
-     "published": "2026-12-19T11:16:31+00:00",
-     "summary": "The US Federal Aviation Administration said it plans to allow AI to direct aircraft at high altitudes, with human supervisors taking over in emergencies.",
-     "also": []
-    },
-    {
-     "title": "India’s watchdog proposes social media curbs, not ban, for children",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/19/india-s-watchdog-proposes-social-media-curbs-not-ban-for-children",
-     "source": "FMT",
-     "published": "2026-12-19T10:29:19+00:00",
-     "summary": "The proposals would allow minors to use platforms but require companies to disable feeds, recommendations and autoplay for under-18s, and switch off chatbots for children aged 13 to 15.",
-     "also": []
-    },
-    {
-     "title": "First Woolworths, now Aldi: Australia’s supermarket cyber crisis deepens days before Christmas",
-     "link": "https://www.malaymail.com/news/money/2026/12/19/first-woolworths-now-aldi-australias-supermarket-cyber-crisis-deepens-days-before-christmas/247827",
-     "source": "Malay Mail",
-     "published": "2026-12-19T10:03:00+00:00",
-     "summary": "SYDNEY, Dec 19 — Discount grocery chain Aldi said it suffered an unspecified cybersecurity incident in Australia today,...",
-     "also": []
-    },
-    {
-     "title": "No cash, no QR, no way to pay: Maybank restores services after Saturday banking disruption",
-     "link": "https://www.malaymail.com/news/money/2026/12/19/no-cash-no-qr-no-way-to-pay-maybank-restores-services-after-saturday-banking-disruption/247820",
-     "source": "Malay Mail",
-     "published": "2026-12-19T09:41:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 19 — From diners unable to settle their lunch bills to motorists borrowing cash to pay for petrol, May...",
-     "also": []
-    },
-    {
-     "title": "Bursa Malaysia braces for quiet Christmas week, FBM KLCI expected to trade between 1,500 and 1,520",
-     "link": "https://www.malaymail.com/news/money/2026/12/19/bursa-malaysia-braces-for-quiet-christmas-week-fbm-klci-expected-to-trade-between-1500-and-1520/247816",
-     "source": "Malay Mail",
-     "published": "2026-12-19T09:27:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 19 — Bursa Malaysia’s trading activity is expected to remain muted ahead of next week’s Christmas holi...",
-     "also": []
-    },
-    {
-     "title": "Malaysian banks place temporary RM10,000 cap on DuitNow and instant transfers amid rising cyber threats",
-     "link": "https://www.malaymail.com/news/money/2026/12/19/malaysian-banks-place-temporary-rm10000-cap-on-duitnow-and-instant-transfers-amid-rising-cyber-threats/247802",
-     "source": "Malay Mail",
-     "published": "2026-12-19T07:35:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 19 — Malaysia’s banking and payment services industry has imposed a temporary limit of RM10,000 per tr...",
-     "also": []
     }
    ]
   },
@@ -280,98 +211,98 @@
    "name": "Cyber & Tech",
    "stories": [
     {
-     "title": "Why Malaysia’s banks just threw up a RM10,000 speed bump – and should you worry?",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNek5nVlBYN0psQ1N4S2p6UTJkeFVFUTY3WXNNd2JTYlZjNTZLdE5uWlN3a3AwODdPQmQtY2plOFJ3R0Nuemp2MVBRdnBTaVlKTlNoRU81R092YS1tSm9FbG96SEZTLS1NRmxxSlIwNWNMWmttR0lZdFl6N0hxWEtQYVpWLU5lODh3NGRGZ3JPdmQ0WEE2aVVyaG9fc3g4Vkdpb1ZIcFFhNndsSGRKQVpnTHlMRXFNb08wNUFyUGY1X29XcEtIS1E?oc=5",
+     "title": "Malaysian Armed Forces on highest alert, monitors cyber threats round the clock",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLUpMT1g1b3pGQjl5M1JUdjhuMkRPWUpmM3FCSDNWZDBJYy1DX0Z1cjNNUXBQUUxzWkwyTE8zREZMVTFPNUlfT2s1VFdmUng5U1lHZ0xRdU52ZF8zWHhiWnBpb3M3RHl3WjNXUVJIbzZNaHYwSlVpUjRVYXQtVGJOWjU3MUVWQVVpci00TGh0VERrdnI2QVBzWGQxLXRHdy1vVXctWUtfNXBMT2N5Wk5Rb0ljQkhTOVFhUWtRWVpEVXQ1WW16eUdJ?oc=5",
+     "source": "KLSE Screener",
+     "published": "2026-12-20T11:59:04+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "WhatsApp ‘boss’ scam costs Kemaman company RM300,000",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnYnF5YzhndUFYS3BJcVBCc0dDLTF3UVlZaHdGdXE5dG5QaWZMTlViNmRSWV9PUEljMl9TeDB0TUJ0VEx0ZVpua0VBVnNyZFp3LS1IWU9tSklrbm5oUVI3c2t6RVk1T3J4SUxMTTIzRFJKRS1ib1QzVzR5TDZtdw?oc=5",
      "source": "The Sun Malaysia",
-     "published": "2026-12-20T06:17:10+00:00",
+     "published": "2026-12-20T11:41:00+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "Malaysia calms cyberattack fears, says no bank savings stolen",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXgwUF9jeTNlbjlpQ3RqMGowZHVvMWRWZ1JLWnU3LTRqb2Y2VkJNUXczU3RlSlNiY1AwNG91aTd6WmlZVHJVYnpIRUVmZk9ZTnNpeFQwaWRMYTVOVGFSNFRvRGVmV24wS0ZBbjJZNmphUEtEYnZFeGh2NnVwUlZ1Qy05ZlR2YmpkUGJOOWVGb19qRk9DNjk4OTJFUldTWGZWVU1EeEljX2NfRGxFOW1BblE2OHV5ZXJXallWYXpzVdIBvwFBVV95cUxOTzk2UHVKZFJacnU5Ykl0YnBLemFweGFGaFl2NDRmU2JKMmNJaC1lZ1NSWGUtWUNQbzBJdG96dmVSOV94Ry1xdTMtcGduU1BENi13YW13Y0Rlc3hUTWhKcFZOQUZfVHFkekFVNXRFMDhzeXpZNy1QREVCOW45Y1FFdDNPUU1ZRDhfU3Roa1N3UFVxNEV3bG81R0pRRnRjdy1YTGpIYkprSTFOaGl2aW5oU0xFdFBZRmR5cFh0cUt4QQ?oc=5",
-     "source": "South China Morning Post",
-     "published": "2026-12-20T05:57:19+00:00",
+     "title": "Semantan Gold Scam: Top Management Called To Testify",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVzVWNF9KMEl2Y0U2Q1FsRUNhXy1zRlRCbTEtUDdDNDZvZUlBTEwwWHpUZE9PNkNOZV9iSl9adnRlRzdyYnI2ZzFmcGRwWllpRmd5X1l0dTA5LXNGQy0wams1bUNsR3V2TE5ranNiaXRRTmlYQUs0bUN4SkJMMERabU8xTE9pWjRpUFhpT2JVMVFzc2lST0lDMHdCTmc?oc=5",
+     "source": "BusinessToday Malaysia",
+     "published": "2026-12-20T10:48:30+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "Top Senate Democrat vows to cut costs, limit AI",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdHRsYnVmbkFKbGJiZ05JQXJ1R2k5a3NHU1dSbmluRXY0TENtN2plYTJGQzNnS1QtWFFZT2tWNXgwcWxYNzN4M2JqUVZocmZIeW16UFQ4WXVyTE9SdkYxN1FkVWR0cGM0RkJUbDdaaFljOU5hQmltRmwyczNIbGZKX2tmWQ?oc=5",
-     "source": "PressReader",
-     "published": "2026-12-20T05:25:08+00:00",
+     "title": "Binastra confident of another 'stellar year' as 3Q profit hits new high",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xYWhZa0JrTFFCVlUtV2xJMUdQemR6djRGamxkSXN2eEgzMTkzV2IxbDRiUzF4UHZtbThIOTJ4cTRjVHJyQ2ZwUlgwNmh2aThW?oc=5",
+     "source": "The Edge Malaysia",
+     "published": "2026-12-20T10:27:07+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "NACSA, MCMC to step up cyber safety awareness amid rising online threats",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLWtVR3ZiUC1RVnFkTTBJM0tueXBUNVRFTUM1VEdEV25sRWFtWVBPTDgxYk8zdkZfSVlqZHZ2bWJvaWRKeXEzRlV5Mm1wQ2twM2pCNncwblNsX0JGS0VQQ3JuMXJnTklmUDBFNGRTVjNzczlBYzBscDdrTG5kdHJvdmFoLUgtOG5MR0FXUTgwOURWN1l6V2xNZFIzTXVlbWxuSm5FM3pjcjJ1R0RiM3lhRlBENXQtTnF6aVNnbUpWQlM?oc=5",
-     "source": "The Sun Malaysia",
-     "published": "2026-12-20T05:24:35+00:00",
+     "title": "Military monitors cyber threats 24/7 amid security concerns",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSEQ5Z2YxR1NLRnFrLUFyaEpNYXRLSEttVW1RSW15OWZ2Rl9DUGRWYUo2YnNXakFQQkxmNDRLWG1leHdKSHBDdkhqSS12d1p3azNDZTI0eGZHTVNMSW83Nnd1Rmh6MmZFR2U1NFRueFJ2dHRETDc1TGU5b3NxZVdvVERDdVkxUG5ZeUpLVmNaUzliX016Nml5V1lTTUJ4OHFYN3NlVXFTWHdzMDZoNmVVYVRDdnpPdmZrMkZPVmRYQTjSAbMBQVVfeXFMUHI2R0VIamNOTHkyYWRnQW9IVjRQcE5QU3dsZTlreUJIV2F6YWhpT0cwb0t3dW1kazRUVnVVY1VCdF9waVVBSTA3QVVpa0JXWnJVRFVwMkxBdWRkeDhIMmJLUzg3WkZNYnhnMW9waGxLdUFqZ3ludDZObDhBVFFsOFRLT01lRjIzajJNaDdHd05CdWxvVlkwTEU2Mlh5cEhtTUMySXo5enEzQk1QdkFUV1FBUFU?oc=5",
+     "source": "NST Online",
+     "published": "2026-12-20T10:25:47+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "No cyberattack has directly compromised Malaysians' bank savings, Fahmi assures public",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbXNKNTBzMmw3VjEtcVNEc3FJaTBzc0hkYWR1NnVwSE9PbFZJblZJekRjSWYtTHVBSFRwM05MRmkyNkdUWUFWWVItc01uU3FZVHdJRGt4OW5HYXlwb3dlZ1I1bk9zWTZCU3NoNlh0NjdyYXdjbkZXeEUyek9HRFF3cl9weHM1eEdBeXpadUhBNWtsSzVMX3oxMVJ5VXV1dmN1aF9OVzFTWFZaSnU3U3dTckpXXzI0UWdIZnZqejlBQWpMZUd4am5HM2F3?oc=5",
+     "title": "Fake police, MCMC calls in focus as Malaysia explores unified official caller ID",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVFE5SWZvQlI0ZzBGbDYyZFlmWEdmSjJpMFdIdHdOSWJlaFVoN19NNW5UYW5DYlFLUXB1ejBHMndTMllTemhJTzhla2RnOXJnMEZvcnZvdlhrV0xqNUNyMC1KcFpmbzdrVHRycEtfVTc1UFFQeGJMN1k3bUlnWDZvYThNVjlfaG5TUUkyV3Z0dkVVUTVGZHJFSjJuaXYxUHo4ZjE4blhKY2k5X0t1Ukg2NlRnQzBPNlJtdXV2RzN6TlludEE?oc=5",
      "source": "The Vibes",
-     "published": "2026-12-20T05:20:00+00:00",
+     "published": "2026-12-20T09:33:00+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "No cyberattacks have resulted in stolen bank savings, says Fahmi",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUdTMHc5Qm9yLTJ5MDZWRlNxZUhnTV9WZ1ZiSTFBWGlMZnNUV2lReXZ4MUtGNzA4ZlJvRHhCOVJ0NXRiaWpyY2x5YjJsUTJoOW94NmxoZ2ZHYnFYN2VlazIwYWpma3NqcEJ5TDN0dk9HTW84Y2hoSDlEQlpPcVlma2wyRVJwdkFRSWxfSWxhdW4wblR1X3J3Wm1ZTWVSU1N1QUFvWmx5RDZEX09JaUllTWcxUGFfQQ?oc=5",
-     "source": "The Sun Malaysia",
-     "published": "2026-12-20T05:19:04+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Malaysia Strengthens National Cybersecurity Preparedness Amid Global Cyber Threats",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeURLeWU1cHVpTk1GY2JOVWNjeWZnVWRTb051ZG4zdEJiam9JUzMxT201QzlIWFN5YURpeUNuMS1WQ0laNkhERE44NWhnV2VUX3J3WjFfZmM4TlQ5REdOOVNrclE0TWY1aDVsd0QxWEJkUUF5bTc4WklTYWJLQUd0TjFsQUNYX1pfejhFSFpTNXhWZEpuaU9RajZ0ODY1blBHbDBYWWJKY2k4X2IxSl9jaUdEdEo?oc=5",
-     "source": "Sarawak Tribune",
-     "published": "2026-12-20T05:11:55+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Malaysia needs a national strategy to counter cyber threats",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaFJMXzF3OWhYZDItazVVSHdfRzBuR1NDZGRDMjAtQzNocXRLWjJURmhLT21QRFRzRkZvRnlqcGdWYmZhS0ZRQS1iWjlUVVRRbENLVEM3cGxSZ2NUdlFSNTNvbEtmbXp3eXBBNlFyUldpdW4yUTExa19RdGJONjFtQVA0RzYwYWNOZHpUc2pFUmdqMUMxUURMSkZnX2FWVVhjVUFGSmdJNmlJRzJQVklHRkExalFjMmw3VnVEb0p3?oc=5",
-     "source": "Free Malaysia Today",
-     "published": "2026-12-20T05:00:00+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Malaysia faces rising cyberattacks: Are we doing enough?",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPakVnbEhjYVhPUFlQUk5FY004ZXhnel92U2tKemdIS3pwSGVKYTNBZWtYMmVaYjEzTDV0ZkV1V1p5OGpqM21SU0pncDdxYkdVa2pZYzhzSFB2VmZTUm1IYmhlNlpTaERDRzBEZ2RZSVp4dGh6b25ib3VISm81TGhEVWNhaEt1MDRHVTB0YmhVWVY0cnlGRG9MZ0gtemw4WkN3M1pZUmZ0UnM?oc=5",
-     "source": "SoyaCincau",
-     "published": "2026-12-20T04:59:01+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Malaysian Banks Impose Temporary Transaction Limits Amid Rising Cybersecurity Threats",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSEVSYmhMM0pYbDBMUHZlSFdseC11X3dXMmljazEwMjJxTERZNjZ5Ukh5YlB1X3N5eV9OdmNmVkxGUEtCTlliR05pcE1SNlVPd1hKbk1FcHpjTGRVQ1RkbUUtZ1FJX19rd3Z5MGVoQ0VIMmdabTVsQlNVMWZlbHZZZzJ0T3RfMndxbFZFUUp4aXVMcmJnTUFhemJCNnBOU19ra0NGbFZuaHhaV1MtYjhlNTVBNGtyMnNMc3c?oc=5",
-     "source": "Tempo.co English",
-     "published": "2026-12-20T04:34:30+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "PIDM’s max RM250K coverage doesn’t entail loss of bank savings from cyberattack, scam",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUGR2cVZtN3ctd2p2VThGcm9xTU1vQU9Gb19zOXVVeURCdXVXcVJ0UXRZbHp1bHNxYzVVSUpqN3RMOHU0aTJoZUhDd0F2VHZxcHFfSkItS3d4cHFCUWQxakY5Wmp0N3F2VE5nSzJXLV9yaUtwYWFlYko4dzdzVGVQTE1rRXZUU0t0cnNxaVJVSk9fR3JDTFFNSktrb01sUW50VnF5eG1ubXNGSGhr?oc=5",
-     "source": "Focus Malaysia",
-     "published": "2026-12-20T04:28:58+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Nation raises cybersecurity alert following Changi Airport incident, banking threat warnings",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOU5ZanQtZWROdmxHQ0tPQzN6RTUwNC1YU1dwNHNONk1XelFGeEVPUEpnM1dGNmVSMUd6LWZJTXkyZ25pSHJfSjZQTDJzU1AzUEIwNVBsUUxEZGExcFlNUEZSNTFSMUNKTkMtLUJQNHZhSldHVDM3aXlxUEdLeE1VazRFQ3EwbkFSd2pnS0YxZXZkU25EamVmT3BjY1R3OWFhSVUxMXdSV0U1M2Z4V1FNamtKYmFXSXJBWEZnUVJkanIzMkxfLUdaNVhUd1lxelNfWTVv?oc=5",
+     "title": "Gold investment scam probe widens as police summon jewellery chain founder, top executives",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU0VmNTNtcENMVjl1ZGNhOGkxcVlucFVTakpRNmdqMFEtd09MYVY3QWFpTlBhbGR0UHBGemh3eDhhRFhuZXlNWDVYM3hjLUVzYW1ocW94YW5tR203M25RS0tzbkh4OHZQSEk2YXE4LW5lUHY4TXFsaUt5RlBkdWM3Q2NwMExBa1hVSGNwMTdtenBsZ2l2SnJjYXo4VFFZcC05UFFSbGdDaXk4MjI1MkNZTm1jSXYwNi14Sl9lVWc4SXZDR0RBaWhvMWQyRnpkV2l3N2JmTnhOWVhPc3dkSEE?oc=5",
      "source": "The Vibes",
-     "published": "2026-12-20T04:18:00+00:00",
+     "published": "2026-12-20T09:23:00+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Govt To Share Reasons Behind Cybersecurity Precautions In Coming Days",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX1M3YXhLN21fNkhGYUl5bllSVUFDM2gxd253dWZaS0dONU90dklLRzc1bG1mT2RRZW9IOTNFTjhrTnM3aTFDR2R5eENjYUxseVhDd1NfcktreXlfejdRVWpzMlZrSVZPckRRNzNlTDhRaldsLXBOQVp2QUNrMkJJdTQ2QUhJT0JZOWdmOHY5cC1pYWpFTW83Z0FqYlgyaUk3b1o4eXBESDQ1RHZjMlRiN0tqb3A?oc=5",
+     "source": "BusinessToday Malaysia",
+     "published": "2026-12-20T09:21:18+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Rising Medical And Motor Claims Test Malaysia’s Insurance Industry In 2026",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaQVE3azU0Sm1tZnZEcTZXem81X0J5LVd1c29rUDlJVWxuMVJNZmVmWWZuVkpoeTRaeUlmQzdUeUtuaUU2NlpqVWVlWEM5T1VqYmFjMw?oc=5",
+     "source": "BernamaBiz",
+     "published": "2026-12-20T09:14:05+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Pepper, Cocoa Industries Pursue Higher Value, Stronger Domestic Production In 2026",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51ak5YMDQzRVZwUDhIdzd4c1JxSWlIc0QzLUQ3MTZEZHo5bkZITGJRbW54eUtRUUpvSkpEWEtkd25mN0V5c2tuVy1kWlFwRG9LaE14VA?oc=5",
+     "source": "BernamaBiz",
+     "published": "2026-12-20T09:14:04+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Gold investment scam: Cops summon founder, top management",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRENZZnFMTVBZazBrNHNfNk5wd3VqUjdZdHVYb2d2VzlRM1VBQ0ozeE9hV0VuZTFmcTcxQ3hpODhlZ1VVVFhPRms1ZkhLV2hsTEtFN25uWGJEeHZGS2FGZ29vbEhUcTU3QnRxNjJkRzNlX0REaFBOMFlwU1FhX1JNNEFNWVZmdDR6ck1xMUN5eEFBaEh3elc5Y2N1Y0xwNW1HODYtcXlEQmVSbXZs0gGyAUFVX3lxTFAycEpobkM0RVpZaGEyVHZYQkFRaFRTOFZtbGU2d2oxNTkwdk1pcDNtQktudHdyc1M2cTdXaUx3V1B3NHowVVBVNTE2VGJpLWtZSWx6QjNDeHdNNG5nTW5KSVd2SVh1cW9KdVJRUFpVbVRyX1FjakdMdG1NVldTTUpBakI5THZtamNrN2RzOFA5emNWeElSVDFEWnh5dmNXTDdHUFNWMkJVY3EwcFBCMG5hY3c?oc=5",
+     "source": "NST Online",
+     "published": "2026-12-20T08:56:08+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Five ways Malaysia is caught in the ‘zombie tankers’ game",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQVRjRkVmQ180a2ViNTFmcGwyYWd3OXN2S3hXSEcwUkJ6WHlkTzZpcmNMcUFxckZ2a19nWkZ2OXMxMFVtMDJKR3F4YkRVeTVNODl5dV9NelEtaXg2bllzaU1PYnRwM08zZnhFZXNORFFTVm5vN0V2MXVIb3JXX1JkMUR0UzlYc3poMHBWbGhDRk9BVURkSDV0SVd3UkpfQmc?oc=5",
+     "source": "Aliran",
+     "published": "2026-12-20T08:31:22+00:00",
      "summary": "",
      "also": []
     }
