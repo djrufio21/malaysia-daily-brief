@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T18:26:12+00:00",
+ "generated": "2026-12-20T22:26:43+00:00",
  "sections": [
   {
    "name": "Nation",
@@ -201,6 +201,22 @@
    "name": "Cyber & Tech",
    "stories": [
     {
+     "title": "Commerce blocks exports to 47 firms over AI chip diversion",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeFRsUmJRbG8yUDl6M1NVSXpxLWpWOEg5ZEs3YXhYd1Y4LWJnS1JRRFNmV3ZfbDB5aFpwWXY0a3JucExBSm9keERyTGtDMHcyRTRXWktUemlrMndSUkoxZi1yZXpqVUNjcWhKbGo1b285SER5Vk5nbVVuU0I1WlU5VEp3?oc=5",
+     "source": "PPC Land",
+     "published": "2026-12-20T21:42:05+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Pranita Halim Takes on HR Director Role for Singapore and Malaysia at Kuehne+Nagel",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRE5yUmc5U0d5MW1YMnZLQWEtdDhMWHFCcDJheGw0MWpsUENNeGw4eGljVXkxbFVBNk54TmdGS1VDdWViWjM2UjhYYlFBTm1XUW95UnpVR25jbkd5ektIZUtKVWhlVy12TDZJY0w0WWtPUS1QdnUtSUlIckZlNXVSTTlkdldxaEswTm5kbC14SWlyeFQ5ajdvWlZ4Y1NjX1lnbUlr?oc=5",
+     "source": "https://hrtoday.in/",
+     "published": "2026-12-20T19:29:47+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
      "title": "Malaysian Armed Forces on highest alert round the clock against cyberthreats: Chief of defence force",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRnhXWkFqRl9RZTg5YVFfeERua00wOWhDd202dmx0YW9kazVoMk12a1FLNXhVY0IxbFdfcjJybThudWJNeUY5R3k3SU5HcWNtTi1TR2QyZEpTeVpfQTJ3OVllV1o3VmJaMDJDa2tXYTlLY1BYMFNHazdudWYwbVNocFBKODA1QXpjeGlyV0h1SDVGVHd6akd1TkFiRDZqRUdGdlRUQlp6WE9vcS10MFNCWnBmZ3A2Y09wSDlHTHFwS0ZZd0VHMzdIYm1PZ1VULUE0X3VON1ZZNmE?oc=5",
      "source": "The Straits Times",
@@ -221,14 +237,6 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpMFJxZGVaZmJwZFkwRHdDbkUwZzZmbHlWU2Vmc1FZTzhUdDYzTlB2VnZ6T2FlVVdaNEdJVmlBekNXTFZuV1R6dnRPUmtDNTJLeXBYNmJrWm9YaGQ4UkJLa3VzOEFwYWxGSFJ6UUxDYWZpUQ?oc=5",
      "source": "astig.ph",
      "published": "2026-12-20T13:33:57+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Malaysia Faces Enforcement Challenges Over Shadow Tankers",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LbDRjU3I1dFNvS3Mycm51Zk82TFNKV2hzd1B3WkRXRVBEak0yaFF3R2VwcEZSZ3BlM3o5Sm05X0Y1Q2wwRHd2R29LdXV6RWNBZmNYSGc4NHdKV3BiR2VFTXJ5SDJlOGo1Vy16RWtBTUxOYl9K?oc=5",
-     "source": "BeritaJejaring.co.id",
-     "published": "2026-12-20T13:31:57+00:00",
      "summary": "",
      "also": []
     },
@@ -270,9 +278,7 @@
      "source": "VnExpress International",
      "published": "2026-12-20T11:45:57+00:00",
      "summary": "",
-     "also": [
-      "Vietnam+ (VietnamPlus)"
-     ]
+     "also": []
     },
     {
      "title": "WhatsApp ‘boss’ scam costs Kemaman company RM300,000",
@@ -287,14 +293,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xYWhZa0JrTFFCVlUtV2xJMUdQemR6djRGamxkSXN2eEgzMTkzV2IxbDRiUzF4UHZtbThIOTJ4cTRjVHJyQ2ZwUlgwNmh2aThW?oc=5",
      "source": "The Edge Malaysia",
      "published": "2026-12-20T10:27:07+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Military monitors cyber threats 24/7 amid security concerns",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkpZQnZUbFB2U1Y5Z1ByRExmdG4zYUJMbXJBRUk5MXlwcWRFdjNTV1BNVlUxUUtUTDlVR2drajI1eEt0dVlmLTZ0c0dFQnI1ekN5QVE2U2F6cFlta0xTLXgwampKZjFWNnRLakNycE1VQW9mVmZwckk3X2x1WXZlcnNfU0s2WjFaOWdDVjJhNXRNZWEzZGhmU2p3N1k3UC1UaHk4WU1OcHBFcVZEYlHSAbMBQVVfeXFMUHI2R0VIamNOTHkyYWRnQW9IVjRQcE5QU3dsZTlreUJIV2F6YWhpT0cwb0t3dW1kazRUVnVVY1VCdF9waVVBSTA3QVVpa0JXWnJVRFVwMkxBdWRkeDhIMmJLUzg3WkZNYnhnMW9waGxLdUFqZ3ludDZObDhBVFFsOFRLT01lRjIzajJNaDdHd05CdWxvVlkwTEU2Mlh5cEhtTUMySXo5enEzQk1QdkFUV1FBUFU?oc=5",
-     "source": "NST Online",
-     "published": "2026-12-20T10:25:47+00:00",
      "summary": "",
      "also": []
     }
