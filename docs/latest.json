@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:50:32+00:00",
+ "generated": "2026-12-22T22:00:17+00:00",
  "sections": [
   {
    "name": "Nation",
@@ -240,7 +240,7 @@
      "published": "2026-12-22T08:32:21+00:00",
      "summary": "Stocks, bonds and the ringgit fell on Monday after BN withdrew its support for the government and announced its ministers would quit the Cabinet.",
      "also": [
-      "KLSE Screener",
+      "NST Online",
       "The Straits Times",
       "Raleigh News & Observer",
       "Reuters"
@@ -284,6 +284,14 @@
    "name": "Cyber & Tech",
    "stories": [
     {
+     "title": "Malaysia mandates 12 cybersecurity measures as national threat level rises",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb0Z3dTIzNTg3dHAyRXQwc0I0aEQ4ZjhoUjRIdkZYMVBiOEJLRFZ3SGhHT0hiRzdtbmhtWTJ6MHhOaHhEbS1XR2U1Z2xPcG9LMGl0Q1dsNHVCTlFrdk45UURCa2JOY1dUT1BScVZyQVFKdGNJOWJxOUNfYXlnNEVxampiNTNTWUc3bTdzRUZXcFdRZ0pkdy10eFhlYm5FdHJqRGtuc3lsMGdhQ0lIa19zbGJCRk1lNWRaT18wRTdhZ0hqMDhzRHluYl9FallUeU5pVWEzT3NWcmNrQQ?oc=5",
+     "source": "ET CIO SEA",
+     "published": "2026-12-22T16:16:41+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
      "title": "Malaysia’s cyber threat level rises to Caution on 24 December",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNajBncXAyRFE0UmZTZUh6Y09Xb0xUQkZ3N1pFekkybE1OdUJjZEU3dGxtQnlKQm5vWnExeWZCaGFlM0JpT2MtcV9Ed0UtcVN1YTM2WTVpam4tTjh4N1VCVkhJRnYtMFgzZFROSkI5Y2RPdER2NmZ3azJvLTM0MmRCeW9ZUXZESE5vZ1E?oc=5",
      "source": "Citizens Journal Malaysia",
@@ -292,10 +300,26 @@
      "also": []
     },
     {
+     "title": "Nearly 6,000 cybersecurity incidents recorded nationwide since January, says Mustapha",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN1p4RFhuSVhyV0dBUHR6cy1VMzVHbTVBYl8tbXN3djg1RGVUOHVIVXVfNVBycElHZjZTZ3ZGaDE2dnhUTC02eEpaOW54TlN6cTFTeXdzMmVXMERteG45QmducEdKM1VPTDN4MS1lNnBmSnhaeGwyQUx1cXZweXRjS0RNQnUzRmRxRkR4Zk5Ub3B6Mlp5OTNtclJzV0FrdllZOGE3TTVPUG9VakJ3NEpVMEFyb0FGTGJNd3VPeXR3?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2026-12-22T15:46:15+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
      "title": "EPF temporarily halts i-Akaun, website access for Malaysian users",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TeDVCMVFCYUxZa3hEWEVELVZPVzZYdFN1cVBnajVSejJJbUxoSEFybENmNmtZYlhfdmFLT3RudmlnQ1lXUEZiSXlUTFluUzh1?oc=5",
      "source": "The Edge Malaysia",
      "published": "2026-12-22T15:03:36+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "White House AI task force says US already has laws to protect Americans",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZWNQWTgwVjE2dm9hQUVrclVuQWxGYVFPU3lJZEQ3bVJxNHZXX0lHMWlyQ3FJWnZLc3J5N3RvTDJTak8xdkZMWlU4YWFkbWJ1bXZ4aVhMWDlqWWZCUlQwUTh0U0hDcWM0X1JiSWlxQUJWM0Z4VFdydEZnZEFZQ2F0N1RYcVp0ZUNIMVdKVEd1THNlY2ZnbEFIamdHU3RPWVU3QjYzVXlIWllMdzVlMU1fV00xOGlJbmFxbmQzR0tjOXpTVWhpSGZIZm1oVQ?oc=5",
+     "source": "Free Malaysia Today",
+     "published": "2026-12-22T14:54:17+00:00",
      "summary": "",
      "also": []
     },
@@ -324,14 +348,6 @@
      "also": []
     },
     {
-     "title": "Founder Of Semantan Gold Scam Nabbed At KLIA",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYktjQkR1M254Q1hXSVM0Vk5lR3J6NXVCTThwRUNiRWRYY1M0dmt6bUJiWkhWXzh4SzlQWEsxRHd3Z1A3VlZPeU5OcVZEd0VlUnIyUEpWbXFtSkt3Q3FhMzlaR083UUhiUGJBaDBQZlZIb1E3Q1lzOER2dkc2d2w3aHlkNWViSEpMX3RNTDZsV2IzM2s?oc=5",
-     "source": "BusinessToday Malaysia",
-     "published": "2026-12-22T12:47:30+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
      "title": "Bursa Malaysia’s corporate website remains inaccessible for second day, trading unaffected",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdHhkN0laUkY0MF9za1RlNkItZ2VwTlUzMU5FazA2RHNsWC1RZlR3aG5TdllsOGZkdElBMTFKOW5FamsxcXlaaFVSYzdWaHJvME5saGo2anpmLU1XR1hSdTlLdXp5SDFtVURFZWtDQ0JHSFVRWDV5a1RKRmVJWUJzVGNrQ01MUjZFcjFSSWg4QlB1eHJIeXVxUHVERE9LeE1RNUZrczlhSTRSZ2xUVnItWkh0OUhVem5MdEhWT2RBMUV1T2UyOTJuSFZ6MTQ?oc=5",
      "source": "The Malaysian Reserve",
@@ -356,26 +372,10 @@
      "also": []
     },
     {
-     "title": "Bursa Malaysia urges stockbrokers to tighten cybersecurity",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbVN6dWhXUVpVdEp6OGhvNjhLZFVINDRueWRFTXdmM09mRlFMZFNQNjFVRS1nZEN6WnRJdEF1TVpKa1MtWGtqaE1KWUgydTRaMkZvNWtKeFBsTlhFOURZQ1o0OGNqcHg0bkNfTHN2T2h4X0o2ay1aS19HeFdyVlpUNUk3T0l6SHM4UHVKVjdBLTlBaEhQWU0xdW9yQ0tVQUNM?oc=5",
-     "source": "Traders Union",
-     "published": "2026-12-22T10:34:47+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Nacsa orders 12 precautionary measures ahead of raising of cyber threat alert",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMWNldUpWWUVtUjg1d3JRa3V3VHRXaGVjRFZCWERVaGtFbDdLOGlFWWNPOWt2VlNZa3ZYZ0pUSDRmQ2QzWHBCQUZIQnd2bEJHcDlmSXRhNC0xZGZXcWZoaURTcllaNHdYSll2UUVHVmtLOV9XRmRXWXl6UHBaZUNHRFAzcUhnTUJ3bGZqaXlSalBBbkFqTGFzdWo1N1p6WjFockc3T19GZEZDUk9Hc2Z1Y0pXbzNWcEh6UE1GS1hhUdIBxAFBVV95cUxOd2d0RkoweFhhNl9EYXkzSGw3R3VNRjlOX1RrUVNOcWdUM3RXUmVLekUwLUQ2SkMzTWJmdy1PX2E5eEhFZGUxTjZleVVsTWNBM2ZVemhMUmtZRUo2QkZUaURFTHJDb1E1WVpGOXZjcnRIVDRWNDhmaEh5MkxuZy1KbXprRG04am1RT2ZKa1NhdUw2c0pGWl9UbkJSalE0UV9ZNlBGMVRlS3lBb0Z1NF81NjVjdm1zSkl5VW1lYW5MX2hXWTAz?oc=5",
+     "title": "Retiree loses RM138,000 to phone scam syndicate",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRDdZbkRQcTZLbG5hSURxXzFMcnVzLVdEQVplNXMxVWl1cTBXemxoTjN0azNIQjJpN29MUWRldzVZWGp1WVFoNVBFNWRVSTZkeHltY1F5WGlHLTdLVVFjaUVGcjEyVzhJS2VKODlTTElBOHB6NnBaTm9hZ3lKbWZtdnBCbHo1bjlBeWJjb09YdmNCSmZxUDNMenZ30gGfAUFVX3lxTFB0VXVXSDFQREJZLXhIaC0yZnZyeDc4SDFlR2JJRl92MVFhTjhMQk9Nbl9sZnQ1S0JTVTBCVUZ0QS02QnFQMXh0bG94eVROTlVzZ3dySHNqN3lYOVJqd21vel9HYVJoOTNLOTlBM0VKNDFRMjFTa1RlN0tVYjREbmtaUjBQTmh0WDdTZGh5eFhDZnlZbWJkTW1pWjdRN0hSYw?oc=5",
      "source": "NST Online",
-     "published": "2026-12-22T10:15:51+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Bursa urges tighter cybersecurity measures as trading disruptions hit local brokers",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NUWZXaWlfVFBCLVFoQnpNbG1ZN2ZkbjNaOVZheHlyZVpqcG11dzZIZmFNYm9wa3dPLVNmazB2WFhnVWlabGpXTzRnYlpsazRf?oc=5",
-     "source": "The Edge Malaysia",
-     "published": "2026-12-22T10:15:19+00:00",
+     "published": "2026-12-22T11:07:14+00:00",
      "summary": "",
      "also": []
     }
