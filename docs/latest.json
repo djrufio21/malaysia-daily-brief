@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-23T17:22:29+00:00",
+ "generated": "2026-12-23T23:00:04+00:00",
  "sections": [
   {
    "name": "Nation",
    "stories": [
+    {
+     "title": "M'sia urges Asean to expedite ratification of transboundary haze centre agreement",
+     "link": "https://www.malaysiakini.com/news/917094-msia-urges-asean-to-expedite-ratification-of-transboundary-haze-centre-agreement",
+     "source": "Malaysiakini",
+     "published": "2026-12-23T23:00:00+00:00",
+     "summary": "It will serve as coordination hub for real-time information sharing, cross-border firefighting operations.",
+     "also": []
+    },
     {
      "title": "PN wants Bersatu to explain support for Anwar, PH",
      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/pn-wants-bersatu-to-explain-support-for-anwar-ph",
@@ -157,20 +165,28 @@
      "published": "2026-12-23T10:08:00+00:00",
      "summary": "These prices are effective until Dec 30.",
      "also": []
-    },
-    {
-     "title": "Most Malaysian employers rehire retirees but aren’t sure about raising retirement age, MEF survey finds",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/23/most-malaysian-employers-rehire-retirees-but-arent-sure-about-raising-retirement-age-mef-survey-finds/248244",
-     "source": "Malay Mail",
-     "published": "2026-12-23T09:56:00+00:00",
-     "summary": "PETALING JAYA, Dec 23 — Most Malaysian employers remain on the fence about raising the retirement age beyond 60, even as...",
-     "also": []
     }
    ]
   },
   {
    "name": "Business",
    "stories": [
+    {
+     "title": "US, China extend trade truce until July 10, says Bessent",
+     "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/24/us-china-extend-trade-truce-until-july-10-says-bessent",
+     "source": "FMT",
+     "published": "2026-12-23T21:53:00+00:00",
+     "summary": "US-China trade ties have been turbulent during Donald Trump’s second term, with a renewed trade war driving tariffs to staggering levels.",
+     "also": []
+    },
+    {
+     "title": "US stocks rise, stoking ‘Santa Claus rally’ hopes despite high inflation",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/24/us-stocks-rise-stoking-santa-claus-rally-hopes-despite-high-inflation",
+     "source": "FMT",
+     "published": "2026-12-23T21:45:08+00:00",
+     "summary": "The market response to Wednesday's inflation data suggested US stocks could enjoy their customary year-end boost.",
+     "also": []
+    },
     {
      "title": "Germany’s minister calls on TikTok to open European ownership talks",
      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/23/germany-s-minister-calls-on-tiktok-to-open-european-ownership-talks",
@@ -254,22 +270,6 @@
      "published": "2026-12-23T05:00:31+00:00",
      "summary": "The world’s biggest carmaker plans to capitalise on growing demand for hybrid and electric vehicles as popularity wanes for traditional gasoline-powered cars.",
      "also": []
-    },
-    {
-     "title": "California proposes US$2.5mil penalty on Waymo over transporting minors",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/23/california-proposes-us-2-5mil-penalty-on-waymo-over-transporting-minors",
-     "source": "FMT",
-     "published": "2026-12-23T03:52:12+00:00",
-     "summary": "Waymo faces mounting scrutiny over the safety of its robotaxis, including federal probes as well as a ban on California freeway operations.",
-     "also": []
-    },
-    {
-     "title": "Bursa opens slightly higher despite Wall Street dip, political uncertainty",
-     "link": "https://www.malaymail.com/news/money/2026/12/23/bursa-opens-slightly-higher-despite-wall-street-dip-political-uncertainty/248182",
-     "source": "Malay Mail",
-     "published": "2026-12-23T03:04:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 23 — Bursa Malaysia opened slightly higher on Wednesday, bucking weaker overnight cues from Wall Stree...",
-     "also": []
     }
    ]
   },
@@ -277,10 +277,34 @@
    "name": "Cyber & Tech",
    "stories": [
     {
-     "title": "NST Leader: The persistence of investment scams",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUVCVDdObFpMYjhmeUtyM2JTUUJBYzlkNmhiTm9NZXJtb3ZjUUc0bXhfUnZfbGRsQ0NYWEhPSENVR3RXN2w1LUp2M1NiLVg1dzJ1QW8xN0IwMmNaNV9uVTJ4ZndyeWZoeUZVWlNBR000QlJtVDgtREZ3MzN5MVNCRUdEenlud21NR1RmaEtlMF9zeDJDVWpMMy1ra2NSTld4RGVXbzU4SVdlYVhL0gGfAUFVX3lxTE5ORGREQ3hvVi1rcTR3czZpcWZCVnlhaE5jdGc2YWtzVFo0Rng2OWo3NTljS2FGUXlBMWxpbllEQ1hnbVBGeU9GbU4xdWppV1d5RUZzWm5zVnV5WkwwQUhvUlZJanFDWk15S092SzlvT00zZ2pXWVVEN2VGRnZ0QXVuQkRWajRGaVJINUVCMU5odjdNcWVudlBlai1sal8xRQ?oc=5",
-     "source": "NST Online",
-     "published": "2026-12-23T16:13:24+00:00",
+     "title": "CHRISTMAS EVE WITH THE AI COLLECTIVE",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOenFMNVFQcVZEZEJtdXU2TDdrWGp6ZkIxS3U2UDBheGF0eWtxR0cwUXhrSFZ0eVZCbkxOcG5WQUl0UXUzYU9GSzhiR19EUVhEakxWcDJwbHEyOXRwN2c2b01KcVU0RmVockdJUjVwd2Z0R3EtNFUwRXF0Ymkyb1hmTE1DbzBWMm1tYXREWllBb29tblNrTktXcDlDTjZzeTdSZ3AtamV1SDFXRFM5?oc=5",
+     "source": "Superpower Daily",
+     "published": "2026-12-23T21:19:40+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Malaysia reviews power demand from data centre projects",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoUXl6V1hQdi1MeTV6azhROFB1X255ZEZMajRlQ3R3NXA2WkFiWm1IZWt4MFE1RUFJTkpuREE4Tk5VS2lCT1cwMlRhRmdqelhNeGVXVmwxT1dIT2c2ckxHLXVLSkJFNXRyMlhLTlNUNWRzZw?oc=5",
+     "source": "Digital Watch Observatory",
+     "published": "2026-12-23T18:21:32+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Digital platform have 12-16-hour deadlines to block harmful content – Teo",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZm1fbFJ3bGJ1R1BNVERPNThoVEQ4REJReUFLeTNrcUFZZlVnMnl1UFFkanRueERBZ0NpelA4Zk1VS0FDU3Q5R3B0MDhkWGFqOWE0cHQ2dVpqM0lxSHBDVFVDN194Q0hWSTJ5NU9Hc3FQSnM0d0dJandPRFZSc3hGOTJNRnhwTU5Pc2I0ZkN5c2VJLVBYajl0TTVGaEpkY1NKanEwaTJvejZ5bjdmb1JPdWZ0RHhlZ19NUk4yWWNxOEQ?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2026-12-23T16:25:44+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "LFE Corp's unit faces RM8 mil adjudication claim over Elmina data centre project",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fNEl4OXRrNnZTZDR2M1I2blJjWHdVckVDUDdhY0VwcWhqRUM5bXQzVFM5ajczMHc5UTlTbFA0MFFkUFFQR3E1ZWpMRDdwMmdZ?oc=5",
+     "source": "The Edge Malaysia",
+     "published": "2026-12-23T15:28:36+00:00",
      "summary": "",
      "also": []
     },
@@ -289,6 +313,14 @@
      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdnNFeG1zdVlsc1JqMVBIdzdqLWRyWUxzVG1WUXd0QlRuTFBnVWwtX2lLNnZfR3NPTDNBMXBuU2pVSTFvSFN6Y1hCYzJMNy11NkNLN3lwUFY2bjV3MjZUNmRYY2hLX19nSTNhMlA0NEM4cFA1cC11SVhiY2kyNF9IY0Jial82UkxmNm5YcEJaS2JtanRaRUhJb3NxODV6NDI5anZyaUItS1B0QXh3TW5KaW8zVE4xOGRPUUFEZmlMS1NMWk5EbFJEM1dla0FYYWNlQk55cTRB?oc=5",
      "source": "ET CIO SEA",
      "published": "2026-12-23T15:00:00+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Inta Bina Enters RM23.694 Million Data Centre Subcontract for Approximately Four Months",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa2F4VjFPQ3NOMU1JUXVaTUxxY19GWjg3VFcwbDlydGNFTEJ6UTlVMWZKSkFrd0ZzUUlISWFtWEtTb193MGZ1aXFfR1FUUDctRUxTSFR5SE92WW1Ra1ZISnVVT0JRWmNxTzBTMm9Ma3VxNlZyR1FRMlo4QjNBZ2Q1XzNWWVhWMlBPT0lZbXlLZ1RrczVvT05uNm1meUt0X2g1c3FqTTNCS0NMSmlNZ09NeXpNN0c5MnNQcHUzS0lhZ1dxaHlwSTR0WnllUFg2Y1M4UzRneTRB?oc=5",
+     "source": "TipRanks",
+     "published": "2026-12-23T14:49:24+00:00",
      "summary": "",
      "also": []
     },
@@ -304,7 +336,7 @@
      "title": "Malaysia Semiconductor Industry Boosts Global Export Growth",
      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSXROS3cweF9xUXFTVXpPTWVfY01TenFldk5wRmRCMW1qT0VmZFBoeHZDcjNwMU9JNnVCNG4yWDFJSGhkYlNjMEFFT0FzMktCcWtSMzMwbFdDejRtNnI1elhRYWt4dTVYYWV1dWM5c0VJYkQwRzdTNHdDT1RRdE9ZSkJXOFFLUHgxaVZudERkZjZMSzZDTGg0OEhORzloajRfUE0tamg5a2JMcGV0Y0dGUTZFVTF6NTA3VmhXanRsUGgzS05qeG54YzdmaldoOENRZHJtNS12R1NqLW43R3JtMnVseDVScjBRazVpVW00dzF0UlVwa3I3ZkFOOUpnMFFVaThr?oc=5",
      "source": "Spherical Insights",
-     "published": "2026-12-23T13:53:02+00:00",
+     "published": "2026-12-23T13:52:36+00:00",
      "summary": "",
      "also": []
     },
@@ -337,38 +369,6 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ2o0bGZKNUVLRmJzLWU1QnVzcUQxTXhUOWtCNThuOWhOY19IZTlSUTRJam4tS3Jpa0Z1ZWVwN09EMkp5SEFnTEktQm5pY19vSUtBd1VPa1dyRm92dzRVMFV4Q1B6azVaT2dzaFBxMTVveVlrcFBYeXlnTDZFUXU4WXgtLWZwTXlzc2Z2OTkzMi1ZcG9VY3hKSU1UTkRURWFqamI0MzdLNkh4MG1FVkdj?oc=5",
      "source": "The Straits Times",
      "published": "2026-12-23T13:05:00+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "SMEs urged to beef up cybersecurity as national threat level rises",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeGJXM3RpeUpNaFp1TEVPWHRWM29iOXV5UGNUMGFFN2FmR2tiU3h6YXk3OVdsaTcxMWh3cUZUclhoa19tdjdqaVZHZUpqTzJrM1ItN0hfR0ptZUQ3NHlGcWlzNWt6WHFhZHFJcnJJYUthOENrZG4zTnpDWWM2RWVYRDlXbml5OVFxNkRGaXBROFY1aUFVTW9IeGhmemhYMXRERGRuN0JEdjBQeEFyQVR1OTFVRDEwdjQ?oc=5",
-     "source": "The Star",
-     "published": "2026-12-23T12:49:00+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "New AI guide to navigate travel in Guangdong",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNE05VDYtcXUwRWpUR1o1cDJQZzhSWGZkSHc3T1JUWGYzTlM2c1pXaVNzbGJVQi1mbjdXS0swcmZDYkEycDdBX2dYdFgyVW4tTEJXek8zUEdUdGtxMzhGSGx1UTJmMkUxNnJ4ak5LNkhCU3EtQWNVNWZzalJoVC1SVlBuQzB0R3R3QkVtei0yeEZSdw?oc=5",
-     "source": "The Sun Malaysia",
-     "published": "2026-12-23T11:58:09+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "No cyberattacks have resulted in stolen bank savings, says Fahmi",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUdTMHc5Qm9yLTJ5MDZWRlNxZUhnTV9WZ1ZiSTFBWGlMZnNUV2lReXZ4MUtGNzA4ZlJvRHhCOVJ0NXRiaWpyY2x5YjJsUTJoOW94NmxoZ2ZHYnFYN2VlazIwYWpma3NqcEJ5TDN0dk9HTW84Y2hoSDlEQlpPcVlma2wyRVJwdkFRSWxfSWxhdW4wblR1X3J3Wm1ZTWVSU1N1QUFvWmx5RDZEX09JaUllTWcxUGFfQQ?oc=5",
-     "source": "The Sun Malaysia",
-     "published": "2026-12-23T11:54:01+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Inta Bina wins RM24 mil job from Gamuda for Port Dickson data centre",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Pck1GN2xDV19Zc0xTX2lNTDdaUV94VllzeDJGamFOeG1reUxSQjdiNTBncXEwelpaOVUzYlBhQnlYelVKOS1iZ25RRFhZRlNw?oc=5",
-     "source": "The Edge Malaysia",
-     "published": "2026-12-23T11:52:49+00:00",
      "summary": "",
      "also": []
     }
