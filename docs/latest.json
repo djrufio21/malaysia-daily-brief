@@ -1,14 +1,160 @@
 {
- "generated": "2026-12-24T11:32:10+00:00",
+ "generated": "2026-12-24T18:47:29+00:00",
  "sections": [
   {
    "name": "Nation",
    "stories": [
     {
+     "title": "Merry Christmas from Malaysiakini",
+     "link": "https://www.malaysiakini.com/news/917139-merry-christmas-from-malaysiakini",
+     "source": "Malaysiakini",
+     "published": "2026-12-24T16:01:00+00:00",
+     "summary": "The Malaysiakini team wishes all our readers a Merry Christmas!May this festive season bring you and your loved ones joy, glad tidings, and many blessings.…",
+     "also": []
+    },
+    {
+     "title": "Johari ready to explain to Umno decision to remain minister",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/johari-ready-to-explain-to-umno-decision-to-remain-minister",
+     "source": "FMT",
+     "published": "2026-12-24T16:00:00+00:00",
+     "summary": "The Umno vice-president says he is willing to attend an emergency party meeting to clarify his position.",
+     "also": []
+    },
+    {
+     "title": "Foreign travellers must complete digital arrival cards before entering Malaysia",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/foreign-travellers-must-complete-digital-arrival-cards-before-entering-malaysia",
+     "source": "FMT",
+     "published": "2026-12-24T15:46:00+00:00",
+     "summary": "Foreign visitors must complete the Malaysia Digital Arrival Card three days before arrival, with exemptions for certain categories.",
+     "also": []
+    },
+    {
+     "title": "Police seize RM4.78 million in untaxed cigarettes in Subang Jaya",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/police-seize-rm4-78-million-in-untaxed-cigarettes-in-subang-jaya",
+     "source": "FMT",
+     "published": "2026-12-24T14:56:00+00:00",
+     "summary": "They believe the property was used as a collection and sorting centre before the cigarettes were distributed to overseas markets.",
+     "also": []
+    },
+    {
+     "title": "PAS calls for continued mutual understanding in Christmas message",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/pas-calls-for-continued-mutual-understanding-in-christmas-message",
+     "source": "FMT",
+     "published": "2026-12-24T14:41:00+00:00",
+     "summary": "The party's secretary-general, Takiyuddin Hassan, labels religious, ethnic and cultural diversity a national treasure that must be preserved.",
+     "also": []
+    },
+    {
+     "title": "RHB, Maybank report digital banking disruptions amid heightened cyber threat",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/rhb-maybank-report-digital-banking-disruptions-amid-heightened-cyber-threat",
+     "source": "FMT",
+     "published": "2026-12-24T14:31:00+00:00",
+     "summary": "The latest disruption comes as banks step up cybersecurity measures following a series of cyber incidents.",
+     "also": [
+      "Free Malaysia Today"
+     ]
+    },
+    {
+     "title": "'I know what I'm doing': Johari says after deciding to stay on as minister",
+     "link": "https://www.malaysiakini.com/news/917170-i-know-what-im-doing-johari-says-after-deciding-to-stay-on-as-minister",
+     "source": "Malaysiakini",
+     "published": "2026-12-24T14:21:25+00:00",
+     "summary": "Decision was made out of respect for Agong’s decree, he says.",
+     "also": []
+    },
+    {
+     "title": "Umno special assembly litmus test for party leadership, say division chiefs",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/umno-special-assembly-litmus-test-for-party-leadership-say-division-chiefs",
+     "source": "FMT",
+     "published": "2026-12-24T14:00:00+00:00",
+     "summary": "Division leaders hope the party can find a way out of its political dilemma without appearing to defy the king.",
+     "also": []
+    },
+    {
+     "title": "Umno has ignored Malay rulers before, says senator",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/umno-has-ignored-malay-rulers-before-says-senator",
+     "source": "FMT",
+     "published": "2026-12-24T13:30:00+00:00",
+     "summary": "Sheikh Umar Bagharib Ali says Umno appears more concerned with political survival than its repeated claims of defending the royal institution.",
+     "also": []
+    },
+    {
+     "title": "Devil Curry on the table, Christmas lights everywhere: Melaka’s Portuguese Settlement celebrates in style",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/devil-curry-on-the-table-christmas-lights-everywhere-melakas-portuguese-settlement-celebrates-in-style/248318",
+     "source": "Malay Mail",
+     "published": "2026-12-24T13:00:00+00:00",
+     "summary": "MELAKA, Dec 24 — As colourful Christmas lights illuminate homes and residents put the finishing touches to their festive...",
+     "also": []
+    },
+    {
+     "title": "TikTok buzz, affordable getaways put Batam on Malaysian families’ year-end holiday list",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/tiktok-buzz-affordable-getaways-put-batam-on-malaysian-families-year-end-holiday-list/248338",
+     "source": "Malay Mail",
+     "published": "2026-12-24T13:00:00+00:00",
+     "summary": "JOHOR BAHRU, Dec 24 — The year-end school holidays, which coincide with the Christmas public holiday, are being utilised...",
+     "also": []
+    },
+    {
+     "title": "Government enhances AFA mechanism, strengthens protection for rakyat and industry",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/government-enhances-afa-mechanism-strengthens-protection-for-rakyat-and-industry",
+     "source": "FMT",
+     "published": "2026-12-24T12:43:00+00:00",
+     "summary": "From Jan 1, the new Segment-based Automatic Fuel Adjustment mechanism will be prioritised for low-cost electricity generation sources for households.",
+     "also": []
+    },
+    {
+     "title": "Fire breaks out at 2 factories, warehouse in Kepong Baru",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/fire-breaks-out-at-2-factories-warehouse-in-kepong-baru",
+     "source": "FMT",
+     "published": "2026-12-24T12:42:00+00:00",
+     "summary": "One factory was destroyed while the warehouse suffered 80% damage.",
+     "also": []
+    },
+    {
+     "title": "Govt puts households first in electricity cost shake-up, prioritises lower-cost power from Jan 1, 2027",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/govt-puts-households-first-in-electricity-cost-shake-up-prioritises-lower-cost-power-from-jan-1-2027/248392",
+     "source": "Malay Mail",
+     "published": "2026-12-24T12:23:00+00:00",
+     "summary": "KUALA LUMPUR, Dec 24 — The government has agreed to introduce a Segment-based Automatic Fuel Adjustment (AFA) mechanism...",
+     "also": []
+    },
+    {
+     "title": "Heading home for Chinese New Year? KTMB adds 12 train services, tickets go on sale Dec 29",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/heading-home-for-chinese-new-year-ktmb-adds-12-train-services-tickets-go-on-sale-dec-29/248390",
+     "source": "Malay Mail",
+     "published": "2026-12-24T12:12:00+00:00",
+     "summary": "KUALA LUMPUR, Dec 24 — Keretapi Tanah Melayu Bhd (KTMB) will operate 12 additional train services from Feb 2 to 14, 2027...",
+     "also": []
+    },
+    {
+     "title": "7 online gambling syndicate suspects handed over to Indonesian cops",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/7-online-gambling-syndicate-suspects-handed-over-to-indonesian-cops",
+     "source": "FMT",
+     "published": "2026-12-24T12:06:00+00:00",
+     "summary": "They were arrested during an operation at Sentral Damansara, Petaling Jaya, on Dec 9.",
+     "also": []
+    },
+    {
+     "title": "Education Minister Fadhlina donates books to over 150 young readers using royalties from her own children’s books",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/education-minister-fadhlina-donates-books-to-over-150-young-readers-using-royalties-from-her-own-childrens-books/248388",
+     "source": "Malay Mail",
+     "published": "2026-12-24T11:50:00+00:00",
+     "summary": "KUALA LUMPUR, Dec 24 — Education Minister Datuk Seri Fadhlina Sidek has donated books she authored to more than 150 chil...",
+     "also": []
+    },
+    {
+     "title": "Diversity is one of the country’s greatest strengths, says Anwar",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/diversity-is-one-of-the-country-s-greatest-strengths-says-anwar",
+     "source": "FMT",
+     "published": "2026-12-24T11:22:00+00:00",
+     "summary": "In his Christmas message, the prime minister says differences in religion, race and culture should not be a source of division but rather serve as the foundation for building a more mature, united and understanding…",
+     "also": []
+    },
+    {
      "title": "Umno’s special meeting aimed at sparing Zahid the blushes, says Puad",
      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/umno-s-special-meeting-aimed-at-sparing-zahid-the-blushes-says-puad",
      "source": "FMT",
-     "published": "2026-12-24T11:15:59+00:00",
+     "published": "2026-12-24T11:15:00+00:00",
      "summary": "The former supreme council member points out that Umno did not need to convene a special assembly when it decided to withdraw from the unity government.",
      "also": []
     },
@@ -19,156 +165,36 @@
      "published": "2026-12-24T11:12:30+00:00",
      "summary": "Supreme council agreed those who take cabinet posts will lose party membership, he says.",
      "also": []
-    },
-    {
-     "title": "Loke: Sabah’s Kudat-Pulau Banggi ferry operators to get diesel subsidy at RM1.88 per litre from Jan 1, 2027",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/loke-sabahs-kudat-pulau-banggi-ferry-operators-to-get-diesel-subsidy-at-rm188-per-litre-from-jan-1-2027/248381",
-     "source": "Malay Mail",
-     "published": "2026-12-24T10:56:00+00:00",
-     "summary": "KOTA KINABALU, Dec 24 — The government has approved a diesel subsidy for passenger ferry operators plying the Kudat-Pula...",
-     "also": []
-    },
-    {
-     "title": "Traffic slow on most major highways",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/traffic-slow-on-most-major-highways",
-     "source": "FMT",
-     "published": "2026-12-24T10:34:00+00:00",
-     "summary": "In contrast, a Malaysian Highway Authority spokesman says eastbound traffic on the Kuala Lumpur-Karak Expressway remains smooth.",
-     "also": []
-    },
-    {
-     "title": "Heading to Johor Bahru’s new court complex? QR code directory helps you find your courtroom",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/heading-to-johor-bahrus-new-court-complex-qr-code-directory-helps-you-find-your-courtroom/248375",
-     "source": "Malay Mail",
-     "published": "2026-12-24T10:17:00+00:00",
-     "summary": "ISKANDAR PUTERI, Dec 24 — Members of the public can access a digital directory of the new Johor Bahru Court Complex thro...",
-     "also": []
-    },
-    {
-     "title": "Holiday rush and 50pc toll discount see traffic crawl along major highways on Christmas Eve",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/holiday-rush-and-50pc-toll-discount-see-traffic-crawl-along-major-highways-on-christmas-eve/248373",
-     "source": "Malay Mail",
-     "published": "2026-12-24T10:01:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 24 — Slow-moving traffic was reported on most major highways nationwide as at 4pm today, particularly...",
-     "also": []
-    },
-    {
-     "title": "Let differences unite, not divide us, Anwar tells Malaysians in Christmas greeting",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/let-differences-unite-not-divide-us-anwar-tells-malaysians-in-christmas-greeting/248372",
-     "source": "Malay Mail",
-     "published": "2026-12-24T09:49:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 24 — Prime Minister Datuk Seri Anwar Ibrahim has called on Malaysians to continue strengthening the sp...",
-     "also": []
-    },
-    {
-     "title": "Follow Johari’s lead in heeding king’s order, PKR man tells Umno",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/follow-johari-s-lead-in-heeding-king-s-order-pkr-man-tells-umno",
-     "source": "FMT",
-     "published": "2026-12-24T09:42:00+00:00",
-     "summary": "Titiwangsa PKR chief Syed Badli Shah Syed Osman praises the Umno vice-president for prioritising public interest and political stability by remaining in the Cabinet.",
-     "also": []
-    },
-    {
-     "title": "No extension of Johor rare earth project EIA feedback period, use current timeframe well, says DOE",
-     "link": "https://www.malaysiakini.com/news/917150-no-extension-of-johor-rare-earth-project-eia-feedback-period-use-current-timeframe-well-says-doe",
-     "source": "Malaysiakini",
-     "published": "2026-12-24T09:33:48+00:00",
-     "summary": "Department says any extension of feedback period is subject to existing rules and requirements.",
-     "also": []
-    },
-    {
-     "title": "Haircut done but no way to pay: RHB customers caught out by Christmas Eve banking disruptions",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/haircut-done-but-no-way-to-pay-rhb-customers-caught-out-by-christmas-eve-banking-disruptions/248371",
-     "source": "Malay Mail",
-     "published": "2026-12-24T09:29:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 24 — One customer had already had a haircut, another was waiting for food at a restaurant, while a thi...",
-     "also": []
-    },
-    {
-     "title": "Seremban mayor lodges three police reports over scam using his photo to offer council projects",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/seremban-mayor-lodges-three-police-reports-over-scam-using-his-photo-to-offer-council-projects/248370",
-     "source": "Malay Mail",
-     "published": "2026-12-24T09:28:00+00:00",
-     "summary": "SEREMBAN, Dec 24 — Seremban Mayor Datuk Masri Baharuddin has lodged police reports over the alleged misuse of his photog...",
-     "also": []
-    },
-    {
-     "title": "High Court dismisses former Jelebu undang’s ad interim injunction bid",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/high-court-dismisses-former-jelebu-undang-s-ad-interim-injunction-bid",
-     "source": "FMT",
-     "published": "2026-12-24T09:27:00+00:00",
-     "summary": "Justice Fathiyah Idris suggests that the parties apply to transfer the case to another High Court to avoid potentially conflicting decisions.",
-     "also": []
-    },
-    {
-     "title": "Health Ministry urges public to check doctors’ status, clinics to tighten locum screening",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/health-ministry-urges-public-to-check-doctors-status-clinics-to-tighten-locum-screening/248368",
-     "source": "Malay Mail",
-     "published": "2026-12-24T09:08:00+00:00",
-     "summary": "PUTRAJAYA, Dec 24 — Members of the public are advised to verify the registration status of medical practitioners through...",
-     "also": []
-    },
-    {
-     "title": "2 men charged in Alor Setar over possession of gun, ammunition",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/2-men-charged-in-alor-setar-over-possession-of-gun-ammunition",
-     "source": "FMT",
-     "published": "2026-12-24T09:02:00+00:00",
-     "summary": "They were arrested after police found a black pistol and four rounds of ammunition in a BMW X5 SUV.",
-     "also": []
-    },
-    {
-     "title": "Cornered Umno is passing the buck to delegates, says analyst",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/cornered-umno-is-passing-the-buck-to-delegates-says-analyst",
-     "source": "FMT",
-     "published": "2026-12-24T09:00:00+00:00",
-     "summary": "Ahmad Zaharuddin Sani Ahmad Sabri says the special general assembly could allow Umno’s leadership to share responsibility for the decision to withdraw from the government.",
-     "also": []
-    },
-    {
-     "title": "Five men plead not guilty to firearms, gang robbery charges over RM15m goldsmith heist in Seremban",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/five-men-plead-not-guilty-to-firearms-gang-robbery-charges-over-rm15m-goldsmith-heist-in-seremban/248367",
-     "source": "Malay Mail",
-     "published": "2026-12-24T08:59:00+00:00",
-     "summary": "SEREMBAN, Dec 24 — Five men pleaded not guilty at the Sessions Court here today to two charges of firearms-related and g...",
-     "also": []
-    },
-    {
-     "title": "Firefighters carry 11-year-old boy injured during hike 900m down Shah Alam hill",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/firefighters-carry-11-year-old-boy-injured-during-hike-900m-down-shah-alam-hill/248364",
-     "source": "Malay Mail",
-     "published": "2026-12-24T08:46:00+00:00",
-     "summary": "SHAH ALAM, Dec 24 — Fire and Rescue Department (JBPM) personnel brought down an 11-year-old boy about 900 metres after h...",
-     "also": []
-    },
-    {
-     "title": "‘Will you still defy him?’ Amirudin shares ‘pantun’ following King’s call for ministers to remain in office",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/will-you-still-defy-him-amirudin-shares-pantun-following-kings-call-for-ministers-to-remain-in-office/248363",
-     "source": "Malay Mail",
-     "published": "2026-12-24T08:45:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 24 — Selangor Menteri Besar Datuk Seri Amirudin Shari has weighed in on the political standoff over Um...",
-     "also": []
-    },
-    {
-     "title": "Group urges LTAT to defer Boustead share sale, address key questions",
-     "link": "https://www.malaysiakini.com/news/917147-group-urges-ltat-to-defer-boustead-share-sale-address-key-questions",
-     "source": "Malaysiakini",
-     "published": "2026-12-24T08:41:05+00:00",
-     "summary": "Gerakan Ekonomi Malaysia proposes four additional safeguards that should be legally binding.",
-     "also": []
-    },
-    {
-     "title": "Woman killed, three family members injured as SUV skids into ditch on Jalan Simpang Pulai-Cameron Highlands",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/woman-killed-three-family-members-injured-as-suv-skids-into-ditch-on-jalan-simpang-pulai-cameron-highlands/248360",
-     "source": "Malay Mail",
-     "published": "2026-12-24T08:37:00+00:00",
-     "summary": "IPOH, Dec 24 — A woman was killed, while three other members of her family were injured, two of them seriously, after a...",
-     "also": []
     }
    ]
   },
   {
    "name": "Business",
    "stories": [
+    {
+     "title": "Meta ordered to halt smart glasses sales in Netherlands",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/24/meta-ordered-to-halt-smart-glasses-sales-in-netherlands",
+     "source": "FMT",
+     "published": "2026-12-24T14:42:24+00:00",
+     "summary": "The ruling marks one of the world's broadest restrictions yet on camera-equipped smart glasses over privacy concerns as companies pursue mass-market products.",
+     "also": []
+    },
+    {
+     "title": "7-Eleven pulls out of Cambodia as Thai goods boycott hits business",
+     "link": "https://www.malaymail.com/news/money/2026/12/24/7-eleven-pulls-out-of-cambodia-as-thai-goods-boycott-hits-business/248357",
+     "source": "Malay Mail",
+     "published": "2026-12-24T13:00:00+00:00",
+     "summary": "PHNOM PENH, Dec 24 — The emblematic red and green trim was already stripped from a 7-Eleven in Phnom Penh ahead of the c...",
+     "also": []
+    },
+    {
+     "title": "Trump calls Federal Reserve biggest US problem",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/24/trump-calls-federal-reserve-biggest-us-problem",
+     "source": "FMT",
+     "published": "2026-12-24T12:17:00+00:00",
+     "summary": "The US president has accused the central bank of trying to derail a potentially historic economy after its 25-basis-point rate hike.",
+     "also": []
+    },
     {
      "title": "Christmas cheer for ringgit as four-day rally brings RM4.15 year-end target within reach",
      "link": "https://www.malaymail.com/news/money/2026/12/24/christmas-cheer-for-ringgit-as-four-day-rally-brings-rm415-year-end-target-within-reach/248383",
@@ -199,7 +225,9 @@
      "source": "Malay Mail",
      "published": "2026-12-24T10:35:00+00:00",
      "summary": "KUALA LUMPUR, Dec 24 — The Securities Commission Malaysia (SC) has called on capital market participants and investors t...",
-     "also": []
+     "also": [
+      "Newswav"
+     ]
     },
     {
      "title": "OpenAI reveals details on virtual wedding arranged by agents",
@@ -240,30 +268,6 @@
      "published": "2026-12-24T06:30:00+00:00",
      "summary": "KUALA LUMPUR, Dec 24 — Bursa Malaysia ended the morning session higher today, tracking gains across regional markets, as...",
      "also": []
-    },
-    {
-     "title": "Singapore to bring criminal charges in Megaspeed probe",
-     "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
-     "source": "FMT",
-     "published": "2026-12-24T05:42:00+00:00",
-     "summary": "Megaspeed is set to be charged on Dec 28 for its alleged role in handling the proceeds from criminal conduct, according to a court filing.",
-     "also": []
-    },
-    {
-     "title": "China stocks slip to near 1-1/2-year low despite US trade truce extension",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/24/china-stocks-slip-to-near-1-1-2-year-low-despite-us-trade-truce-extension",
-     "source": "FMT",
-     "published": "2026-12-24T05:26:36+00:00",
-     "summary": "China's blue-chip CSI300 Index slipped 0.2% by lunch break, while the Shanghai Composite Index edged 0.1% lower.",
-     "also": []
-    },
-    {
-     "title": "Maybank2u website to remain unavailable until 8am on Dec 26 as precaution amid ‘cyber incidents’",
-     "link": "https://www.malaymail.com/news/money/2026/12/24/maybank2u-website-to-remain-unavailable-until-8am-on-dec-26-as-precaution-amid-cyber-incidents/248308",
-     "source": "Malay Mail",
-     "published": "2026-12-24T04:41:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 24 — Maybank has extended the temporary unavailability of the Maybank2u website (web) until 8am on Dec...",
-     "also": []
     }
    ]
   },
@@ -271,100 +275,98 @@
    "name": "Cyber & Tech",
    "stories": [
     {
-     "title": "Retired lecturer loses RM445,000 in fake investment scam",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV0x0UjJrbVZxTmIwRHdBd1RPU0FMX3BnTHFJb3BpcmhDMmVmZ0hhSTMybEVtdU1KY2k1RXRhSC14ekI3bUlDS2gxV3VlX3ZwLWVHcHF4TkZEMWZCakVZUWVLeWVVM2pITmMxZjlRQzY3UHhVODVEbUttUUdRYWNYWUpJUDZtM3JDSFk0YzBrTDM3Vjc0ZFpiQ25VcksweW1xZU94NE51c0R4eERBczdZQkZyMFFRd0hvMXQ00gGuAUFVX3lxTE52bmR4eW5Jbmc1SW9fYTFZd2k5S0V6dHVKaDNfeGxNR1VXclFsX1lXNVIyZFFKaEpDbkM5TkN3bzhETlBVOTlmX0p3czA3X2hLa05ZOVUtdjZfRTdVYWdRa3RkSzNNX0hyaHBJWmw1QlBzVlJCTkUwQi1aRXUzX2xmSlQ4WXh2WVJ6NXUtdGxFOW1GUjZLVkl6Z1pwa0JrU1VoNjZqZThnZEUwZFlnQQ?oc=5",
-     "source": "NST Online",
-     "published": "2026-12-24T11:09:59+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Samsung Malaysia: Those Commission WhatsApp Groups Are Fake",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTmlxdVVPUXhfM0RUeENoQS1GMWUyVzNybUNSX0RlN0R1ZTYwdUFpSHVDNnVLdDFJcThkV21jSnpGLW5KeUNwXzlIajMtd0U4dkhFRDNjLWRSVnpBU1daYXAxNndWYXpua2hna0FqQWs0VE9ra3FUSlNNNkZteGhZcm5XYjJRSjJ5?oc=5",
-     "source": "ProductNation",
-     "published": "2026-12-24T11:02:33+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Warican TC sells Wacoal Malaysia stake for RM20mil",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTlhGNFd4eXRnNk01R3pSb1hORHZGaUdUQkVyZldSUi1BOXlvYW8zYzB3MlRVem1Ka3dwcWVBNHA3a3M4c1lrTVRkZDBrZkFTeDY2Sk5FTm5aVHpheWVOdUp0Y3lreThLVEtjc0N1TTVLTTlnbmp4U0sybDVzeWl5NHlWLUNEcnNocjllRktlUmNCYzFhR0l5dWljemhPR2JIcHVnNXVHcm9jUkFNd0pQbF90aHBhR2FrbnfSAawBQVVfeXFMTm8tNVQ5THNDVGxuRlZuVnBzXzFfbXIzV2FQSW9fanc2ZGVXeVZiUzlJNF8zTTZtQkFRNDY5U0FCSFNoM2VtNllkMzBCZWxxT2RHNGRyVXVNWU5sTFZFY3BCMjBjckRGakdzR1NWNUR1VEJJNTk1RDJVZEVlY1lBZTU4elI1cTYwUThtam5XbzMyZnZ3NDk2Sm1VcmFnMmtfT0F6LVJLeGpVNnBhWA?oc=5",
-     "source": "NST Online",
-     "published": "2026-12-24T10:27:19+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "SC urges market participants, investors to step up cybersecurity vigilance",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQUtyYXktRXBRQTVhTWZqVGJiaXVqRG0wUW5pYmR0bnFMMlhOeS1ZQkhQSmlCekNOal9xbzlUWnZSN042OUJlemppU21DM1RNV1VUU0xBSmh5aUF4cVhBa0pXTWRSMU1fY25udGRlMkZuckVkd2VEdjNXeFJnYUlIZU5FckxZOTg4RW4xNnEyMVNyZzNZSW5RVTE2b3Y4Y1NoOWk0RXN3NUhDN1VUYkxBTEwxRHZfVXNmTEUyNXdyTlU?oc=5",
-     "source": "KLSE Screener",
-     "published": "2026-12-24T09:57:38+00:00",
-     "summary": "",
-     "also": [
-      "The Star"
-     ]
-    },
-    {
-     "title": "Cryptocurrency scam raid ends with RM324,000 in fines for 36 Chinese nationals",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU05pTWkxMVNJdThoNmFRVmtxWUctbUViQjhQYjRxSlNmaDVNaHRoZEJQRG9EX2Jyb2JhYXpuY3dnQWZNbE45TG42V1lfZkFtVTNDS244cVIxa1BTNmhuTVhkeTNDZS1XdzV1WnNwSmNjN3RfOTk4RVgxMDN3ZGJhLTVMUHVKd3lFblJNNkpnbkhObFZwdFVJZERVZVg3VGZ6ckVENnR6WGUyQzkzT0dzdldPQkpyVVNwOEV0RkZSQ1U?oc=5",
-     "source": "The Vibes",
-     "published": "2026-12-24T09:51:00+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Alliance Bank restores BizSmart Web and allianceonline Web in Malaysia, extends hours at 26 branches",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONnBJNGFfQmJGbUdqdkp0eHFEZV80Y0JvbzF1eDNadmNQRjBpdm1za0EzNXRPTFhGZ1cxRkx2eUpSVEszV2FMMmZmbW9INlJnZHlMeDgzaWs5THE1ZXNmejRxWkdoWFE1RFhCdThNT2g4YUhQTXpWWUJUUmRhcTdKY0RqSEFnMDhoZFp2VjNZUHNldGdkR0s2VzFYVU9QU2Z3NWpELXJtei1FS2xTZHR6dFlReDA4NWloMTllMnJfc3hhbEhDTmhScXBBT3VEZGM?oc=5",
-     "source": "SoyaCincau",
-     "published": "2026-12-24T09:37:37+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "SC warns of temporary limitations to capital market services, urges heightened cyber vigilance",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YY0JyOWdkdDVPZ2NvNDdBRlc2dXM1TV9pTUdhTmNrXzVpb2N6RkgtaFZkMVV0WnFYRmcxR1BUMU5BNlo5czFkcFBxa0p3dURh?oc=5",
+     "title": "Opinion: Malaysia’s AI Bill needs a clear public purpose",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XZmJ0eU84RkU1d2FaWUxlTWI4S0hMOFUxYzJIOXd5Rkw4SjNMSzVTcERQa3pMYmZqcWQ2c2NPdy1yUE1ZVlVQY0kxT0U0ZFBK?oc=5",
      "source": "The Edge Malaysia",
-     "published": "2026-12-24T09:36:41+00:00",
+     "published": "2026-12-24T18:46:31+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "SC Urges Heightened Cybersecurity Vigilance As Malaysia Raises Threat Level",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM002bkFNTF85bWtpT2x0TUhRdGRqN3BSUEd3TEx6ZGVyOW1PME0wWjZwV1ZxM0ZQRWh2bDc3M004LXU4YThUMzY4TGk3aGR5ZDhhTTJBSzluc2xOTkdxWEM5YVlDQ3ZHbEtCSzZfYVJNVVlLbEZnZjZoYXBmQXF4WnBhVmhyY3hXRlIzYjg3Z1B5UnhydTVJaHhjUENUZXItenF3REROZ3B1eFh6eUtxcVR2eHVOSlc0dDB0Uw?oc=5",
-     "source": "BusinessToday Malaysia",
-     "published": "2026-12-24T08:54:00+00:00",
+     "title": "Malaysia Raises Cyber Threat Level to Caution, Urges Aviation Sector to Prepare",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aWVdzMXRzRG1aT01icmFHTDQtUjRhb2ZEZFI2UnMzeUQ3V3RPRC1uY3dyYmdBQ010cDU4SjNhanJtVldNaHRaZGgxUFpYOF9nYzRwcHZPY3hRR201MWl4ci01TF9IRElLQmxBZ1ppM083Zw?oc=5",
+     "source": "International Business Times",
+     "published": "2026-12-24T15:54:49+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "Legal gap leaves government-held personal data exposed",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JTm1heEtZRHRXLUxVNHRHVHdoYXFtdHB2UmkzbTdXcGRnMnFLdVhaOWFJZWJmYlRyY3JsejFIYkNpQllHeVh5VFlYZi1HZ2NCWlhXZnhZT1p5d2VKZ3dCLXVTbGNjY2V6azJ1NUg1Y2tvNy1ISDcyZTM0UUdHdw?oc=5",
+     "title": "Cambodia raids 1,018 online scam sites, arrests 32,650 suspects",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZEtENzVZa1B6WEFKYndSTlNBSWpJYjJuckl3MEEweXJjaDVNUkNjTDJTVTkybDRLRGR3UHVkWmZWN2l4RUNpQ2x3bWVsSTUtM3FXdHRSZDBLZnlKNVVBaENnMGVpR0lFdnVqeXFmdkRHUmdNRERDYUVYa3ZJQnI3Q3FlcUc2TWU1U29FRFhsMGRBM1hXZmw5dnd5dzY5VnY0ZGdSYUVnWkxkMzdta3IzYTBtY3o1a3VuaWlsczUzVQ?oc=5",
+     "source": "Free Malaysia Today",
+     "published": "2026-12-24T15:10:29+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Teo: Fadhlina’s Instagram, Threads restriction likely technical error",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wZ3hXcUNJVkxkUUtpcGpZWDhuQy1LejlGU3JSS2NFajJyNlBuM0x6TjhJVkxRd2VxYzNQZ2NVamRvSk45X2VsZzJFN0VhNldvNzRXMHc3MVBZZXVWSHZhcUZqdHQxeGg3RUFsOTRPbFdnTUJTU1RnWm5zLTk?oc=5",
      "source": "The Sun Malaysia",
-     "published": "2026-12-24T08:18:50+00:00",
+     "published": "2026-12-24T14:53:49+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "Google Cloud peels back the layers of its record-breaking US$15bil Malaysia investment",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQekp2ekIxSGJpekczc2JfY1pnY1d3N2hxQmpRX1JxNlJ6RGxPT0pRNmZNdUFFVjZiQk1uX1ZLRGVpVG52UGJhem4zaV9zMXZqZlpZb3NDRlBzSXN0NXZITHRCaWcyUDc1TmRTbDlaazlPZWVldW51ajNnU0pfbWJFd3YwX0ZpR25ZbzU2RWtuNnlGTWlpeElBUVpYZ0VsbnpNWUszNURFUW1jY3pKcWFHOFJUZEdMOFVIM0QwcQ?oc=5",
-     "source": "Digital News Asia",
-     "published": "2026-12-24T08:16:13+00:00",
+     "title": "Malaysia urges stronger data protection as national cyber threat level rises",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU0lBYlRvMktBaGNoSUFYV3RjbmV5VXE2OThSM0M1NTRCUDVVUFVuNC00QlVnUG11dF9KU3RWWlVraGwwVDhEek04NUF2cFluWVVpTGc0aXRQYjZYZ3Vnek5ZMGRmMlhPcVBBNVk2VUVMVWZOaGxCMlRBTWJheXR1aUxyX013X0dLQ1ZyVGp3VTZBMGFsUFFoVUo5c0tNLVpsdVlqeHdjZzI3SU05aEU5ZXczZ0NORHlSWVByTlVFcXZOT1NUTU13T1FKOVl3VWhOTjd6aHl5elNzUQ?oc=5",
+     "source": "ET CIO SEA",
+     "published": "2026-12-24T13:39:25+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "MCA questions govt’s cybersecurity readiness as Malaysia raises national threat level",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNndYM3p4dkhvbkd6blh2XzF4NkpYVzFnYmZGLTliSTBrYjBwdWc2d1VvMGtmSGVSWnM2M25TNEF2Vzg2RXJ1WjFjbzg0VWNZNWFaZ1ZBYTdxLVR5cjVtVFpRQjJSOFEtQ2dCcEJNaEc1Zk5oWENnN3BybTlNMHhmM2ZrQ1lIandmTjY5RDYzZ3c1YkJNM05mV3dCLU1iUHAzV3h4UFo1RXJHeXhWbS0w?oc=5",
+     "title": "Malaysia must strengthen cyber defences to protect national security and sovereignty",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRm9RTlBibndSaldhWUg3WUt5MnRaQWlObUl4ZmkxUncyd1pLYjQwallpUkMtRE9sMEtkbE9mN3NGSmczNjhOMkpDdkJvSlRHbm5TbnhmdU8xbmJkcldDcllEMXhnTngtM2dOQkdFNXF6dkVydTJTaTR2REFGZk5EdEttRGd4SDlyZ1BiSy1XMjkwby05ZHczb20wSVhEMGRMNG56dTFnRmdwYURuTTRj?oc=5",
      "source": "Focus Malaysia",
-     "published": "2026-12-24T08:06:42+00:00",
+     "published": "2026-12-24T13:15:14+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "36 Chinese nationals fined RM324,000 over cryptocurrency scam",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ3FkSFdrRkc3QWxGWkhlQTRreWlpdFl0TTVzdm5TRGMwUERHSjZha0c4cDR3cEZhWjRaRENiREtGOHp1aHYtems4U2dvb0I2NExQdzZHMzlLUkpMTVRieHBDSHcxUDExMzF0cG9aNGViMzd3eVVkMHRsWm5mNHQ4S0ZZLTUycGUzaG1jWi1pXzI2VHlrQkVBdHZrTDczcWxXR2U0Q3c5dmdkNVN5RG84WtIBtgFBVV95cUxQTzc3eV9WSV9PaEtTTlJDRURwdVRPVmZsc0dDNlNTWFF5cktiQ1BlSDNkcmtTZXJhRHBBXzU3Nm9ELU9qb2RJeEJhSG9LdVU2bU0tRTJnUVBzbkxTWk5wYWI0RU5pZUFDc1o2cjJzajBsVUlyZlZkSVJDeXdZVFBnRHVjd05LQXhRSTRKekg3cGIxSk5Fd05EX2o3TDZObjRid2Q4Sk45b3d5bF9zSmRIbGNvYi1zUQ?oc=5",
-     "source": "NST Online",
-     "published": "2026-12-24T07:49:22+00:00",
+     "title": "Singapore AI and Tech ONE Pass 2027: Eligibility and Salary",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNTlsMUIwSjZFS2I4cGV0czhTOU5mTXRMZ3B4VFRfdGYtakxkRHg1Y3ZMMkQyN0p2ZUJ2VVplejd6UlU0STROeUUyc2tYdndabkg0ZWRlQXd5VWU4SUwydHNfWTFUSllVLVNuSmZJa3ZPR3FBa2VjUGhRLWtpWU9mYzhLOEVHSVhmLTdnTXg2VEt0aUdDYlE5bTFLNm5PbTZNVXppS3BrNE5KUnFUUV9jdXdmY0lHMXZ3d1FUbnRiQW94cnZ5WjAycE1DSElucXpHNEZKLTJGS05XWUNZTmNkQ0xwSGlyS2FqNFlNU1Zn?oc=5",
+     "source": "Y-Axis Overseas Careers",
+     "published": "2026-12-24T13:01:31+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Retired lecturer loses over RM445,000 to scammer promising RM2.2 million return",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSW9oOTB5eElRM2ZpVnlCaHE4UTI4Tk4wMEZlend4dkprcHhXVlZlS0gxNG5oX3lWMnB0ajRhRkwxR2ViczV4dkMwUGw1Q21KMkNQZjdZLVlzZVpUQTlXd1gyVzF0OGpfYTBxbTlZa01ONnQ0VFFoVUdrd2VtR3ByVG42TjhZMkhEWVBMYmxoUE0wWjJ6TXg3ZUlFOHBUaUl2XzZQTlBabllXZm8zWlBmZ2R1NUcyT28?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2026-12-24T12:50:54+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Asia Cyber Skills: AI Is Shared, Local Gaps Diverge",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1URm1EV2kwWHZKa2dxYXJIVnFvQlVfTW9ucks2cGtRZFc3WE5zc0NPVTEzZ1pyNTFMYm02WWhzT05Odm5ZTVNHbjAyeXRtVDhodldxemxPeV96QnpQaUczcXJJMzRzU1VfZDJqWER5ZlVMTlZfSmw2aTd6cEVLOEk?oc=5",
+     "source": "CXOToday.com",
+     "published": "2026-12-24T12:40:34+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "US AI Chip Controls Hard to Enforce: BBC Pinpoints Three Southeast Asian Deadlocks, Customs Inspection Capacity Emerges as Key Gap",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vX0RTV1FlOFk3cUFfQXJXeTAxd09WM0dObElZd1BMdnhnQUhEQXdKaHY1Njl3UlptckY0dExoT0x2RnNWdTJjS2QtUkhZTTVYRFBzUWhvank2bkRzX00wRGstTzZ5aWVGSDZfZjE5dE9CZzB1cXc?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-24T12:28:45+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "South Korea to help young adults delete online childhood posts shared by parents",
+     "link": "https://www.malaymail.com/news/tech-gadgets/2026/12/24/south-korea-to-help-young-adults-delete-online-childhood-posts-shared-by-parents/248391",
+     "source": "Malay Mail",
+     "published": "2026-12-24T12:13:00+00:00",
+     "summary": "SEOUL, Dec 24 — The state privacy watchdog said Thursday it will help people delete online posts that their parents uplo...",
+     "also": []
+    },
+    {
+     "title": "Malaysia visa rules for Indians change from January 2027 as visa-free entry ends",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaU16bGVGU0d5dS1qUnplOG1yeHJfeUQyTnBqNDVhSnpPNWlLUFBQLUdWSzFMSnlaOE1TbXMteGNVVGU1aDVNa0hzYk93clNaXy1JMmpJMjRfZnlDWE1RV0h5Znk0NTRyVnkxbE0taFEzeVB2U1RuRFI3WkJSYW5sQVJtVS1EZF93WUV5SjYwb0ppRnVoZlVrXzNLbjYzb2Nnb1h1ZXpWRnEwM0JkRzZYaHdEWTUyR09DY0xqTmRtRE8zbTRxY1JXLWF3bFMxbktEd1VzLXFFaThfazJk0gHiAUFVX3lxTFBsLU00VEJFY3Y4U0N5WllhODFYaG42T2pSRndiUWtWSUpubEhZbGx6LVV4MHRYZVRMQlNoRS1RU3RiNEprdHU4ajFCaTZnQ0ppVElYWnFycEdNXzYzbkRBUzJnVUh6NTc1a3BrOFVvSUtTRTUtZnFCUFdhblR0VXhkNTZyeWZZLVVnQ2ptUndVeVhodGRodzNRYlJ3UmJhYnd2cDVEZll6VG5rZFRLWXl5amI4TnhBSVlCOWF6QzJWdlZFXzlidl9vRmhrZHJiMTNWWWtubVEyN3JYQWZiMmE1Rnc?oc=5",
+     "source": "The Economic Times",
+     "published": "2026-12-24T11:58:30+00:00",
      "summary": "",
      "also": []
     }
