@@ -1,9 +1,33 @@
 {
- "generated": "2026-12-24T18:47:29+00:00",
+ "generated": "2026-12-24T23:28:51+00:00",
  "sections": [
   {
    "name": "Nation",
    "stories": [
+    {
+     "title": "Ipoh draws holiday crowds, but parking remains a headache despite manageable traffic",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/25/ipoh-draws-holiday-crowds-but-parking-remains-a-headache-despite-manageable-traffic/248005",
+     "source": "Malay Mail",
+     "published": "2026-12-24T23:00:00+00:00",
+     "summary": "IPOH, Dec 25 — Ipoh has seen an increase in visitors during the year-end holiday season, with popular tourist spots draw...",
+     "also": []
+    },
+    {
+     "title": "‘Like Oxford Street’: Bukit Bintang draws crowds as festive cheer fills capital",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/25/like-oxford-street-bukit-bintang-draws-crowds-as-festive-cheer-fills-capital/248000",
+     "source": "Malay Mail",
+     "published": "2026-12-24T23:00:00+00:00",
+     "summary": "KUALA LUMPUR, Dec 25 — For British retiree Martyn Crawley, Kuala Lumpur’s bustling shopping district of Bukit Bintang ha...",
+     "also": []
+    },
+    {
+     "title": "From sky-high views to traditional ‘muah chee’, KL offers visitors a different festive experience",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/25/from-sky-high-views-to-traditional-muah-chee-kl-offers-visitors-a-different-festive-experience/248117",
+     "source": "Malay Mail",
+     "published": "2026-12-24T23:00:00+00:00",
+     "summary": "KUALA LUMPUR, Dec 25 — Christmas may be celebrated differently across KL, but businesses are finding their own ways to m...",
+     "also": []
+    },
     {
      "title": "Merry Christmas from Malaysiakini",
      "link": "https://www.malaysiakini.com/news/917139-merry-christmas-from-malaysiakini",
@@ -79,19 +103,19 @@
      "also": []
     },
     {
-     "title": "Devil Curry on the table, Christmas lights everywhere: Melaka’s Portuguese Settlement celebrates in style",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/devil-curry-on-the-table-christmas-lights-everywhere-melakas-portuguese-settlement-celebrates-in-style/248318",
-     "source": "Malay Mail",
-     "published": "2026-12-24T13:00:00+00:00",
-     "summary": "MELAKA, Dec 24 — As colourful Christmas lights illuminate homes and residents put the finishing touches to their festive...",
-     "also": []
-    },
-    {
      "title": "TikTok buzz, affordable getaways put Batam on Malaysian families’ year-end holiday list",
      "link": "https://www.malaymail.com/news/malaysia/2026/12/24/tiktok-buzz-affordable-getaways-put-batam-on-malaysian-families-year-end-holiday-list/248338",
      "source": "Malay Mail",
      "published": "2026-12-24T13:00:00+00:00",
      "summary": "JOHOR BAHRU, Dec 24 — The year-end school holidays, which coincide with the Christmas public holiday, are being utilised...",
+     "also": []
+    },
+    {
+     "title": "Devil Curry on the table, Christmas lights everywhere: Melaka’s Portuguese Settlement celebrates in style",
+     "link": "https://www.malaymail.com/news/malaysia/2026/12/24/devil-curry-on-the-table-christmas-lights-everywhere-melakas-portuguese-settlement-celebrates-in-style/248318",
+     "source": "Malay Mail",
+     "published": "2026-12-24T13:00:00+00:00",
+     "summary": "MELAKA, Dec 24 — As colourful Christmas lights illuminate homes and residents put the finishing touches to their festive...",
      "also": []
     },
     {
@@ -141,36 +165,20 @@
      "published": "2026-12-24T11:50:00+00:00",
      "summary": "KUALA LUMPUR, Dec 24 — Education Minister Datuk Seri Fadhlina Sidek has donated books she authored to more than 150 chil...",
      "also": []
-    },
-    {
-     "title": "Diversity is one of the country’s greatest strengths, says Anwar",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/diversity-is-one-of-the-country-s-greatest-strengths-says-anwar",
-     "source": "FMT",
-     "published": "2026-12-24T11:22:00+00:00",
-     "summary": "In his Christmas message, the prime minister says differences in religion, race and culture should not be a source of division but rather serve as the foundation for building a more mature, united and understanding…",
-     "also": []
-    },
-    {
-     "title": "Umno’s special meeting aimed at sparing Zahid the blushes, says Puad",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/umno-s-special-meeting-aimed-at-sparing-zahid-the-blushes-says-puad",
-     "source": "FMT",
-     "published": "2026-12-24T11:15:00+00:00",
-     "summary": "The former supreme council member points out that Umno did not need to convene a special assembly when it decided to withdraw from the unity government.",
-     "also": []
-    },
-    {
-     "title": "Johari's Umno membership automatically revoked, claims Lokman",
-     "link": "https://www.malaysiakini.com/news/917160-joharis-umno-membership-automatically-revoked-claims-lokman",
-     "source": "Malaysiakini",
-     "published": "2026-12-24T11:12:30+00:00",
-     "summary": "Supreme council agreed those who take cabinet posts will lose party membership, he says.",
-     "also": []
     }
    ]
   },
   {
    "name": "Business",
    "stories": [
+    {
+     "title": "Stocks rise on US-China trade truce in thin pre-Christmas trade",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/stocks-rise-on-us-china-trade-truce-in-thin-pre-christmas-trade",
+     "source": "FMT",
+     "published": "2026-12-24T22:07:30+00:00",
+     "summary": "Sentiment was further boosted by easing oil prices after US President Donald Trump said he had no immediate plans for fresh strikes on Iran.",
+     "also": []
+    },
     {
      "title": "Meta ordered to halt smart glasses sales in Netherlands",
      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/24/meta-ordered-to-halt-smart-glasses-sales-in-netherlands",
@@ -260,14 +268,6 @@
      "published": "2026-12-24T08:08:00+00:00",
      "summary": "The approach comes amid falling demand for traditional cigarettes and a shift towards newer products such as vapes and oral nicotine products.",
      "also": []
-    },
-    {
-     "title": "Bursa Malaysia up at midday on continued buying in financial heavyweights",
-     "link": "https://www.malaymail.com/news/money/2026/12/24/bursa-malaysia-up-at-midday-on-continued-buying-in-financial-heavyweights/248331",
-     "source": "Malay Mail",
-     "published": "2026-12-24T06:30:00+00:00",
-     "summary": "KUALA LUMPUR, Dec 24 — Bursa Malaysia ended the morning session higher today, tracking gains across regional markets, as...",
-     "also": []
     }
    ]
   },
@@ -275,10 +275,66 @@
    "name": "Cyber & Tech",
    "stories": [
     {
-     "title": "Opinion: Malaysia’s AI Bill needs a clear public purpose",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XZmJ0eU84RkU1d2FaWUxlTWI4S0hMOFUxYzJIOXd5Rkw4SjNMSzVTcERQa3pMYmZqcWQ2c2NPdy1yUE1ZVlVQY0kxT0U0ZFBK?oc=5",
-     "source": "The Edge Malaysia",
-     "published": "2026-12-24T18:46:31+00:00",
+     "title": "AI Levels Financial Playing Field For M’sian SMEs",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNFpjLWJIcG9NSEYxSTdEcjF1aGdmc245ZUxzWnRQRGR1Z0NzTS0tZ2lCR0lPRG95a0dCMEZ2X3hqS3pGNzV3OGFMRTZlQzJpTXZsQzFzbWpYQW9TWWdHV0lUVWpFUWNCUVZTMER0ek1mLVZOYmNjZUo2TUFXMWJKa3hMcC0teEU?oc=5",
+     "source": "Sarawak Tribune",
+     "published": "2026-12-24T22:00:00+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "AI Marketing & Video Editing with Claude",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHlpX3lTak11LUdvd29xZE1KUzgwTndQRk1iWVZQaXV2bmZEeW9wdFZCR09taG81dFhiOUIwWlM3cE16UFQ2cXpzTkZlOFVYNEJlZXFzNUVsc3NKX2o2SU5WdVdaZHJMckFiX25HbjlkajgtN1BoQUt2cThBcVgxZkQyalNUV19xMFZXaVV3OFBMeHRUVmlXcUFFbDFVbVdxZjlLY3VHWllkMGhyREdr?oc=5",
+     "source": "Superpower Daily",
+     "published": "2026-12-24T20:20:03+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "We Built This Year: Build with AI Year-End Party",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX0xnOGZLTFEyOElldFJ4SDIzNzdBOHdJSnRpd2trOGE1Rmt6aUV5ZTFiY1ZqdjNITExJSkhJZG5KbVc3RDg0UUdsanpHRHoxQUFOMjBpeklDY05hTUhHcDBheVZLdUNWVm5fZTVhdmVQc3p4UWU2UXg2bjZWeXVQYXNZNE1DTGFabmVNRmVyME11RnBYenFaU3FJYjdFMW9tV082elhCYlFvUVZPR0JucDJUTE1nbDVJMWRV?oc=5",
+     "source": "Superpower Daily",
+     "published": "2026-12-24T20:20:03+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Machine Learning 101: From Data to Intelligence",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYy16bnlsNThDTmpSejRubHZZNXJnZGcwMjl6TC1iMXozZFBoSGI1S3hzMzVVdU5fbFk0bjdZT1Q5SE1ZZHRLSmpaTVQ2QlpIemttTUFiVVh4eElTWDZxbTBzYmkzWnhFSTRpRkZSdHdyN2JaQjFoNU5aWWF4aXhWcU1JUlFtUERHMTl5YjRCcGxyUVc5aGo0LWx1Z1JFdWNYLW9tUHExbUs2OFozWlFBWWdDTlBqdWNkSFE?oc=5",
+     "source": "Superpower Daily",
+     "published": "2026-12-24T20:20:03+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Teo: MCMC ready to give technical aid in SPM leak probe",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2lrdjI0NE1MSXZsZm1kY0xSTkNOT1NtWmdFZ2FhNTQ1WXJzZGJMWmVHU0JMNU01ZUFrekltZkJjaGtsQ0syeGRHRURVRFluV0ZHOVVVeGV6M2padXdmM3htS3lNMC1CTFlockcwMEZaLUFuWkdVR2wzaW9jdkNGMA?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2026-12-24T19:13:36+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Court to rule on Zetrix AI’s outstanding dividend payments on Jan 4",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUVyT2xCMVZ3VmtMSXhnWHNudm9ONlpfTGxpMnY4dzUzNlFYcWY2WjNwUUJMNkp5M2FPdTBRNU0tWkEwOWxBVFlXM0xFX0JxaWxPSHdQVVU1TjVNT3JZTDQ5Rl9rS2g1aEJqN3BqeGQtLUZuZ3RRSldCUHVaTVpxbmp6VjdXNG1XTXRQM3hsemJVbWZERWNGS25JN0hlVWJrUzJPYjhjVUlfUlloY0NIRA?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2026-12-24T17:44:56+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Singapore’s NHG Health suffers suspected AI cyberattack affecting 1.1 million people",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUGF2dVM2OEhxa1QzV3gycV85eXFMTnJFSkdSTWlGd3l0MzlfV1R6MkVVYXlxSWRRTUFDRlZWMXRGV3BLUERnb1RtLWhDejBJaTVzSFpMblo2VXY1VEM2WDBXQzFYcVlIcS1od0pzb2ZPUnJFRy1ZLTFzR18tUGRwTzYyUGZjaWUzSTRqUWZEcVhUZkRUZUl4bUlNR1k5clBPbEdCNmhBSENzdzU1WXY0R3ZvTGhvcTUxeGpUSzZCZnlnNmQtM09INUM4OGozeGZwZXVySGttZE9KamdZZFM1cDh3cU1Ldw?oc=5",
+     "source": "ET CIO SEA",
+     "published": "2026-12-24T16:39:01+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "PSA: Received a PDRM SMS offering 50% discount on your saman? It’s a scam",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazJRbkF1eXRlUjFQSkE1SThYNEE5SnFOQlc3YWhHSVFvLXgwUWY1NDZwWV8wZ2xpZ3gwblh4dkVKSDByUXQtbk9TbXFPQVg3SHo2cC1YSnZNLVoxQldhLW1uNFlkalg0cmtnb2UwU3ZiNUt0WGZWaGFJcndOTlJrV3pjd2c?oc=5",
+     "source": "SoyaCincau",
+     "published": "2026-12-24T15:57:35+00:00",
      "summary": "",
      "also": []
     },
@@ -311,62 +367,6 @@
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU0lBYlRvMktBaGNoSUFYV3RjbmV5VXE2OThSM0M1NTRCUDVVUFVuNC00QlVnUG11dF9KU3RWWlVraGwwVDhEek04NUF2cFluWVVpTGc0aXRQYjZYZ3Vnek5ZMGRmMlhPcVBBNVk2VUVMVWZOaGxCMlRBTWJheXR1aUxyX013X0dLQ1ZyVGp3VTZBMGFsUFFoVUo5c0tNLVpsdVlqeHdjZzI3SU05aEU5ZXczZ0NORHlSWVByTlVFcXZOT1NUTU13T1FKOVl3VWhOTjd6aHl5elNzUQ?oc=5",
      "source": "ET CIO SEA",
      "published": "2026-12-24T13:39:25+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Malaysia must strengthen cyber defences to protect national security and sovereignty",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRm9RTlBibndSaldhWUg3WUt5MnRaQWlObUl4ZmkxUncyd1pLYjQwallpUkMtRE9sMEtkbE9mN3NGSmczNjhOMkpDdkJvSlRHbm5TbnhmdU8xbmJkcldDcllEMXhnTngtM2dOQkdFNXF6dkVydTJTaTR2REFGZk5EdEttRGd4SDlyZ1BiSy1XMjkwby05ZHczb20wSVhEMGRMNG56dTFnRmdwYURuTTRj?oc=5",
-     "source": "Focus Malaysia",
-     "published": "2026-12-24T13:15:14+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Singapore AI and Tech ONE Pass 2027: Eligibility and Salary",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNTlsMUIwSjZFS2I4cGV0czhTOU5mTXRMZ3B4VFRfdGYtakxkRHg1Y3ZMMkQyN0p2ZUJ2VVplejd6UlU0STROeUUyc2tYdndabkg0ZWRlQXd5VWU4SUwydHNfWTFUSllVLVNuSmZJa3ZPR3FBa2VjUGhRLWtpWU9mYzhLOEVHSVhmLTdnTXg2VEt0aUdDYlE5bTFLNm5PbTZNVXppS3BrNE5KUnFUUV9jdXdmY0lHMXZ3d1FUbnRiQW94cnZ5WjAycE1DSElucXpHNEZKLTJGS05XWUNZTmNkQ0xwSGlyS2FqNFlNU1Zn?oc=5",
-     "source": "Y-Axis Overseas Careers",
-     "published": "2026-12-24T13:01:31+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Retired lecturer loses over RM445,000 to scammer promising RM2.2 million return",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSW9oOTB5eElRM2ZpVnlCaHE4UTI4Tk4wMEZlend4dkprcHhXVlZlS0gxNG5oX3lWMnB0ajRhRkwxR2ViczV4dkMwUGw1Q21KMkNQZjdZLVlzZVpUQTlXd1gyVzF0OGpfYTBxbTlZa01ONnQ0VFFoVUdrd2VtR3ByVG42TjhZMkhEWVBMYmxoUE0wWjJ6TXg3ZUlFOHBUaUl2XzZQTlBabllXZm8zWlBmZ2R1NUcyT28?oc=5",
-     "source": "The Sun Malaysia",
-     "published": "2026-12-24T12:50:54+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Asia Cyber Skills: AI Is Shared, Local Gaps Diverge",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1URm1EV2kwWHZKa2dxYXJIVnFvQlVfTW9ucks2cGtRZFc3WE5zc0NPVTEzZ1pyNTFMYm02WWhzT05Odm5ZTVNHbjAyeXRtVDhodldxemxPeV96QnpQaUczcXJJMzRzU1VfZDJqWER5ZlVMTlZfSmw2aTd6cEVLOEk?oc=5",
-     "source": "CXOToday.com",
-     "published": "2026-12-24T12:40:34+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "US AI Chip Controls Hard to Enforce: BBC Pinpoints Three Southeast Asian Deadlocks, Customs Inspection Capacity Emerges as Key Gap",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vX0RTV1FlOFk3cUFfQXJXeTAxd09WM0dObElZd1BMdnhnQUhEQXdKaHY1Njl3UlptckY0dExoT0x2RnNWdTJjS2QtUkhZTTVYRFBzUWhvank2bkRzX00wRGstTzZ5aWVGSDZfZjE5dE9CZzB1cXc?oc=5",
-     "source": "BigGo Finance",
-     "published": "2026-12-24T12:28:45+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "South Korea to help young adults delete online childhood posts shared by parents",
-     "link": "https://www.malaymail.com/news/tech-gadgets/2026/12/24/south-korea-to-help-young-adults-delete-online-childhood-posts-shared-by-parents/248391",
-     "source": "Malay Mail",
-     "published": "2026-12-24T12:13:00+00:00",
-     "summary": "SEOUL, Dec 24 — The state privacy watchdog said Thursday it will help people delete online posts that their parents uplo...",
-     "also": []
-    },
-    {
-     "title": "Malaysia visa rules for Indians change from January 2027 as visa-free entry ends",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaU16bGVGU0d5dS1qUnplOG1yeHJfeUQyTnBqNDVhSnpPNWlLUFBQLUdWSzFMSnlaOE1TbXMteGNVVGU1aDVNa0hzYk93clNaXy1JMmpJMjRfZnlDWE1RV0h5Znk0NTRyVnkxbE0taFEzeVB2U1RuRFI3WkJSYW5sQVJtVS1EZF93WUV5SjYwb0ppRnVoZlVrXzNLbjYzb2Nnb1h1ZXpWRnEwM0JkRzZYaHdEWTUyR09DY0xqTmRtRE8zbTRxY1JXLWF3bFMxbktEd1VzLXFFaThfazJk0gHiAUFVX3lxTFBsLU00VEJFY3Y4U0N5WllhODFYaG42T2pSRndiUWtWSUpubEhZbGx6LVV4MHRYZVRMQlNoRS1RU3RiNEprdHU4ajFCaTZnQ0ppVElYWnFycEdNXzYzbkRBUzJnVUh6NTc1a3BrOFVvSUtTRTUtZnFCUFdhblR0VXhkNTZyeWZZLVVnQ2ptUndVeVhodGRodzNRYlJ3UmJhYnd2cDVEZll6VG5rZFRLWXl5amI4TnhBSVlCOWF6QzJWdlZFXzlidl9vRmhrZHJiMTNWWWtubVEyN3JYQWZiMmE1Rnc?oc=5",
-     "source": "The Economic Times",
-     "published": "2026-12-24T11:58:30+00:00",
      "summary": "",
      "also": []
     }
