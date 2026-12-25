@@ -1,9 +1,49 @@
 {
- "generated": "2026-12-25T13:53:03+00:00",
+ "generated": "2026-12-25T19:52:31+00:00",
  "sections": [
   {
    "name": "Nation",
    "stories": [
+    {
+     "title": "Ku Nan’s son joins Selangor Wawasan",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/ku-nan-s-son-joins-selangor-wawasan",
+     "source": "FMT",
+     "published": "2026-12-25T16:14:10+00:00",
+     "summary": "Tengku Daud Shah Tengku Adnan was registered as a member of Wawasan’s Sungai Buloh division today.",
+     "also": []
+    },
+    {
+     "title": "Don’t attack Johari for his decision, remain united, Umno members told",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/don-t-attack-johari-for-his-decision-remain-united-umno-members-told",
+     "source": "FMT",
+     "published": "2026-12-25T15:10:00+00:00",
+     "summary": "Umno secretary-general Asyraf Wajdi Dusuki says the party vice-president has explained his position and remains supportive of the supreme council’s decision.",
+     "also": []
+    },
+    {
+     "title": "Firefighting efforts at Kayu Madang landfill in Kota Kinabalu enter 10th day",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/firefighting-efforts-at-kayu-madang-landfill-in-kota-kinabalu-enter-10th-day",
+     "source": "FMT",
+     "published": "2026-12-25T14:55:00+00:00",
+     "summary": "A 1ha portion of the 8.5ha affected area remains on fire, says the Sabah fire and rescue department.",
+     "also": []
+    },
+    {
+     "title": "Firemen rescue injured hiker at Cherok Tok Kun",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/firemen-rescue-injured-hiker-at-cherok-tok-kun",
+     "source": "FMT",
+     "published": "2026-12-25T14:43:00+00:00",
+     "summary": "The 54-year-old woman has been taken to Bukit Mertajam Hospital for further treatment.",
+     "also": []
+    },
+    {
+     "title": "Sabah fisherman who went missing found dead in mangrove swamp",
+     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/sabah-fisherman-who-went-missing-found-dead-in-mangrove-swamp",
+     "source": "FMT",
+     "published": "2026-12-25T14:10:00+00:00",
+     "summary": "The body of Syed Idrus Syed Umarali was discovered after he went missing yesterday at sea off Wallace Bay in Pulau Sebatik.",
+     "also": []
+    },
     {
      "title": "Johari has chosen to put national interests above party politics, says Salleh",
      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/johari-has-chosen-to-put-national-interests-above-party-politics-says-salleh",
@@ -90,7 +130,9 @@
      "source": "FMT",
      "published": "2026-12-25T10:13:00+00:00",
      "summary": "He says the move followed the Umno president’s statement that he no longer had confidence in the prime minister's leadership.",
-     "also": []
+     "also": [
+      "The Star"
+     ]
     },
     {
      "title": "MetMalaysia warns of thunderstorms across 10 states, KL and Putrajaya this evening",
@@ -123,46 +165,6 @@
      "published": "2026-12-25T09:50:00+00:00",
      "summary": "He was reported to be on guard duty during a military exercise when the incident occurred at Sungai Sedili, Tanjung Sedili, Johor, early today.",
      "also": []
-    },
-    {
-     "title": "Anwar vows tougher crackdown on abuse of power, warns against favouritism in contracts and scholarships",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/25/anwar-vows-tougher-crackdown-on-abuse-of-power-warns-against-favouritism-in-contracts-and-scholarships/248476",
-     "source": "Malay Mail",
-     "published": "2026-12-25T09:46:00+00:00",
-     "summary": "LANGKAWI, Dec 25 — Prime Minister Datuk Seri Anwar Ibrahim has warned of tougher action against misappropriation, leakag...",
-     "also": []
-    },
-    {
-     "title": "Take leave as Umno president to resolve political impasse, Mahfuz tells Zahid",
-     "link": "https://www.malaysiakini.com/news/917197-take-leave-as-umno-president-to-resolve-political-impasse-mahfuz-tells-zahid",
-     "source": "Malaysiakini",
-     "published": "2026-12-25T09:09:34+00:00",
-     "summary": "Amanah veep invokes Zahid's 2018 precedent amid differences over Umno's continued participation in the cabinet.",
-     "also": []
-    },
-    {
-     "title": "Cable theft disrupts ECRL services less than 2 weeks after launch",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/cable-theft-disrupts-ecrl-services-less-than-2-weeks-after-launch",
-     "source": "FMT",
-     "published": "2026-12-25T09:02:00+00:00",
-     "summary": "The rail operator says services have returned to normal and security patrols will be stepped up to prevent theft and vandalism.",
-     "also": []
-    },
-    {
-     "title": "Unity govt has produced results, no need to change it, says MP",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/unity-govt-has-produced-results-no-need-to-change-it-says-mp",
-     "source": "FMT",
-     "published": "2026-12-25T08:51:00+00:00",
-     "summary": "Selayang MP William Leong says the political stability resulting from the administration has delivered many positive returns in terms of economic performance and legislative reforms.",
-     "also": []
-    },
-    {
-     "title": "Cockfighting birds seized in RM170,000 smuggling bust off Sabah coast",
-     "link": "https://www.malaymail.com/news/malaysia/2026/12/25/cockfighting-birds-seized-in-rm170000-smuggling-bust-off-sabah-coast/248471",
-     "source": "Malay Mail",
-     "published": "2026-12-25T08:45:00+00:00",
-     "summary": "LAHAD DATU, Dec 25 — The Malaysian Maritime Enforcement Agency (MMEA) seized 155 Philippine-breed fighting cocks that we...",
-     "also": []
     }
    ]
   },
@@ -170,13 +172,30 @@
    "name": "Business",
    "stories": [
     {
+     "title": "China vows to retaliate against US chip export controls",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/china-vows-to-retaliate-against-us-chip-export-controls",
+     "source": "FMT",
+     "published": "2026-12-25T15:46:45+00:00",
+     "summary": "Beijing warned that the legislation, which tightens controls on semiconductor chips and chip-making equipment, would cause major upheaval in global production and supply chains.",
+     "also": []
+    },
+    {
+     "title": "Thai Airways appoints first female CEO",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/thai-airways-appoints-first-female-ceo",
+     "source": "FMT",
+     "published": "2026-12-25T14:37:00+00:00",
+     "summary": "The airline has appointed aviation business chief Varangkana Luerojvong as its CEO, succeeding Chai Eamsiri, who left following criticism of the airline's response to severe flooding in Bangkok.",
+     "also": []
+    },
+    {
      "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/asian-markets-mixed-as-us-china-trade-truce-offsets-chip-tensions",
      "source": "FMT",
      "published": "2026-12-25T11:26:04+00:00",
      "summary": "Markets in Hong Kong, Seoul and several other Asian financial hubs were closed for Christmas, leaving investors with few chances to react to the latest developments.",
      "also": [
-      "Malay Mail"
+      "Malay Mail",
+      "Free Malaysia Today"
      ]
     },
     {
@@ -252,28 +271,60 @@
      "published": "2026-12-25T02:25:00+00:00",
      "summary": "KUALA LUMPUR, Dec 25 — Seventeen new airlines are expected to commence operations in Malaysia by the end of this year, r...",
      "also": []
-    },
-    {
-     "title": "Stocks rise on US-China trade truce in thin pre-Christmas trade",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/stocks-rise-on-us-china-trade-truce-in-thin-pre-christmas-trade",
-     "source": "FMT",
-     "published": "2026-12-24T22:07:30+00:00",
-     "summary": "Sentiment was further boosted by easing oil prices after US President Donald Trump said he had no immediate plans for fresh strikes on Iran.",
-     "also": []
-    },
-    {
-     "title": "Meta ordered to halt smart glasses sales in Netherlands",
-     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/24/meta-ordered-to-halt-smart-glasses-sales-in-netherlands",
-     "source": "FMT",
-     "published": "2026-12-24T14:42:24+00:00",
-     "summary": "The ruling marks one of the world's broadest restrictions yet on camera-equipped smart glasses over privacy concerns as companies pursue mass-market products.",
-     "also": []
     }
    ]
   },
   {
    "name": "Cyber & Tech",
    "stories": [
+    {
+     "title": "Securities Commission Malaysia urges cybersecurity vigilance as national threat level rises to caution",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRUNKOWxiSFlIb1FDR2w5RkJ1NC00dndTMEF6VVhwajRDTk5ERDViWDNwTmxnQ0F5U3FIUG9fR2pTbERjNzNOVVVPcEo2MF85N1dOT1RfenBHbHJDMWdlV0UxUm91VVpPeVEwdnZSLXJFbFZMeDZLSFJJVE5Xc05ERkRJNmpGTVNjX01iYVo3R21nblBlU3hCWnYxY3M1ZF9maHNrN1RzVkF0QXktbV9Wd09sUkttQXJXOHUzWEM3Q0kwaF96S0pQZDhpcnlXcVBWdHBFMG54RWJ2MlFBMzdIRHZULWhNdw?oc=5",
+     "source": "The Peninsula Qatar",
+     "published": "2026-12-25T16:13:18+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "SoyaCincau Awards 2026: Best Telcos of the Year",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYTlaT1NXNW84enNtVGlXOEllUEIzMjFrdGRQYWM2TmMwbU1NMS1iR1l2NHR5ci12WnJJRnZlY243bHpvenRiZ3d0ZktMOEdJclEwZkREUlhDWFVsX0EzTEtfeXg1SUNXUEQ2Uk5TSkZwOE0wdW5acmQzalVRUWtUMWctNjM?oc=5",
+     "source": "SoyaCincau",
+     "published": "2026-12-25T15:26:25+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Sabah's sovereignty as part of Malaysia non-negotiable, says Mustapha",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdW5SSkpKX3B3MmdMUUMzM2pmajJsTy0tMVhDWHFhOUJiUldKQ2F1TnVhZ2VWRWhhZlRtS1Y4OS16anhaWjJmWno5UHdaOWl3SFRCTWRub3R6Zk41Ykgzc09ReUlZUVR2OVVocjVjYkljUGZYdHZDWmptYzJYbHpTRW9WUjBNMEtoMTRQd1BucF8xOUtQdTNXZHBUX2VRU0hjNWtWWUV5bjdrMzItOUJsS3dn0gG3AUFVX3lxTE9NeW9JVnNINTBvVF9OV0FLM0gtTUlvdUI1ZzgtenRUd2V3Tl9xcGVGOGhTOGVBcEp3U2szNFdPdFdYUzEtSE92ZUl2NnFnSlFUVE8xVEQydkVoZlR3bHU5ellGTmF4Q280RWx0SFZKOWgwZmxFc0JhSDJRRm1uMEZIRWo0Wkw5TWlGRWxkb2RQRC1rNGZHbC1jTks2MUsyWXNsMWVQYUlxTzRlRFItTHd2UGRDZUdFdw?oc=5",
+     "source": "NST Online",
+     "published": "2026-12-25T14:53:48+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Global shares rise ahead of US inflation data as AI doubts linger",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hck1aVjc3dUI3ZTBsb3RfcjdUX3BtUkhjZFdIbG82YmY2bzNEZVBIVlhFUjBuVXFRMXRwWW12bktUOVJZODJVMk96MGtJakRh?oc=5",
+     "source": "The Edge Malaysia",
+     "published": "2026-12-25T14:23:44+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Malaysia to ban children under 16 from opening social media accounts",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWUZCeVc2MHFJMkRfc0xlUk10WEkyQUlTRkRadUtxc1NjdzVETnJKeFN1bGhLWUh0Njd0a01LNnFFTHZmRnRsLWkyN1VWQ1BaMGV4RUtGZmRpMXAyekpNX0ZrenMxNFEtLWVMOERYUnpxVG5YSWp5anAwejVQSWVnMFVyejd5R2NVM0gtM1R5cGJiamVBWnVEWmp2dEhXVFU?oc=5",
+     "source": "Apa.az",
+     "published": "2026-12-25T13:49:00+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Accuracy, truth remain core of journalism amid AI challenges – MPI President",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS2ppMHFEVjFIM2QzTktkV2x0MGRHdGZibVpoQU8zWUZLZzI0STVvVjV6N0pRMTdQdTBUMnJ1aVFhU1h2cHBDcVFRUkFKMElRendfeHBqWkJiMllQMDBzNDI0VEdrMFZaWEdtdy02SUZIVUJXUkRWWVQ1elZwSlVxWWp3QjNqRno3NE5Db3QzWDRjTkpBdEhNVTdWLU5TMEYydTF0MW1Hb1FrRE5ZUzE4SEhLZ2RWTnl5TjdpbVFTcmpMb1U?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2026-12-25T13:36:00+00:00",
+     "summary": "",
+     "also": []
+    },
     {
      "title": "'Rapid growth of AI requires serious attention'",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdkpNbENWN1p2M2I3VHlHX2Eyalk0Zm5uQVZJbmZON1R3OU9jbkhPUngzSUZZYUM0ekJfTFFWZ3pUZXd2X3I0LUxqZWx1NHBtZVVrSUNNd0ZhVDg3YTBMSEptc3MzYTZSYi05aGhpRVJmMk5MSk82NDAwSDZ3YWN5MWRDUERDaXI1MmFkUlo3WEtIa0tKelE?oc=5",
@@ -284,7 +335,7 @@
     },
     {
      "title": "News@9: Today's top headlines - December 25, 2026 [WATCH]",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUjVfTkZBcGMtWXB3c1Nobi0zWGdvTWpWNElMNUZWRl9EdWlUT0hTU1M3d2V2Vmw2eDZPX1E0NUZ4RURyem1mZGFYNG5qdnpBYlE4R1UzNGNReE1FRE42aURDSmdEeE1jZU5TUFR5Xy0tYmJSYjlRWm12RkpYUWRPSXpnWkVieTNUaHZqcHZZZTBkakN4MEY5N1lqcmw1RE9mSGNzREtsNXMxRjA0cTkxUWoyTThDYmPSAaoBQVVfeXFMT1gxbkpvMW9fMDFhczd6NWtDMU54Rk9hMXRZRkZJZTlUX2tWbkNrbGswVkpiaGJ5RVlxNFpqTDZZN0dVelRRcThrdXlfc25vMVoxVWlsd2puWHAwYk5DODJTTS1FQzNBMjdjV0h2OW4zTEh3TUVVQ1E5SDBrcW1tQkxpeEhfN2pnYU1SaEljeWFabUk2ODdDc0lIU1BFZjhmY2ppX2tmdkM0Y3c?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYzdjMTltODJ5NHQ5NmNtWjdNR0VJR0pLYU96N1hudzFhLTB6dXRoRk1PMVNtYXBKeFJVQmc1LUZyOWZTRjVOd0RVenNYYkFfYTJoSVFSNVpYTHJNcktpWlA1b25YcXM0a193bzBjVFQtQTlNUjJidndvXzA5YTZzLVl4NmRETGFhenRIQ093TnM4TEZEb0M5R0xXNTdwbTQzb3pVdtIBqgFBVV95cUxPWDFuSm8xb18wMWFzN3o1a0MxTnhGT2ExdFlGRkllOVRfa1ZuQ2tsazBWSmJoYnlFWXE0WmpMNlk3R1V6VFFxOGt1eV9zbm8xWjFVaWx3am5YcDBiTkM4MlNNLUVDM0EyN2NXSHY5bjNMSHdNRVVDUTlIMGtxbW1CTGl4SF83amdhTVJoSWN5YVptSTY4N0NzSUhTUEVmOGZjamlfa2Z2QzRjdw?oc=5",
      "source": "NST Online",
      "published": "2026-12-25T13:03:13+00:00",
      "summary": "",
@@ -300,73 +351,25 @@
     },
     {
      "title": "Bank Islam Extends Branch Hours To 6pm Amid Online Banking Disruptions",
-     "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQengzemtLbjM3TDU4NFEyRGxMMlVSUzA2MTRzYnJMdlpMaWFOU1Z1Ukkwd3dycE1zeXkyX191S2tpRkU3b0QwT2ROT3FuR2tTcHlHejN2N19fOFd2ckRicDF1NkFVckZ1S012Sk9qeFZpTm1qVjduYWtUbUZDSDdCejQ2dFVBNnN2U1ltS25TTTdsWW5VS3hZVVJvbXZFWEF0eWU0NllyWnpKNE9RTElNV2FOMjZUaUgtV1hUZ0k5LVR1bGtER2ZsdWdMTldKUlZNeU5qYXpYSWJldlpVamJ1X0FoYzVQLWlKM1l4WlBONnZPeDhQX01rZ2hLelZXSmRpb0pFOVFQVk5uTXIydmdMM0daajFvNGJnSWVfSDFNUGFGbzlTYWRfT0oyNmVsVk53cHBneFpZTXRMSllTUDRqbTVWN19KYWcyNnVOVS13?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdzhuVDJzVXhGV2V2SThWSWhpR1VlQkt0SVUzQVZPcFNzay1Cd24wQUZxU3dPdFotZ0FqcXoxNlZDZ3g0bmV2X3ktSEZOanEtc2VXWkx5cW81bGZMV0RrWVlBbTFvTHBfTHZ3T2M0OEU5eEJnUlNURllYRXprVG9LSVp5djJQMkFUbE4yTy1vZDVZS3BNa2xRdGtRb2RZZmpMTjlnMTAzWk9rRGkySFBFcHJSOVktUQ?oc=5",
      "source": "BusinessToday Malaysia",
      "published": "2026-12-25T10:56:40+00:00",
      "summary": "",
      "also": []
     },
     {
-     "title": "CIMB Cuts Daily Transfer Limit To RM1,000, Restricts Online Banking Hours Amid Cybersecurity Alert",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQXhQYnBnYjNURWQ2WW1nZ3lVbFhOanIybjZxTUZiVHlZQkVlOXV4aWtsSHpYMkdEWlh5bTdjYzhkcG1kZENINlBFX01pM1E0aGxFeGpSZTVURXF0SkF5MDRwVHZRc1RQVnBod0o5bWdTWm0wTGNSRlJCU1Z4VEF4RjBEdzB1MWRXcHNjWTdncFZsYVIwM1Z3UEVZeG1Rd21FR0NWMVV2MDctYzRPOUZmNTMzQjBoQ1o2T0s2Q2lJOEEzN3UzcE03UTFJcC03ekVsUVJRbTlVS00?oc=5",
-     "source": "BusinessToday Malaysia",
-     "published": "2026-12-25T10:20:16+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Elon Musk says AI will be smarter than almost every human at everything by 2027",
-     "link": "https://www.malaymail.com/news/tech-gadgets/2026/12/25/elon-musk-says-ai-will-be-smarter-than-almost-every-human-at-everything-by-2027/248480",
-     "source": "Malay Mail",
-     "published": "2026-12-25T10:17:00+00:00",
-     "summary": "ISTANBUL, Dec 25 — US billionaire Elon Musk predicted on Friday that digital superintelligence would outperform nearly e...",
-     "also": []
-    },
-    {
-     "title": "CIMB cuts default daily transfer limit amid cybersecurity concerns",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JTWpjSjZjaDBvZkllRnhMWTFkRE9zLVhsNWFDaFkwbHdOT255bjVWYmtxTXZSN1RCd2hQZnNkWXhtWDE5ZEVXcUFrSUFvbWsx?oc=5",
-     "source": "The Edge Malaysia",
-     "published": "2026-12-25T09:56:58+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Umno not defying King by sticking to decision to quit govt, says Hadi",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSU1ySldKcjdGc2paN3NfTjhUM1NjbXUxZFdQWVNaWDhQQVhZdXBXZV93T09BREdVbWZqM29OZWwybG1NM20xMHV4Ry11Rkp5OTBUYUZRcS1iLUxiWHFXTDBFTjhtQzdQTkpYMW9wNUpVR2pYMTdzdDBmTzNMS2xuZWVBOW9JZE5jcG5Uc2dEdVhaSE9xS1hvSXFtNzdpVEZRUkpvY1Jza3NMWkFmbG1sYUZXdVNFaGE3RHc?oc=5",
-     "source": "The Star",
-     "published": "2026-12-25T09:22:00+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Cambodia Warns Public Of Rising AI-Powered Cybersecurity Threats",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZHRMTXZzeFRJV1ZVaUwtZEs4YVN3dlJDOUpCLUZYNC00SFhfUE12WnFTVEdoTTZkODlJZTB2QVBPT2JZMnYxZmdjVmI3dEE4SV94ZlNTaWwzM25PRFlTRUY2SXhNNTRhSHFuMlVTZll0cU1jSFgzSjc5UGgzLVEzZkRmOWkwc1pLSDFDOHNHUG1yTnhRODQxNEpFUFdVUkZ1a0lmRllPMTZ5VUJJQ2c?oc=5",
-     "source": "BusinessToday Malaysia",
-     "published": "2026-12-25T08:42:03+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Labour Market Outlook: Semiconductor, AI To Shape Hiring Demand In 2027",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQakdBTUhaV19PZXVRTnhTcFl4bmx3ODRMNVl0bkZ4ZUZ1c25ONHIyQTctaTBZSVFuMS1aX2hjRGpHRGhPWE4wemZEcTZ1bzZUWi10Qm1mY0pRMFFBU281T0RrN1E5MkVYeVFLUWp2cE9KbFRZaUJFRzEyWGxQRXFMQW94TW42cjBES2s5ZTh3WUZId2NINWZwN2xOMFJiVzdqUDhHQUk3UUpfdGhSTUhzR0NrOFM?oc=5",
-     "source": "BusinessToday Malaysia",
-     "published": "2026-12-25T08:16:53+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Panzer Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WbGlCN2FOOEx2M2tKY2VQSHNHYVJGSGhnZEJVbndUeXRTY2xxSzRVb3dyX2NpWHZzLXpQLWVCNVZvNjFTRVJJdW91a29PdmMxME9UMENicHBEczljNGtRRkFTQ1M5WE9OR1M4WG5YVFdBRUc5a1Vj?oc=5",
-     "source": "SOCRadar",
-     "published": "2026-12-25T08:10:27+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Army searches for soldier who fell into Johor river during exercise",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUxhemFkbFpLSEo0NzNJMW1kQlo5OF9EcUc0S0RwcHF2S1BqdlpDdjdFSnoyWkhETWZQWUZrN3BNVW5vUEU4bS1zY3dvNFRBMnlDZWRYdUNXY1ZFZmRRTmNsUDNzYUpIMFF1UXlBeWlZWHhpRDZrcWhZS2RPMnQ4WWJqdzZYWEx2UEgweUEtUGR1UU5HTXZ3YXRISFJ2bEF4anBuTXBaTEFUbHFESXpJMNIBtgFBVV95cUxNRFhOdUc3YThReTAwUDZXSFdzM0lQcTVsQm9uV2kyYkljREpXdEQ3anZxdzB5bW01VHM5UE1QSmh2ZDlJRGd6bmRRdVc2S3FrY3VobXBPaTAxTnoyOW5TcHB1WUYwOXRQUHgySnF5YnFkTTBWc3FfT2lhVGZYUUpYdksxcXE4MGVjSjBWcTZxUEp5U3VUcGt6SUd1YXI4RGdpWHBzYV93R1pVakxhXzZhQk1lS2NTZw?oc=5",
+     "title": "Police probe cable theft along ECRL Bentong stretch",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUktFdDRydVc5MUtjeVE4X0dpQXpSMGg4TVZwX2ZYVnBvdXRLbnQ0NDQ1TnJVTWRKd1JqYzQtMkdnUzZwWlktb1pGUzlpX1ZtRExqS3NEOEhvV00zRTNwbHhzeFBHdERUWW5WZUJBY0U5VmlMSnduaGZGcWVmZWRqc09yRTJwaDVWVERFczRsZVdXdXdOQ3JJYXdNZVc2dGhlNW5OMjNEX1RnME5vRm0yamJfZHVyUC1DSnfSAawBQVVfeXFMUHZuWFpQbGg2djJTSV9CRXpNVWlJc0U5MkVackpZcmdDLWZnc3oySFl6RXo2VWtjVWJzNk5UNURIQ01qVzR0NmpKM0s1RWpScUlHV0lGYWp5RzNoT2xmOThjbUpScFpqUnhza182SEFkM2Itb1ROQmpvOE1ZOG5uRW44WUhod3h5SDh2VVh2TVBfSDhkWkdLdHpfNjNfOGRTM09JbTNDVWNIWlc3MQ?oc=5",
      "source": "NST Online",
-     "published": "2026-12-25T07:57:51+00:00",
+     "published": "2026-12-25T10:27:31+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Malaysia Home Ministry to Introduce Biometric IDs for Foreign MyNIISe Users From Jan 1, 2027: 7 outlets compared",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMFFrNGtzTm8xZ1l1X3M3QWRrYWp3TEFFazN5c01KVlZGd2I3U3Z1QnhhdFdtTXNpbDBoM2N0SDMwM3h4a2tDZk9wN29NaVMyUEVxejVOR2prUURQNWZpVU9KTkxzOGVvZExNLUxkb1A1eTFtNXNzT3YzUlN3Q19LLWpyZEhLZF91SG5QZGtaYjRQX0dEcHNKamJUT2NrMVVjdEl0UWg5UWhVb0czajNDSzZpYnc1THlsd0lWY1ZOS3JvS2FGQmJJUWRiUlZrQmpPak9McWVzbWtyenh3Qm9MNXI3Y0lYRGxDUnc?oc=5",
+     "source": "NewsCord",
+     "published": "2026-12-25T10:22:57+00:00",
      "summary": "",
      "also": []
     }
