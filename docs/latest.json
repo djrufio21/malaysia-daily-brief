@@ -1,9 +1,17 @@
 {
- "generated": "2027-01-01T17:28:35+00:00",
+ "generated": "2027-01-01T23:43:01+00:00",
  "sections": [
   {
    "name": "Nation",
    "stories": [
+    {
+     "title": "Old friends and a whole lot of durian diplomacy: Malaysia marks 70 years on the world stage",
+     "link": "https://www.malaymail.com/news/malaysia/2027/01/02/old-friends-and-a-whole-lot-of-durian-diplomacy-malaysia-marks-70-years-on-the-world-stage/249170",
+     "source": "Malay Mail",
+     "published": "2027-01-01T23:00:00+00:00",
+     "summary": "KUALA LUMPUR, Jan 2 — Malaysia will mark a significant milestone in its diplomatic history in 2027, celebrating the 70th...",
+     "also": []
+    },
     {
      "title": "Bus involved in crash near Genting had brake problem",
      "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/bus-involved-in-genting-crash-had-brake-problems-say-cops",
@@ -114,9 +122,7 @@
      "source": "Malay Mail",
      "published": "2027-01-01T09:59:00+00:00",
      "summary": "KUALA LUMPUR, Jan 1 — Facebook, Instagram, TikTok and YouTube are beginning the phased implementation of the Multi-Layer...",
-     "also": [
-      "Newswav"
-     ]
+     "also": []
     },
     {
      "title": "Perak flood situation fully recovered, Pahang sees 18 still at relief centre",
@@ -156,14 +162,6 @@
      "source": "Malay Mail",
      "published": "2027-01-01T08:24:00+00:00",
      "summary": "KUALA LUMPUR, Jan 1 — Two Royal Malaysian Air Force (RMAF) officers have been remanded for five days until next Tuesday...",
-     "also": []
-    },
-    {
-     "title": "Penang govt provides RM500 each to families affected by Kg Makam blaze",
-     "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/penang-govt-provides-rm500-each-to-families-affected-by-kg-makam-blaze",
-     "source": "FMT",
-     "published": "2027-01-01T08:10:00+00:00",
-     "summary": "State social development, welfare and non-Islamic religious affairs committee chairman Lim Siew Khim says further aid is expected as early as Monday.",
      "also": []
     }
    ]
@@ -275,6 +273,62 @@
    "name": "Cyber & Tech",
    "stories": [
     {
+     "title": "Curtail medical certificate fraud",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM05qb053eFRwTW10Z0kzeWdWTThiZUlIUUIySWFkX0VqSVRIaTVtWmdzU2t0LU9Kcy1GeDFaV3RLMEFFQlh5b01JX1JscUl6RW9rRC1xMjQzUzVPNmkyaWRpcl9UWXN0N3lHSldyZ2l2ZUJHZU4zNS05dlpyTGx2d0wtZV9qOXFvdTlZ?oc=5",
+     "source": "The Star",
+     "published": "2027-01-01T23:35:59+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "With cyber threats on the rise, is Malaysia truly ready?",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HQXhRcGg3UzJnbGVfSFVNMzczWTJ4NFg2ZkloYzRmZWtHN08yU2xwbVFtSUEzQ0dDZHJPR2pWUVAweGdncHpEY21Ma0Q4cEY1LS1QTHczXzRseXhNLW5laWV5SnB5MnZRNlNMVnBHV2t0d1ZLTWlOQg?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2027-01-01T23:07:35+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Expert urges Malaysia to reduce bureaucracy, create more conducive business environment to attract AI entrepreneurs",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWkJvSTRVbW4wZGt1MXM1ejJDS0M2THh3UEJGdjhYLVpJS21GT3lkVVl3RjlfRFdyTEVXN2dfSS14c2ViUEZfY284bXhSbmZyMGJ4TVRfYXR0SlpORXd4UDVBaHRwalJITk1yN21jUE5DblF3dEJCVFBycHdrVWpBUFFKdFhqeXlVUjhYLTRrMDhnN2h5VS1LYmtpM1RjZEl6eUt2SXRtQkhnVzlTSzV6OTRRNHVZNHlpZjl0TjVScEZxd2FuUDkxZ21TdzZZb3FVMWh5c3U2N3hSZw?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2027-01-01T23:05:38+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Malaysia sets course for sustainable development in digital era",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVE1pTjQ3NlY4dWZhZnJfTVFmNF9ORXZaNExjdjdyU3RHbmJRcHJzOHhwMEM1YzFUM2tuNmxvdDVTdVRBcTFxZkRoNXhTeE4zTW16UXcza0lxc1lIR3E0bTRfODdadDlOT0tGcjZvZUxCRFZoQ3gydW1RMXBtT1JlaUZTdmtqU3VIMV8tUGJBMk1vc0xLalhYemtUc3d3Q1hSM0FlaTUyWQ?oc=5",
+     "source": "Vietnam+ (VietnamPlus)",
+     "published": "2027-01-01T21:22:00+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "MCMC targets 100% local authority participation in MySiren alert system by mid-2027",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM2toU2JtX0JLMlRLTUx4TWl3TUFfSXdYM0t4RktHV3RZbnhhU3duRE10X1FzZzdEeGZ5UzlvSVpkZHN0WENBeGRyeWJsVDBET2xXNEJ2emMwWTZVc1RjQUlRMkhyU1hHSWo3b2dvbXJ3WkFWRmNJVDk0T21SWmxyYklDYVd1WEpNQWRqMk1BTGpZa1RkNzdORW1GdWE2WVZVUXhPcWZGQk9xRlBOUnA0VTViV1RlMnVxVFJweQ?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2027-01-01T20:16:29+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "Latest Trending News",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKbmZ1Ylo3c2duM2NFX3lQcjAyVU1BVjltN3VyUHBMeGM0UXBJMjNWSm14eU52ZDRNZ0h2aFkzb1IyYW40WHpnVlBRSFp4MjRQeVVhaHVRMVpydmNUSjZ3SjQ4WXRybUZ0Z0dsemtn?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2027-01-01T19:12:07+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
+     "title": "RM10,000 cap applies per transaction, not per day, banks clarify",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR2pleVQxOXRfVGdwRjhHZUhkdm9OVm1NSVhTdHFxTnEtM1duaVRyNWxTZXA1M3JCcFl4T1NwZDI1MmFJN3l0RGRtS3NuXzgybnpoNDJxYXJ5V2Z4NnNGTF9ZT2NfTHFnS3dSVFU5YThKekZMZEpIY3E4d0ktV0oxZ05OYjU0N01tOGJpdmNUeDUxZnZDc3pxVUxwRWpXTC1DOXFpSmEzLXBFM0JfbXBhMkpEdw?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2027-01-01T18:18:38+00:00",
+     "summary": "",
+     "also": []
+    },
+    {
      "title": "Moving from AI users to AI creators",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWEdtZHoyVGRJNEc3Q3FBdHd5cnJSQ3F0bDM3ZGwzc2hUZTVfY252NXFUSG8wRFp5SkJtZmJ6UVB1aXdLaFF4b2lfQ3ZNR1RZalBqelBjb2V0RzRSOVhRaWUwaFBRLXR4bWlRS0RZZFpGSEVOTy1USzI2UHJzQ1VCeXJHek5haUpLUHfSAY8BQVVfeXFMT1MtQUFOckRlYklhbE40SEhlX1VWVU9qRHdQc2pYOUtyaHE4dFhHRzBDcS1Hb19kcHpOc2tKUjdVVnZMUGpZeFdvQkp3MEEwTk1tam9nMWtQOTJVcFVHQkstbGlIY3lFQVNqLWlXUjV6MlJUeldWTHc1ZzJ4c0FYNVJzWGE4REJHX21FVEtTN0U?oc=5",
      "source": "NST Online",
@@ -287,22 +341,6 @@
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUFlZTkNkQXNZbVE3SERPRnNDcUtRWTRLYVpuQURxQVdxZTFyNGtVMUZjQ05VQ1hXNzlrSlhuM3pVNWxCTXBCQy1zdkVOZmE2ZEg3TzV6Sm8xQTVzZ1dFeXFCTWZnc3lZaFFCLVhVa094aGtvd2p0MUd3UEUtd3RKRXpjN0RBaTBDV3l2X0lUeWVQX2JFajJkclhjQzF6NkU?oc=5",
      "source": "Vibes Of India",
      "published": "2027-01-01T16:23:47+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Latest Trending News",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcmJ5YWwzY2xvTUNrcm5HY0l6WnQzcUxBQjVMU3ptaGtNZy1WLUZFWktBd3h1LW9icW1GcFhqVENWano5SXpQV2g4d0xBb2RZQ08wNk9fQ2syMHlseGRpWG1vbjdtOEZxZktJTTVGOXNjVXMyZ0duYWh2bjVXc0Q5cjJILTBaZTBmdTBEbWVNdnBXeGljS24yc3FMSQ?oc=5",
-     "source": "The Sun Malaysia",
-     "published": "2027-01-01T16:11:53+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Tencent Cloud eyes Malaysia’s AI potential beyond the data centre boom",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xTkp6U09rVEZ1OEJDQWc4bUJYSFZSV0FQQzdEY0xKTFZhSmdKSE0zZjJSMll1ekJzcDV6QWg0bDB5dTVSS2szT1gzNlVubE9I?oc=5",
-     "source": "The Edge Malaysia",
-     "published": "2027-01-01T15:11:35+00:00",
      "summary": "",
      "also": []
     },
@@ -323,50 +361,10 @@
      "also": []
     },
     {
-     "title": "Sri Lankan HC confirms arrest of 93 Sri Lankans in Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Kb3hiR05walVmM2NpNlQxSVB4TFZKS3NwU0xzbXpMRk15M1JXN01xeTVmV3RWRXpCUXEtQVhDNHRjaWRfdFp3?oc=5",
-     "source": "Ada Derana",
-     "published": "2027-01-01T12:32:35+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Best VPN for Malaysia in 2027: Tested and Ranked",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BRUxEOE5fendwbXlzRkhDSEg3ZDl0d2hyenZpMXBvU25Rb1U3bW1LcFBBTnJBLVgwOG1rcUdNUjZiRmc1VmlkdEhtTmdtQQ?oc=5",
-     "source": "Gizmodo",
-     "published": "2027-01-01T12:20:16+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
      "title": "Five, including ex-minister and former chief secretary, jailed in Malaysia scam case",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeU55c2pvTFczY2tkX252cEZ0aXFDVHIzOEsxemRfQUJtZ3JUY09nRjdISkNBb3duclVyWk8xRmduRWdvTVVEajZ6aG5wMVFISG9OQXFYc2VEbUg0UjFVeWRZNUFFaF9fRzJfQTJuOW5xVHFITUplVkp5ekdaalVLc01PUy0zQXRkMXNOcEVZNHMtVnR6a2FlUDRjRUJrVjZuSXRJSTc0UkVMQnFOVUc5S3FvRTZ6RWF6aGptNDBCOGplMlZa?oc=5",
      "source": "Nepalnews.com",
-     "published": "2027-01-01T12:06:11+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "AI start-up Plaud, which runs a note-taking platform, hit by cybersecurity incident in Singapore",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQTJCX1JvSjF1VzExU1lNVUpPX28wMlhxTDRfRnFldkQxcEZKSk4xQTFVVHZtNjZ4X0x1UlVLeFJHeGZaa3NsWmx4RnozWkVFcGluTWRnRVVVeXFDMnA1cjlOcUliTE1vaExSX3owTzFJbFdLMDNsOGVkV3J4OE9GbkQ4NXRqTVMtcWtlbVBKLWRCMWNTd2VSdnZGUlJ0cFJLN3JRYXRoTU03cWxVWTJQZHlnanlITnh2NXJxLTdjWFpyVjNNT2g2WXhqN19sa0taOVpObnBOUnAtUFdGMko5TWJfV21ZTTFHb3VXWUNn?oc=5",
-     "source": "The Star",
-     "published": "2027-01-01T11:36:00+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "GIBL organises nationwide blood donation drive, 641 donate blood",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HZWZ6NkpqOTd6U29zTWI1UmpFWUZQZVh1ZURsZFV6d0VFMVhjQms1OHRKYldTRXduM1JLMEZRNElaek9vcVE5X09EY1Z2a29mbGhTdlNjU2VSUQ?oc=5",
-     "source": "Nepali Patro",
-     "published": "2027-01-01T11:34:45+00:00",
-     "summary": "",
-     "also": []
-    },
-    {
-     "title": "Malaysia starts under-16 age checks on Facebook, Instagram, TikTok, YouTube",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWJxOXVUUlBhaE50WUpjdVl2TEFDcjFTN25qSWFzZ3ZkYmMzYXNSNHRPREk5Tm00aVo4RzZkbklGZ1hMYUs1bElyMUF2em1YYTI0TGw2anA4NXVMMnZPajhrcVhXOEZCZVQ2YUdlQVdUMEFXZG5IWVdjNng1UU9PVVJwQi15Ny1laGpEb25fYkd5VlBaTi1rdA?oc=5",
-     "source": "MLQ.ai",
-     "published": "2027-01-01T11:20:58+00:00",
+     "published": "2027-01-01T12:39:16+00:00",
      "summary": "",
      "also": []
     }
